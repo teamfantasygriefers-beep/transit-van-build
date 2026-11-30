@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 19, 2026-11-29)
-**Read so far: 324 new threads** across make-up scrapes 1–7 and rounds 9–19 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 20, 2026-11-29)
+**Read so far: 342 new threads** across make-up scrapes 1–7 and rounds 9–20 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -63,7 +63,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 17:** set panels ⅛″ back from the 80/20's face on clips, not in the slot, to stop rattles (#53977). An inlet for the cap fan can be a gated floor vent or the body's rear-corner pressure vents with their flaps removed (#14979). Plastic fan flanges can crack after years; Eternabond fixes it (#23817). Check that the wall stiffeners are glued before insulating (#17877).
 - **Round 18:** for the son's car seat, the only forum answer is the factory forward-facing bench (#22790), which matches the model's legroom check; no one recommends a side- or rear-facing child seat. A Y-valve on a heater's intake lets you mix fresh and recirculated air for drying wet gear in the cold (#52317). Never hold a heavy panel on with VHB alone; bolted feet or a frame with Dicor over the edges is what lasts (#121159). A second fuse block near a cluster of loads cuts wiring (#122616). Thinsulate goes in before wiring, with ½″ clearance and grommets where wires pass metal (#91524).
 - **Round 19:** a CCV installer's side-by-side with Sportsmobile (#77350) gives the CCV upper bed on a low-roof *Sprinter* as 54 × 80″, 66″ from the floor to the bed boards; the Transit's will differ, so measure yours (the model still uses a 53 × 76″ placeholder). Parents on the forum have long put small children in upper bunks or cab hammocks, always with a barrier on the open side (#16698). A 12 V heated mattress pad on its lowest setting kept Graphite Dave warm at 39 °F and used less battery than heating the van, because the fridge ran less (#20383). Individually switched warm-white reading lights at each bed (#11782). The MaxxFan Deluxe lid can rattle at speed; felt pads under the lid, or driving with it open, fix it (#63994).
-- **Unread leads:** forum 5 by views is read through page 148. Write-Ups (forum 119) are read through page 24 for the relevant titles; about 230 build threads there are unread. The next round goes to Write-Ups from page 25, then forum 5 from page 149.
+- **Round 20:** on an 80/20 bed frame, use gusseted (4-hole) corner brackets where people climb in, because plain L-brackets loosen there over time (#110902). Leaving an inverter on overnight with no load cost Graphite Dave 7% of a 255 Ah battery; switch it off when not in use (#37613). Bare metal on the rear doors and window frames leaks heat; curtains and window covers make a big difference (#13642). Insulation everywhere beats extra-thick insulation in a few places, and shiny barriers do little without an air gap (#120415). Passenger-van owners with small kids like all the glass and found it fine to 15–20 °F with covers (#74815).
+- **Unread leads:** forum 5 by views is read through page 148. Write-Ups (forum 119) are read through page 32 for the relevant titles; about 200 build threads there are unread. The next round goes to Write-Ups from page 33, then forum 5 from page 149.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1522,3 +1523,41 @@ Source: Write-Ups (forum 119) sorted by views, pages 17–24 (156 build threads 
 - **#30444 "Hinge source"** (2014): **Graphite Dave:** pushbutton latches opened on the road; Southco M1-63s work and make opening easier. Southco's E6 adjustable-torque hinges hold doors open overhead.
 - **#63994 "Fan rattle"** (2018–21): MaxxFan Deluxe lids can rattle; felt pads under the lid, or leaving it open, fixed it. The supplied rattle fix worked for Graphite Dave. **bcman:** the MaxxAir Plus has been rattle-free for 5 years.
   - **For this build:** when you install the cap fan, keep some felt pads handy.
+
+## Round 20 (2026-11-29, 11:15 PM PT): 18 threads
+Source: Write-Ups (forum 119) sorted by views, pages 25–32 (160 build threads not yet cited). Picked for families, passenger vans, 80/20 beds, electrical (parasitic loads, bus bars), insulation and window covers. Vehicle-specific Sprinter details are marked.
+
+**Families and passenger vans**
+- **#54874 "Family Sprinter conversion, final build"** (2017): a family of five with three young kids, skiers and bikers in Calgary, on a 144; others praise the big wheel-well storage.
+- **#108303 "My 2011 170″ build (4 kids + wife who hates camping)"** (2022): seating for six, with added OEM seat brackets ("the most intimidating part"); beds on L-track with 1/16″ steel backing plates and IKEA support beams; a mini-galley so small kids can brush their teeth before bed.
+  - **For this build:** don't add seat brackets yourself; keep your son on the factory bench (Sprinter-specific bracket work aside, the same holds on any van).
+- **#72781 "Family explorer van"** (2019): a mechanical engineer's requirements list for four seated and four sleeping. Floor: ½″ anti-fatigue mats in the corrugations, 1″ Super TUFF-R, then the factory ply.
+- **#74815 "My 144 family of 4 van"** (2019): chose the passenger van for the windows. **OffroadHamster:** with two little girls, all the glass hasn't been a problem, even winter camping at 15–20 °F. **GSWatson:** two roof fans, one pushing and one pulling, plus a vent window. The owner worried about losing the passenger van's rear A/C for the kids in Florida heat.
+  - **For this build:** passenger-van glass is livable in the cold with good window covers (the next backlog items).
+- **#59707 "Bessie Blue, family adventure vehicle"** (2017): a passenger van chosen for light and seating flexibility; Thinsulate throughout; a 260 Ah AGM under a seat.
+- **#79051 "Passenger 144 weekender"** (2019–20): kept one three-seat bench and cut it to two seats; Thinsulate and Noico; on a roof with A/C, room for one 60-cell panel (about 51 × 76″ of flat roof).
+- **#100975 "140 passenger low roof"** (2021–22): removing the factory rooftop A/C (evacuate the refrigerant first, $40 at a shop); the factory floor ply is riveted in, with no insulation under it.
+  - **For this build:** Sprinter-specific; on the Transit, check whether your passenger van has a rear heater or A/C and what's under the factory floor before planning around it.
+- **#66265 "Family weekender on a budget"** (2018): side steps because kids and adults struggled to climb in; polyiso instead of Thinsulate to save money.
+
+**80/20 beds and fasteners**
+- **#110902 "8020 bed on L-track"** (2022): a 15-series bed frame on aluminum channels bolted to L-track stud fittings, with plain corner brackets. **mike2016 (+3):** use 4-hole gussets at the corners, especially at the front where you climb in; L-brackets alone loosen over time and let the beam rotate. 5/16″ PlusNuts every 18″ or so into the body.
+  - **For this build:** matches the model's advice to swap in 4338 8-hole gussets at the corners that carry the bed and the slide-out.
+- **#61929 "Platform bed quick-release fastener"** (2017): a ¼ × 2″ aluminum bar that fits the 15-series slot, locked with Rockler quick-release cams, holds a platform to 80/20 benches; gaffer tape on the bar stops rattles.
+- **#18946 "Orton DIY: 80/20 tie-down bolt"** (2011): a 5/16″ × 1″ T-bolt (80/20 #3295) that turns 90° in the slot, with a nylon washer and a female eyebolt, makes a tie-down anywhere along the 15-series slot.
+  - **For this build:** a cheap way to add strap points for the Roam case, the jug and the mattress pads.
+- **#22360 "Brainstorming 8020"** (2012): a futon-style 80/20 frame over drawers; 80/20 sells hinges for 15- and 30-series; ready-made jackknife RV sofas are the alternative.
+
+**Electrical**
+- **#37613 "Parasitic prevention"** (2015): **Graphite Dave:** a switch on each light rather than one central switch; his 1,000 W inverter left on overnight with no load used 7% of a 255 Ah battery. **PaulDavis:** with solar, 100 mA loads aren't worth worrying about. **hein:** put the electrical center close to the batteries and loads to keep runs short.
+  - **For this build:** switch the 2,000 W inverter off when not in use; its idle draw is the biggest parasitic load you'll have.
+- **#38020 "Copper bus bars"** (2015): **hein:** 3/16 × 1″ copper bar from inverter to disconnect; copper work-hardens if it flexes, so stack thin strips and use generous bends; don't jumper batteries with straight bars (vibration stresses terminals); insulate the positive bar. **ColoradoTom:** Eriflex Flexibar laminated copper for flexing connections.
+  - **For this build:** your runs are short 2/0 cable, which is fine; if you use a bar anywhere, insulate it and keep it off the battery terminals.
+
+**Insulation, doors and windows**
+- **#13642 "Foam filling the back door?"** (2010): bare rear-door metal pulled heat out at 31 °F. Curtains, even thin ones, make a big difference; suction-cup insulated covers on the front windows had a "huge impact"; shrink-film window kits make a cheap dead-air layer. **Colorado_Al:** spray foam glued his door latch rod; he had to pry the door open.
+  - **For this build:** Thinsulate in the rear doors, kept clear of the latch rods, plus window covers.
+- **#65103 "Roof insulation, headliner sagging"** (2018): 1½″ Thinsulate pushed a factory headliner down and popped its fasteners. **hmbltn:** glue the Thinsulate to the roof with 3M 90; a Reflectix layer pressed against it does nothing.
+  - **For this build:** most of your roof is the CCV cap, but any Thinsulate above the remaining factory headliner should be glued up, not resting on the panel.
+- **#120415 "Insulation for heat"** (2023): **Midwestdrifter:** insulation reduces heat gain; aim for insulation everywhere rather than thick insulation in some places (R1 to R2 on floor and windows beats R4 to R6 in walls). **marklg:** shiny "insulation" does little without a big air gap; in the desert, park in the shade.
+- **#13465 "Cheap venting rear windows"** (2010): teardrop-trailer windows cut into the rear doors. **Old Crows:** don't leave them open while driving; exhaust gets drawn in.
