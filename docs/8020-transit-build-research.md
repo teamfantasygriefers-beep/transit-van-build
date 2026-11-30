@@ -1,6 +1,6 @@
 # 80/20 in a Ford Transit: research notes (2026-11-28)
 
-The Ford Transit USA Forum (fordtransitusaforum.com) blocks AI readers behind a TollBit paywall (HTTP 402). Threads can only be read when the user saves them as PDFs and attaches them (seven so far). The other notes come from public build write-ups.
+The Ford Transit USA Forum (fordtransitusaforum.com) blocks AI readers behind a TollBit paywall (HTTP 402). Threads can only be read when the user saves them as PDFs and attaches them (eight so far). The other notes come from public build write-ups.
 
 ## Forum thread "8020 Cabinets" (#106659), from the user's PDF, Jan–Mar 2026
 How 80/20 cabinet frames get anchored in Transits. The thread's photos didn't make it into the PDF (they were blank where images load late); the text is below.
@@ -38,6 +38,35 @@ How 80/20 cabinet frames get anchored in Transits. The thread's photos didn't ma
 - **Floor:** anchor the cabinet floor rails to the passenger van's factory seat mounts, using Knarly Vans-style brackets or custom 80/20 plates. They are rated for crash loads and let the cabinets come out if you ever want the seats back
 - **Walls:** add the factory weld nuts or D-ring holes for the wall-side rails. Use through-bolts with backing washers rather than rivnuts for the slide-out cabinet, which pulls hard on its end frames, and for the tall fridge cabinet
 - **Insulation stack:** if the floor gets one (about 2" in KRK's van), the cabinet floor rails sit on it, which raises the counter, bed and step-well numbers. The model can take a floor stack height
+
+## Forum thread "Thoughts on fridges" (#99525), from the user's PDF, May 2024 (page 1 of 2)
+rwhite1223 (two people, 148″) wanted 5–7 days between shops and was choosing between a 79 qt Explorer Bear and a 90 qt Whynter. Most photos didn't print, and page 2 wasn't included.
+
+**Size**
+- **timreg2:** van videos claiming a tiny fridge holds a week of meals would last two people a few days at best. Mock it up with cardboard boxes and your own food first.
+- **MsNomer (2014 ProMaster, 300,000 miles):** her 43 qt (40 L) Engel held at once: 6 sodas, a gallon of milk, 6 eggs, 12 sausages, muffins, butter, 2 jars of jelly, cheese, sliced Swiss, two containers of mac and cheese, meat loaf, ham, lettuce, a pepper, radishes, spinach and dressing. Full, but not packed tight.
+- **Bear Rider:** a 70 qt cooler with ⅓ ice lasts two people about 4 days.
+- **WayOutWest:** a 55 L Dometic CFX3 lasts one person 10–12 days fully loaded. How much you need depends on how much of your food needs cold.
+- **Phangar:** 79 qt is generally enough for two for up to a week with planning. **Moaboy:** bigger is better if you stock up before a national park.
+- **chicagoandy (family of 4):** an Isotherm 195 with separate fridge and freezer and independent controls. Rule of thumb: about 30 L or 30 qt per cubic foot.
+- **surly Bill:** a cheap 35–40 qt fridge works for 3–4 days; for longer trips, two units (drinks and food, or a dual-zone 70 qt) give redundancy if one fails.
+
+**Upright vs chest, and where it goes**
+- **gregoryx (Transit):** in his Sprinter the fridge was a bench seat and a pain to reach. In the Transit it's at counter height, with the batteries and electronics in the cabinet beneath, which makes everything easy to reach and adds counter space. A Dometic DZ95, run with the big compartment as freezer early in a trip and swapped halfway.
+- **BadWolf:** a 124 L RecPro mounted as high as he could; it seals well enough that he rarely uses the travel latch.
+- **RvguyRv:** a TF130 upright, 4.6 cu ft with a compact freezer: no stooping, 200+ nights.
+- **jm868:** an ICECO VL65 on a slide-out. **glfritz:** an ICECO VL60 held far more than expected.
+- **ranxerox (2016 Transit):** a 3.3 cu ft Norcold DC fridge for 8 years (5.2 A max at 12 V); marine fridges run 12 V DC, 24 V DC and 120 V AC.
+- **lrontent:** a 6 cu ft LG residential fridge with an inverter compressor, about 250 Wh a day in Arizona, in a 15-series 80/20 frame bolted to the seat brackets and wall. It needs the inverter on all the time.
+
+**Ventilation**
+- **brio:** active ventilation behind the fridge is important; plan for a couple of thermostatically controlled muffin fans to help convection. Their Isotherm 195 sits partly over the dually wheel well.
+
+### What it means for this build
+- **Size check:** the ICECO BF65 is 62 L (66 qt) for two adults and a toddler. By this thread that's about 4–6 days between shops; plan on shorter gaps, or a small cooler for drinks and milk on long stretches. Mock it up with boxes of what you actually carry.
+- **Counter height is right:** gregoryx's lesson (counter-height fridge, electrics beneath) is exactly what the rear bay gives you, standing at the open rear doors with the battery bay beside it.
+- **Fans behind the fridge:** the bay leaves only about ⅞″ behind the BF65. brio's advice, like Sprinter-Source #86023, says add a small thermostat- or compressor-switched fan pulling air out through the bay's vent slots.
+- **Redundancy:** if the fridge fails on a trip, a cooler is the backup. With a toddler's milk on board, it's worth carrying a collapsible one.
 
 ## Forum thread "8020 15 to 15 series hinges" (#101156), from the user's PDF, Sep 2024
 The original poster wanted hinges that join two 15-series profiles for a drawbridge bed frame, but could only find 15-to-10 hinges. The photos didn't print, and orton's reply (#9) was cut off.
@@ -513,6 +542,7 @@ Search was blocked (account awaiting email confirmation). Threads were found fro
   - Input on 8020 galley paneling & drawers: https://www.fordtransitusaforum.com/threads/input-on-8020-galley-paneling-drawers.107459/
   - Another hidden fastener panel method for aluminum: https://www.fordtransitusaforum.com/threads/another-hidden-fastener-panel-method-for-aluminum.97830/
   - 8020 related: https://www.fordtransitusaforum.com/threads/8020-related.101489/
+  - Thoughts on fridges (page 1 of 2): https://www.fordtransitusaforum.com/threads/thoughts-on-fridges.99525/
 - Related threads seen in the hinge thread's sidebar (no links captured):
   - "Hinges and fridges" (Aug 2024): hinges for overhead cabinets and a bed/futon
   - "80/20 Cabinets - 10 series vs 15 series" (Feb 2026, 54 replies)
