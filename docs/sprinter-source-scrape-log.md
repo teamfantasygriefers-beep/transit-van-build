@@ -1,0 +1,1422 @@
+# Sprinter-Source scrape log
+
+Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
+
+## Across all rounds (refreshed round 17, 2026-11-29)
+**Read so far: 288 new threads** across make-up scrapes 1–7 and rounds 9–17 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+
+**What keeps coming up, and what it means for this build:**
+- **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
+  - **Where to carry it:** three real options. A hitch box keeps the swappable 20 lb cylinder and the cheap refills. A gasketed, vented plumber's locker inside holds a 20–40 lb cylinder (d_bertko). An under-mount tank behind the rear axle needs a US ASME tank (Manchester), mounting tucked high with a fill door, and an RV shop inspection.
+- **Heater:**
+  - **What to buy:** the van is gasoline, so a gasoline Espar or Webasto (Airtronic B2L/B4) fed from the Transit's tank avoids a second fuel tank. A diesel heater needs its tank outside or in a sealed locker.
+  - **How to mount it:** seal the base gasket to flat floor steel, keep the exhaust joint below the floor and away from the slider, and fit a CO alarm.
+  - **Size and exhaust:** 2 kW is enough for a 148″ low roof with the top down; an oversized heater idles and fouls. Get the altitude kit for the mountains. Mount it where it can be serviced (not a seat base), and use insulated ducting with two bends for quiet. Exit the exhaust on the driver side with ⅛″ drain holes at the low spots.
+- **Water hookup:**
+  - **Pump:** a 3 gpm pressure-switch pump, bypass type (Shurflo Revolution) since there's no accumulator, with a strainer ahead of it.
+  - **Lines and fittings:** PEX-A or quality pressure tubing (no vinyl with band clamps), and brass quick-connects (Dixon DGH).
+  - **Jug and warm water:** pulling the jug out to fill it avoids fill plumbing. Warm rinse water should come from outside (a propane heater outside, or the sous-vide trick).
+- **Electrical:**
+  - **System:** 12 V with LFP that has an internal BMS and low-temperature charge cutoff, and a 30–50 A DC-DC charger beside the house battery.
+  - **Wiring:** tinned cable with hex crimps.
+  - **Battery mounting:** a battery cradle through-bolted to the floor with a threaded hold-down, plus an extinguisher. Water is what cools a battery in thermal runaway.
+  - **Electrical bay:**
+    - **Battery fuse:** a class T or MRBF fuse right at the battery.
+    - **Branch fuses:** each one about 1.25× its load and never above what its wire can carry.
+    - **Grounds:** every negative through the shunt, and each dimmer's ground run back to the bus.
+    - **Solar:** a double-pole breaker between the panels and the MPPT.
+    - **Access:** a removable bolt-on face panel.
+    - **Wire:** stranded only, with SEOOW for any 120 V.
+  - **Cold and routing:** keep the LFP inside, with a heater or wrap so it can charge below 5 °C. One floor crossing is fine if it's a continuous run in a channel with no splices. Solar wiring goes through the CCV cap with a compression gland and a service loop for the lift.
+- **Pop top in winter (#93383, a CCV 4-season top on a 144 low roof):** a 2 kW heater couldn't keep the upstairs warm at freezing. (The user's wife and son sleep upstairs, so lowering the top isn't an option for them; their 8 kW-rated outside heater has the reserve, plus liners and a CO alarm upstairs.) Others lower the top to sleep below about 40 °F, and Thinsulate the rear doors. Bear-country campgrounds in Montana and Wyoming often allow hard-sided campers only.
+- **Ventilation under a full-length pop top:** the user's CCV top has the fan wiring pre-run, so a MaxxFan-class fan goes in the cap (user, 2026-11-29; model v63). It still needs a low inlet at the other end. Earlier advice, before that was known: with no steel roof for a fan, use a screened, gated floor vent in the slider step (about as large as the open window area), open pop-top windows, and a removable window fan. Ask CCV about a fan in the cap.
+- **80/20 practice:**
+  - **Parts:** one system for extrusion and fasteners, elastic stop nuts, and 2053-style spring-pin latches for stowed panels.
+  - **Cutting:** clamp the work and use a 100-tooth non-ferrous blade with wax.
+  - **Anchors and latches:** anchor the fixed section by the slider to the nearby tie-downs and seat threads. Southco M1 latches go directly in the slot.
+- **Insulation:** Thinsulate everywhere, no Reflectix without an air gap, and plywood, EZ Cool or neoprene breaks between the 80/20 and the steel. Orton's floor stack is the template.
+- **Floor and mounting:** use exterior-glue ply, sealed at every edge and slot, over ½–¾″ foam. Tie the tall cabinet's top to the wall ribs with 5/16″ rivnuts and angle, using wedge washers on the lean. Wall L-track goes on rivnuts; skip floor L-track under the permanent cabinets.
+- **Water pump:** a bypass Shurflo on soft isolators, mounted to the floor frame, plus a small accumulator, which ends chatter at low flow. Use ½″ PEX-A with brass fittings. Sanitize the jug and wand regularly.
+- **Latches:** plastic Southco M1 slam latches (M1-64 for ¾″ fronts), with full-extension slides rather than soft-close ones.
+- **Seating:** keep only the factory forward-facing bench for passengers; side-facing seats are dangerous in a crash. The tall cabinet behind the bench works as a bulkhead.
+- **Propane hose:** no hard copper in the van. Use a supported UL 21 hose to the quick-disconnect, leak-tested, and refill or exchange at a station rather than decanting.
+- **Heater, more:** take combustion air from the frame rail and exit the exhaust behind a mud flap; aim the outlet low and toward the bed. A propane heater would empty the 20 lb cylinder in about 2 days of cold weather. No catalytic or Buddy heaters inside.
+- **Heater install (round 13):**
+  - The gas Transit's tank does have an aux port (Ford's kit CK4Z-9B210-A supplies the 90° fitting), but Faroutride found its 4 mm bore too small for the Espar and fitted Espar's standpipe instead (corrected in round 14; this came from a Sprinter thread).
+  - Mount the dosing pump near the tank, use Espar's altitude kit, and fit the exhaust muffler.
+  - Run 10 AWG for the glow-plug start (8–9 A), and keep the outlet duct (about 170 °F) away from foam.
+  - Electric heat isn't realistic even with the 314 Ah battery.
+- **Battery, more:** two 100 Ah self-heating LFP batteries rather than one 200 Ah, so a BMS failure doesn't kill the fridge.
+- **The user's electrical plan (320 Ah, 2,000 W, 200 W solar):**
+  - Wire the inverter straight to the battery through a class T fuse and switch, with short 2/0 tinned cable you crimp yourself.
+  - The battery's continuous rating and BMS set the real inverter limit.
+  - Make one negative bond to the chassis.
+  - Solar alone is slow for 320 Ah, so add a 30–40 A DC-DC charger with an enable switch.
+  - A battery inside the cabin rarely needs heating.
+- **The user's heater (round 14):** a portable Hcalory Toolbox 2S Plus diesel heater, set outside when parked, ducted in at the bottom of the passenger-side D-pillar and up inside the pillar, behind the inner sheet metal, to an outlet at the top. That avoids every inside-install issue; what's left is keeping its exhaust away from its intake and the van, capping the port, and getting the warm air down to bed height.
+- **Heater install (round 14, for a future fixed heater):** a gasoline Espar B4 runs clean to about 12,000 ft with no fumes at the slider (blutow). Keep the intake and exhaust short; a fuel smell means a combustion-air fault, not too short an exhaust. Mount it on the fuel tank's side if you can, a few inches off the wall for glow-pin service, on its plate over a 5″ floor hole with 2″ of air around the 300 °F+ exhaust. Hang the dosing pump on rubber or P-clamps, never zip ties.
+- **Thermal breaks and anchoring (round 14):** hard breaks (FR4, G10 or dense ply) under bolted feet, not soft foam, which lets bolts lose preload. Seat-mount bolts are M12 class 10.9; replace them with 10.9, about 1″ longer per inch of floor added.
+- **80/20 slides and beds (round 14):** keep slide bolt heads low-profile so they clear the moving member; leave about ¼″ of side play in long slides so the body can flex. 80/20 cabinets need no structural backs.
+- **Pop top, round 15:** CCV offers a Maxxair fan in the cap (#55218), which answers the ventilation question: ask CCV whether yours has one or can take one. Point the solar plug or gland on the cap down or sideways; an upward-facing one corroded near the ocean and stopped all charging (#53631).
+- **Mounting, round 15:** passenger-van builders anchor cabinets at the factory seat brackets plus wall PlusNuts, so the van can go back to seating (#46004). Carriage bolts in the 80/20 slot with elastic stop nuts tie rails to the wall (#7757). Let one end of long members float in slotted holes. Paint every hole you drill before fitting hardware.
+- **Round 16:** under-floor foam needs wood or hard blocks at the edges and under every through-bolt, or it crushes (#121972). Run the roof fan on low exhaust all night in the cold (#125249); pulling its fuse resets a MaxxFan stuck on a green light (#111755). Screw the solar gland down as well as sealing it, since stiff cables lever it up (#97796). NFPA 1192, as marklg reads it, wants two propane locker vents (top and bottom, 0.5 sq in each per 7 lb) and doesn't list a rear wall or bumper as an outside mount (#119642).
+- **Round 17:** set panels ⅛″ back from the 80/20's face on clips, not in the slot, to stop rattles (#53977). An inlet for the cap fan can be a gated floor vent or the body's rear-corner pressure vents with their flaps removed (#14979). Plastic fan flanges can crack after years; Eternabond fixes it (#23817). Check that the wall stiffeners are glued before insulating (#17877).
+- **Unread leads:** forum 5 by views is read through page 136 for the most relevant titles. Write-Ups (forum 119) pages 1–16 are skimmed by views; about 270 build threads there are unread. Round 18 goes to forum 5 from page 137, then Write-Ups from page 17.
+
+## Round 2 (2026-11-29, 3:26 AM PT): no threads read
+- **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
+- **Found for the next round instead:** a web search restricted to the site turned up these unread threads (none are cited yet). Read them first when Chrome is back:
+
+| Topic | Thread |
+|---|---|
+| Pop tops | #41872 "Raise the Roof"; #6509 "Poptop-Sportsmobile only?"; #2069 "Andys Pop-top" |
+| Water and outdoor hookups | #27480 "Fresh Water fill from pump"; #42714 "Shower module"; #59383 "Quick Connect Hose Adapter?" |
+| 80/20 | #75391 "80/20 drawer latches"; #43282 "Escape Pod adventure van" build |
+| Ventilation | #42208 "Maxxair fan location opinions (144)"; #77914 "Fan placement and ventilation" |
+| Heaters | #125621 "Botched Chinese Diesel Heater Install"; #64853 "Diesel Heater Under Passenger Seat Floor"; #11250 "Espar D2 heater installation question" |
+| Passenger-van anchoring | #8481 "Stronger way to install bench seats"; #39367 "A convertible Sprinter" |
+| Insulation | #108466 "Insulating Wall/Ribs"; #56307 "Insulation and moisture mitigation"; #51875 "Reflectix and Thinsulate SM600L" |
+
+- **CCV pop top (outside the forum):** a 2015 Transit listing on The Van Camper describes a Colorado Camper Van 8 ft pop-up with an electric lift (switch or remote), four-season insulated canvas, zip-out linings, screened or clear window panels and removable panels that make a second berth. The model's v37 top follows that look.
+
+## Round 3 (2026-11-29, 4:11 AM PT): no threads read
+The user's computer was still offline, so Claude in Chrome couldn't be reached, and guests can't read Sprinter-Source threads. The round 2 reading list above is still the first thing to read when Chrome is back.
+
+## Round 4 (2026-11-29, 4:56 AM PT): no threads read
+Chrome was still unreachable (the user's computer is offline), so no Sprinter-Source threads could be opened. The round 2 reading list is still first in line.
+
+## Round 5 (2026-11-29, 5:41 AM PT): no threads read
+Chrome was still unreachable, so no threads could be opened. The round 2 reading list is still first in line.
+
+## Round 6 (2026-11-29, 6:26 AM PT): no threads read
+Chrome was still unreachable, so no threads could be opened. The round 2 reading list is still first in line.
+
+## Round 7 (2026-11-29, 7:11 AM PT): no threads read
+Chrome was still unreachable, so no threads could be opened. The round 2 reading list is still first in line.
+
+## Round 8 (2026-11-29, 7:56 AM PT): no threads read
+Chrome was still unreachable, so no threads could be opened. The round 2 reading list is still first in line.
+
+## Make-up scrape 1 (2026-11-29, 8:25 AM PT): the round 2 reading list, 18 threads
+The user reopened Chrome at 8:20 AM. These are the 18 threads queued in round 2, read in their logged-in Chrome (first page, plus the last page and page 2 of longer threads, ranking replies by reactions and topic keywords).
+
+### Pop tops
+- **#41872 "Raise the Roof"** (2015): a T1N owner asks about swapping a low roof for a high one.
+  - **OrioN:** the cross rafters between the pillars only hold up the roof skin. The perimeter frame carries the structure, which is what makes roof cut-outs possible.
+  - **220629:** pop-top installs he saw had serious issues.
+  - **Onefin:** Fiberine makes fiberglass van tops.
+  - **For this build:** the CCV top relies on the roof's perimeter frame. Inspect how CCV reinforced the opening edges before hanging anything from the roof ribs.
+- **#6509 "Poptop – Sportsmobile only?"** (2009–13):
+  - **SYCO GT quotes Sportsmobile's method:** the front rib over the cab and the rear rib stay; the sides and rear of the cut-out are framed with 14 ga steel bolted to the roof. That frame supports the optional bed and is the base for the top.
+  - **Diamondsea:** the Sprinter is a unibody, so the roof structure helps keep the body stiff.
+  - **WanderOften:** 80+ nights a year in a Sportsmobile pop-top Sprinter with no stiffness issues. Upper bunks are tight for two.
+  - **For this build:** ask CCV what framing they used around your full-length opening (steel perimeter or not). Avoid adding loads to the top's frame from the 80/20 cabinets unless CCV approves.
+- **#2069 "Andy's Pop-top"** (2007–12): Doktor A's DIY Sprinter top.
+  - He used a lengthened Vanagon fiberglass top with an added front bulkhead and an extensively modified lift mechanism.
+  - He added inner and outer superstructures to reinforce the roof and the new opening, plus an inner rear superstructure as a solid mount for the rear scissor hinges.
+  - Solar went on a stacked slide-out array in the short roof section behind the top.
+  - **jackbombay:** gas-strut kits come in 3 strengths, chosen by roof load.
+  - **For this build:** if you ever add solar on a full-length top, the struts or lift must be sized for the extra weight.
+
+### Water and outdoor hookups
+- **#27480 "Fresh water fill from pump"** (2013):
+  - **geoff74:** a **Shurflo 4008** (55 psi, 7.5 A) pumping from a container through a garden-hose quick connect filled a 40 gal tank at about RV-tap speed, against a fill valve with about 25 psi back pressure.
+  - **chromisdesigns:** check the pump's curve against the lift height and back pressure.
+  - **For this build:** a 4008-class pressure-switch pump has plenty of pressure for a quick-connect spray port and wand from the 11 gal jug. 7.5 A means a 10–15 A fused circuit.
+- **#42714 "Shower module"** (2015–19): zeidwh built a removable shower in **1010 80/20** that hangs on L-track, inside or outside.
+  - It has an Eccotemp L5 instant water heater, a Flojet pump and filter, and a 10 ga 12 V plug cord with an inline fuse, fed from 5 gal jerry cans.
+  - The cage is open for ventilation, with the pump below the heater.
+  - radair603 copied it on a stand.
+  - **For this build:** the same idea fits the wash-up hookup. A small 80/20 frame holding a pump and an optional propane tankless heater can clip to the fixed section's end and be carried outside. Run propane heaters outside only.
+- **#59383 "Quick connect hose adapter?"** (2017):
+  - **Recommended:** Dixon DGH7 brass quick-connects (200 psi, no leaks), Eley brass connectors, and Gilmore quick connects.
+  - **Tips:** a Y with shut-off valves at the source. Clean crusty brass disconnects now and then.
+  - **For this build:** brass garden-hose quick-connects (Dixon DGH-class) on the hookup and the wand hose. Snap the hose ends together when coiled so they don't drip.
+
+### 80/20 and drawers
+- **#75391 "80/20 drawer latches"** (2019–24):
+  - **GeorgeRa:** 13 Southco latches, none vibrated open. Southco **M1 flush-pull latches** catch directly in the 15-series slot, and come in several grip depths to suit ½″ HDPE or ply fronts.
+  - **Graphite Dave:** in his Transit, the Southco latches rattled where the plastic latch met the metal clip, so he swapped the clip for 3/8″ rubber. His drawers run on a wood center guide instead of ball-bearing slides.
+  - **grasslands_garage:** latch only the top drawer to the 80/20 rail and latch each drawer to the one above it.
+  - **HighPockets:** McMaster 1659A15 is a $2.51 latch alternative.
+  - **For this build:** Southco M1 latches into the 1515 face rails (next backlog item). Pad the strike with rubber if it rattles.
+
+### Ventilation
+- **#42208 "Maxxair fan location opinions (144)"** (2015–21):
+  - **Inertiaman:** a closed Maxxair stands about 5″ above the roof. Cut with a jigsaw, ±⅛″ is fine because the flange covers it, and use a ~17″ ply shim ring with a 14″ opening. He put the fan up front for propane cooking.
+  - **GeorgeRa:** fan at the rear with the front windows open gives excellent ventilation.
+  - **For this build:** with a full-length CCV top there's no steel roof left for a Maxxair. Ventilation has to come from the top's canvas windows, any vent CCV builds into the cap, and the van's side windows. Ask CCV whether the cap takes a fan.
+- **#77914 "Fan placement and ventilation"** (2019):
+  - A fan near the front pulls weakly with everything closed. You need a matching inlet at the other end; a fan sucking against a sealed van moves little air.
+  - **gltrimble:** one central Maxxair at 10–30% plus one front vent opening is enough.
+  - **GSWatson:** two fans (push/pull) or a fan plus a rear vent.
+  - **For this build:** when cooking on the Roam case inside, open a canvas window at one end of the top and a window or the slider at the other end, so air flows across the stove.
+
+### Heaters
+- **#125621 "Botched Chinese diesel heater install"** (2023–25): a "semi-pro" install smelled of burnt rubber.
+  - **JackJHammer:** the combustion hoses were attached inside the cabin; exhaust leaks at that joint get drawn into the cabin intake.
+  - **Airtime:** the heater sat over a ribbed floor area, so it couldn't seal. Mount it on a flat area (under a seat) with the gasket sealed to the steel.
+  - **spaner:** use the small-bore hard fuel line, with the pump nearer the tank, and red high-temp sealant.
+  - **vreihen:** turret mounts exist for passing through wood floors.
+  - **Midwestdrifter:** Planar heaters are a cheaper, reliable alternative to Espar and Webasto.
+  - **For this build:** mount on flat steel (or a turret through any subfloor) with the exhaust and intake joints outside. Planar is the value pick.
+- **#64853 "Diesel heater under passenger seat floor"** (2018):
+  - **Skippy and Emu:** a 2 kW Belief heater has run 2 years under a T1N passenger seat. He wrapped the outlet duct to cut heat loss under the swivel and drilled a 50 mm inlet hole in the seat base.
+  - A dedicated small fuel tank can live inside under the bed.
+  - Cycling mode uses more power, because the glow plug draws a lot on each restart.
+  - **For this build:** under the factory bench (or the passenger seat) is the natural spot.
+- **#11250 "Espar D2 heater installation question"** (2010):
+  - Don't draw fuel from the very bottom of a tank (water and sludge). A separate small tank works for biodiesel or a gas van.
+  - Under-seat mounting is quiet. A step-well mount can foul the door.
+  - Route wiring through the factory under-seat grommet, away from the exhaust.
+  - **For this build:** our Transit is a gas van, so a diesel heater needs its own small tank or a gasoline heater (Espar/Webasto make them).
+
+### Passenger-van anchoring
+- **#8481 "Stronger way to install bench seats"** (2009–23):
+  - **Nautamaran:** found a bench held only by thin metric nuts welded into the floor pan. He welded 3/8″ plates to the frame box, which meant dropping the fuel tank.
+  - **lindenengineering:** don't fit seats where the floor has no structure underneath.
+  - **For this build:** the factory bench is on the passenger van's reinforced mounts, so keep it there. Use those same mounts for cabinet anchors rather than adding new holes in plain floor pan.
+- **#39367 "A convertible Sprinter"** (2015):
+  - E-track on the walls for the bed platform and cargo.
+  - Drawers rattled only when empty.
+  - The pump on a shelf above the water containers.
+  - A 127 Ah house battery under the passenger seat, with the inverter and charger in a console.
+  - **For this build:** use L-track or E-track on the walls if the van has to switch back to cargo. Plan to soak up drawer rattle with felt or latches.
+
+### Insulation and thermal breaks
+- **#108466 "Insulating wall/ribs"** (2022–24):
+  - **99sport:** ¾″ polyiso over the roof ribs as a thermal break, held with magnets, with nylon spacers where panels bolt through so the foam isn't crushed.
+  - **j.gerber:** a layer of EZ Cool foam between the ¾″ ply furring and the steel made a difference you can feel.
+  - **kcshoots:** stuff Thinsulate through the ribs.
+  - **GSWatson:** ¼″ good ply or neoprene pads at the rib contact points.
+  - **99sport:** radiant barriers belong outside (white paint, solar panels with an air gap), not inside the van.
+  - **For this build:** EZ Cool or neoprene pads between the 80/20 wall rails and the ribs, nylon or FR4 crush spacers at bolts, and Thinsulate in the ribs.
+- **#56307 "Insulation and moisture mitigation"** (2017):
+  - **hein:** Thinsulate SM600L is R 5.2 and needs no separate sound deadening.
+  - **ptheland:** ventilation is part of moisture control.
+  - **For this build:** Thinsulate plus good airflow beats chasing a perfect vapor barrier.
+- **#51875 "Reflectix and Thinsulate SM600L"** (2016–24):
+  - **hein:** Thinsulate fiber side against the skin, then optional Low-E SSR (preferred over Reflectix) before the panels. Both pass FMVSS-302 flammability.
+  - Low-E and Reflectix need an air gap to do anything.
+  - Havelock wool is an alternative.
+  - **For this build:** skip Reflectix unless there's a real air gap behind the panels.
+- **#43282 "Escape Pod adventure van" build** (12 pages, 2015–16):
+  - Flanged L-track holds down sound and heat insulation layers on the floor and holds the wall panels, so the cabinets are modular and removable.
+  - Victron solar controller and inverter.
+  - One layer of Thinsulate: two layers lose loft and the air gap a Low-E layer needs.
+  - **For this build:** L-track floor anchoring keeps cabinets removable, which suits the passenger van.
+
+### Takeaways for the model and docs
+- **Next backlog candidates:**
+  - Southco M1 latches on the drawer fronts (already listed)
+  - a removable 80/20 pump/heater module for the outdoor wash-up
+  - a gasoline-heater option, since the van is gas
+- **Ventilation needs rethinking for the full-length top:** there's no steel roof left for a Maxxair. Ask CCV about a fan in the cap.
+
+## Round 9 (2026-11-29, 8:41 AM PT): 18 threads
+Source: forum 5 (RV & Conversions Talk) sorted by views, pages 61–72 (about 240 titles). Titles were filtered by topic and against IDs already cited, then 18 threads were read in the user's Chrome.
+
+### Water and the outdoor hookup
+- **#56298 "Fresh water pump selection"** (2017–18), for a 5 gal jug system:
+  - **GeorgeRa:** a 3 gpm Shurflo is smooth with no accumulator when there are 8′+ of ½″ flexible tube to the outlet (the tube buffers pulses). Put a strainer ahead of the pump. His pump sits in the bottom of the B-pillar.
+  - **HuckFinn:** Flojet 03526-144A, 2.9 gpm, 50 psi, about $45, self-priming and fairly quiet.
+  - **Graphite Dave:** a Topsflo TS5 solar centrifugal pump is silent and drains through. It needs a switch and a bleed back to the tank.
+  - **Goofy foot:** a portable 13 gal "Big Kahuna" shower with two sprayers, one for the back doors and one for the side door.
+  - **For this build:** a 2.9–3 gpm diaphragm pump with a strainer. A few feet of ½″ hose between the pump and the hookup port can stand in for an accumulator.
+- **#79362 "Water inlet ideas help"** (2019–24):
+  - **marklg:** every quick disconnect eventually leaks, and a disconnected hose drains back through its fitting.
+  - **hein:** an inside fill overflows when you forget it. He uses pressure fill through a 3-way valve on the pump suction.
+  - **Graphite Dave:** fills inside the slider door with a Milton radiator fill valve at the hose end, and the system is never pressurized.
+  - **GeorgeRa:** never push city pressure into an unvented tank; it can burst.
+  - **For this build:** the jug comes out to be filled, so there's no fill plumbing at all. That's a point in favor of the jug. Put the quick-connect on the outside face and add a drip tray under it.
+- **#104302 "Shurflo water pump won't turn off"** (2021):
+  - The Shurflo 4008's pressure switch shuts off at about 55 psi, and its bypass opens at about 40 psi, full at about 62.
+  - Shurflo's fix for a mis-set switch: back the screw all the way out, then turn it in 9½ turns.
+  - **elemental:** a bypass ("Revolution") pump suits a tiny system with no accumulator.
+  - **For this build:** a bypass-type Shurflo is the right pick for a spray wand with no accumulator. Note the 9½-turn reset.
+- **#91632 "Propane hot water heater inside van?"** (2020–21):
+  - **umamiman:** "vent-free" tankless heaters with an ODS still dump their exhaust inside.
+  - **marklg, citing NFPA 1192:** a non-vented heater is acceptable only if it can run only with the door open, drawing outside combustion air and not exhausting inside.
+  - **Graphite Dave:** a sous-vide stick in a 14 qt Igloo cooler with a 12 V submersible pump makes a portable warm shower with no propane.
+  - **For this build:** a warm-rinse option for the wash-up must sit outside on the ground, or use the sous-vide/cooler trick. Never run a propane water heater inside the van.
+
+### Electrical
+- **#113638 "Alternator charging limiter"** (2022–24):
+  - **blutow:** only a DC-DC (B2B) charger precisely controls the charge current.
+  - **autostaretx:** a "thin wire to limit current" just makes a resistor that heats up, so don't.
+  - **borabora:** holding about 13.8 V reduces charge current but skips cell balancing.
+  - **For this build:** use a DC-DC charger sized well under the Transit alternator's spare capacity (as the earlier notes say).
+- **#64057 "Low temp cut off for lithium charging"** (2018): the BMS handles the cold cutoff. Victron's Cold Charge Disconnect kit opens a relay for every charge source. One owner ran an LFP bank to −4 °F with charging blocked.
+  - **For this build:** pick an LFP battery whose BMS has low-temperature charge cutoff, or add a cold-charge relay.
+- **#140820 "Choosing a house system battery voltage"** (2025, 5 pages):
+  - **blutow:** chose 12 V because the gas heater, fridge and Maxxfan are 12 V-only.
+  - **Midwestdrifter:** under about 1.5 kW of charging and 3 kW of output, higher voltage buys little. 48 V pays off above about 10 kWh and 8 kW.
+  - **sprint2freedom:** with 24 V you lose house-to-engine jump starts, and there's no 24 V Maxxfan.
+  - **For this build:** 12 V is the right call. The NRX 80C, a gasoline heater and the lights are all 12 V.
+- **#93921 "Can I wire two DC fuse blocks in series?"** (2021): feed the second block from a fused output of the first, or wire both blocks in parallel from the bus. Size each feed wire for that block's total possible load (hilld's example: 80 A + 40 A in series needs 2 AWG to the first block).
+  - **For this build:** one 12-way fuse block is likely enough. If you need a second, feed it from a fused output of the first.
+- **#94324 "Conduit suggestions for van build?"** (2021–25):
+  - **hein:** Smurf tube (ENT) for every 120 V run, with grommets through metal and edge guard on metal edges.
+  - **Airtime:** ENT is rated to about 50 °C ambient.
+  - **marklg:** split loom isn't listed for 120 VAC.
+  - **Graphite Dave:** SOOW cord needs no conduit.
+  - **For this build:** run 12 V in split loom along the 80/20 slots (or T-slot covers). Any 120 V goes in SOOW cord or ENT, never bare in the frame.
+
+### Passenger van specifics
+- **#95637 "Permanently insulating passenger Sprinter windows?"** (2021):
+  - Don't spray-foam onto glass; it warps panels and makes glass replacement miserable.
+  - A second pane without a sealed gas fill fogs. Use a sealed acrylic or polycarbonate inner pane with a breather hole, or insulated shades.
+  - Plasti-dip the glass black behind any panel.
+  - **For this build:** the passenger van keeps its windows. Use insulated covers on the windows behind the cabinets, painted black behind any panel.
+- **#56347 "Wiring question swapping passenger bench for single OEM seat"** (2017–22): the seat harness carries belt-pretensioner and occupancy wiring.
+  - Disconnect the battery and wait 5 minutes before touching seat or airbag wiring.
+  - **For this build:** the factory 2-seat bench stays, so don't cut its harness when building the tall cabinet behind it.
+- **#71903 "How to attach ¼″ ply to slider door?"** (2018–21): rivnuts (M6/M8) in the factory push-pin holes, stainless truss-head screws, and the factory panel as a routing template.
+  - **marky:** use US hardwood-core ply (Appleply) rather than Baltic birch.
+  - **For this build:** the slider's inner panel can be ply on rivnuts in the existing holes.
+
+### Ventilation (the full-length pop top makes this matter more)
+- **#69395 "Flettner wind powered vents vs Maxxair?"** (2018–26):
+  - Passive wind-driven roof vents are silent while driving.
+  - **yetiuk:** a small 19–67 cfm computer fan in a roof duct ran 6 months continuously and kept condensation away.
+  - **For this build:** with no steel roof left for a fan, a small DC fan in the CCV cap (if CCV allows a hole) or in a window vent would handle condensation.
+- **#66812 "Aftermarket windows & ventilation"** (2018):
+  - **Midwestdrifter:** cross-ventilation needs a big vent area in light winds; a fan does the moving.
+  - **Dannyboyski:** a closable floor vent with a car air filter pairs well with a roof fan.
+  - **For this build:** open the pop-top windows at one end and the slider at the other, and consider a floor vent.
+- **#101212 "Floor vents"** (2021–22):
+  - **OrioN:** a floor vent plus a roof vent convects without running the fan. He mounts a Ventline vent on the slider-step fascia.
+  - **hein:** a dust-collection gate valve closes the vent.
+  - **sprint2freedom:** use a chew-proof fine screen against mice and mosquitoes. Check what's under the floor before cutting, and stay away from the exhaust.
+  - **For this build:** a gated floor vent in the slider step riser feeds cool air up and out through the raised top.
+
+### 80/20 and mounting
+- **#89688 "Platform bed options – L-track vs 2x4"** (2020–26):
+  - L-track on rivnuts or bolts into the ribs is plenty strong.
+  - **ckid:** set a plusnut every 8″, with the track in full contact with a horizontal rib.
+  - Double-stud L-track fittings bolt to aluminum angle.
+  - **For this build:** L-track with double-stud fittings is a removable alternative to bolting the 80/20 wall rails.
+- **#82161 "80/20 roof rack"** (2020–21):
+  - **mbsprinter:** 80/20 1575 rails (max 102″ length), tapped ¼-20 with stainless bolts from inside, on ¾″ Dicor tape.
+  - **Danga:** 1 mm rubber glued under the extrusion with Sudal T-Rex.
+  - **For this build:** not needed with the full-length top. If CCV fits rails on the cap, 80/20 rails could carry an awning.
+- **#42572 "Headliner storage/cabinetry attachment?"** (2015–16):
+  - **GeorgeRa:** pulled the headliner to set rivnuts in the ceiling ribs plus an 80/20 1.5×0.75 mounting bar. High-roof maximum roof load is 330 lb.
+  - **psuggmog:** compression posts through the headliner so mounting doesn't crush it.
+  - **For this build:** the tall cabinet's top ties to the roof ribs or pop-top frame. Use compression spacers through any trim.
+
+## Make-up scrape 2 (2026-11-29, 9:04 AM PT): 18 threads
+Source: the rest of the forum 5 "most viewed" list, pages 61–72. These are titles that round 9 didn't read.
+
+### Electrical
+- **#96742 "Any problem connecting house battery directly to alternator?"** (2021):
+  - **Midwestdrifter:** the diagram is fine if you fuse right at the LFP bank. Switch the relay from the alternator's D+ signal. The voltage settings on standard automatic charging relays don't suit LFP.
+  - **autostaretx:** an alternator whose sense wire is at the start battery can overshoot when you tap it directly.
+  - **3Play:** a 2/0 cable straight from a 220 A alternator, sleeved in PEX.
+  - **Graphite Dave:** 300 W of solar and a 255 Ah AGM have covered his needs for 9 years.
+  - **For this build:** stick with a DC-DC charger off the start battery (simplest on a Ford). If you ever tap the alternator directly, fuse at both ends.
+- **#98376 "Do I really need a 3,000 watt inverter charger?"** (2021):
+  - **blutow:** check the battery's continuous discharge rating as well as its amp-hours.
+  - **45Kevin:** 12 V loads don't go through the inverter.
+  - **Kajtek1:** cheap "3000 W" inverters ship with undersized #8 cable and overheat.
+  - **cobratom:** a bigger inverter/charger buys charge rate (Samlex EVO-3012 charges at 130 A) and a 30 A transfer switch.
+  - **For this build:** with no interior kitchen (cooking is on the Roam case's stove) and a 12 V fridge, a small inverter (1,000–2,000 W) or none is enough. Spend on battery and solar instead.
+- **#115702 "Electrical System Design"** (2022):
+  - **blutow:** an abrupt BMS cutoff can spike and fry an alternator. A small AGM on the alternator side is the accepted, if clunky, fix.
+  - **Midwestdrifter:** 12 V LFP batteries in series drift out of balance.
+  - **Graphite Dave and colddude:** a vehicle-powered inverter feeding the house charger, an approach Dave carried from his Sprinter to his Transit, avoids heavy cable runs and alternator worries.
+  - **gltrimble:** a Balmar regulator with load reduction.
+  - **For this build:** a DC-DC charger with a proper input avoids the BMS-cutoff spike problem. Dave's inverter-charger method is the low-risk alternative on the Transit.
+- **#81763 "Help setting up LiFePO4 system w/ Victron components"** (2019–20):
+  - BMV-712 synchronization settings.
+  - **Midwestdrifter:** a 170 Ah LFP battery draws about 45 A at mid charge. More than 60 A for over 30 minutes stresses a stock alternator.
+  - A Victron BatteryProtect, driven by the BMV, can cut charging.
+  - **For this build:** a 30–50 A DC-DC charger is gentle on the Transit's alternator and charges a 100–200 Ah bank well on a day's drive.
+- **#32441 "Wire size from alternator to inverter"** (2014):
+  - Tinned marine cable, hex crimps and adhesive-lined heat shrink.
+  - Don't use speaker wire or solid wire in a vehicle; vibration breaks it.
+  - **For this build:** tinned, finely stranded marine cable and a hex crimper throughout.
+
+### Heaters
+- **#43211 "Espar D2 location advice"** (2015–16):
+  - **sprocket3:** a bracket above the floor stops the base gasket from sealing. Mount it on flat sheet metal.
+  - **GeorgeRa:** CO risk comes from exhaust re-entering through openings, or from a leak at the exhaust joint if that joint isn't below the floor.
+  - **Inertiaman:** heat spreads evenly in a van, so an under-seat location is fine.
+  - **Daybreak Express:** a Webasto AirTop 2000 under the passenger bench, with Thinsulate.
+  - **For this build:** under the factory bench, sealed to flat floor steel, with the exhaust well away from the slider and windows. A gasoline Espar or Webasto suits the gas Transit.
+- **#99616 "Espar S2: diesel smell from heater"** (2021–24):
+  - The cabin air side and the combustion side are separate, so smells come from a broken base gasket, an exhaust leak under the van, a fuel-line leak, or the seat base pulling a vacuum.
+  - Run a CO detector regardless.
+  - **For this build:** seal the base gasket, keep the fuel lines short and hard, and fit a CO alarm. You need one anyway for cooking inside.
+
+### Ventilation
+- **#40765 "Window 12 V vent fan – removable"** (2015–20):
+  - A 5″ computer fan moves about 225 cfm at 3.6 A but is loud (65 dB). Quiet fans move less.
+  - A window insert with bug mesh and a fan gives cross-ventilation.
+  - **Kevin.Hutch:** a factory step vent rattled and let in dust. He used PVC duct with foam filters behind the step.
+  - **For this build:** a removable screened fan insert in a front door window, paired with an open pop-top window, gives cross-flow without a roof fan.
+- **#74739 "Roof vent vs skylight"** (2019–21):
+  - **autostaretx:** a MaxxFan 4500 with a manual lid; lid open and fan off does about 98% of the work by convection.
+  - **hein:** Arctic Tern skylights, and the Maxxair "Mini" (non-opening).
+  - **billintomahawk:** reseal the fan well.
+  - **For this build:** the pop-top canvas does the skylight's job. Ask CCV about a vent or fan in the cap's top.
+- **#38276 "Floor vents"** (2015–20):
+  - **joylesshusband:** make the floor vent opening at least as large as the roof fan's.
+  - **Graphite Dave:** his Transit floor vent is a 4″ square with a screen and a pull-cord cover. It drew worse than his Sprinter's, which he puts down to a shorter "chimney".
+  - **Munmile:** a Beckson port on a box with a 5″ tube for a portable air conditioner.
+  - **For this build:** size any floor vent near the area of the pop-top's open windows, put it low by the slider step, and screen it.
+
+### Insulation and sound
+- **#40216 "Noise and heat insulation"** (2015–17):
+  - **Graphite Dave's floor:** bedliner paint, closed-cell foam in the corrugations, 1/8″ loaded vinyl, ½″ ply bolted to the van, then 1½″ 80/20 bolted to the ply with 1″ rigid foam between the extrusions, 1/8″ Masonite and 3/8″ gym mat. "Plywood is the thermal break between 80/20 and van steel."
+  - **jostalli:** butyl sound deadener only damps panel vibration. With Thinsulate it matters less.
+  - **For this build:** Orton's floor stack is the template for a thermally broken 80/20 floor frame.
+- **#19743 "Closed cell spray foam"** (2012):
+  - Canned foam is messy, and closed cavities can bulge the outer skin.
+  - Do spray foam last, after wires and brackets are in.
+  - **For this build:** use Thinsulate, not spray foam.
+- **#44182 "Is soundproofing worth it?"** (2015–17):
+  - **Roodster:** Thinsulate in everything, doubled in the big panels and doors, made the van very quiet with no deadener.
+  - **dryerex:** Dynamat on all panels.
+  - **For this build:** Thinsulate everywhere, plus a few butyl patches on big drumming panels.
+
+### Mounting and layout
+- **#35629 "L-track mounted three panel bed?"** (2014):
+  - **d_bertko:** put posts to the floor under the bed rails so the wall track doesn't carry the load.
+  - Double-stud L-track fittings take angle supports.
+  - **For this build:** the cabinets already stand on the floor, so wall attachment is only for side load.
+- **#9120 "Roof/ceiling fasteners"** (2009):
+  - Rivnuts or plusnuts fit the roof cross-members' pre-drilled holes. Plusnuts are better in thin sheet; ¼-20 fits a 3/8″ hole. The existing holes are recessed, so the flange sits flush.
+  - **For this build:** tie the tall cabinet's top to the roof ribs with plusnuts in factory holes, if any rib remains outside the pop-top opening.
+- **#126674 "North/South or East/West bed"** (2023–24): most tall sleepers prefer north–south, to avoid climbing over a partner.
+  - **For this build:** the crosswise bed is about 69–70″ wall to wall. Make sure that fits the user and partner (they chose it). The fold-down panel side gives a way out without climbing over.
+- **#113208 "Help with seating & galley configuration"** (2022–25):
+  - **blutow and Midwestdrifter:** design for crash safety; heavy items must be restrained.
+  - **goldihop:** a Westfalia-style layout keeps open floor.
+  - **For this build:** strap the jug, fridge and Roam case. The design already has notes on each.
+- **#47312 "Lets talk basics: windows, seat swivels, fans"** (2016):
+  - **GSWatson:** polyiso is better than styrofoam (fumes in a fire, squeaks). Peel the foil before gluing. Reflectix needs an air gap.
+  - **hein:** fan adapters for roof bumps.
+  - **For this build:** use polyiso over XPS wherever rigid foam goes.
+
+## Round 10 (2026-11-29, 9:26 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 73–86 (about 280 titles, 148 on topic and not yet cited). Weighted toward propane and gasoline heaters, since the user's kitchen runs on a 5 gal propane cylinder and the Transit is a gas van.
+
+### Propane (the user's 5 gal / 20 lb cylinder)
+- **#105270 "Propane setup"** (2021–23): a 1 lb bottle unscrewed after cooking dumped enough gas to fill the van.
+  - **marklg:** NFPA 1192 calls for a locker for any size tank inside, with two vents (one at the bottom for propane to escape, one for fresh air). His own scare: on a hot day in Phoenix the OPD valve on a tank in his hatchback let go and instantly filled the car. "Under the van in a vented enclosure sounds OK."
+  - **borabora:** gas-tight caps for stored bottles.
+  - **For this build:** never carry the 20 lb cylinder loose inside. Use a sealed locker vented at the bottom and top to the outside, or mount it outside or under the van. Disconnect at the cylinder outside.
+- **#10367 "Propane tank and remote fill setup"** (2010):
+  - **OrioN:** moved his spare tire to the rear door and put two 36 lb tanks (12″ × 32″) underneath.
+  - **Rock:** Sportsmobile fitted a 26 lb Manchester under-chassis tank, with a lockable POL valve box (4″ × 6″ door) in the lower side panel, a solenoid shutoff switched from inside, and LP and CO sensors.
+  - **For this build:** the permanent version is an under-chassis tank with a fill box. That's bigger than needed for a two-burner stove, but it removes the cylinder problem.
+- **#33875 "Single burner propane vs butane stove"** (2014):
+  - **bstory:** gasketed propane lockers for 5 or 10 lb tanks, one by the kitchen and one under the bed for cooking outside. Turn the tank off when not cooking.
+  - **d_bertko:** keep serious cooking outdoors (heat, smoke, mess); a high-output two-burner stove outside.
+  - **For this build:** a 5 lb cylinder in a gasketed locker inside the fixed section would serve inside cooking, with the 20 lb kept outside for long stays. The Roam case's quick-disconnect makes swapping easy.
+
+### Heaters for a gasoline van
+- **#138803 "Heater options for gasoline Sprinter"** (2025):
+  - **The options:** a gasoline Espar or Webasto tapped into the fuel tank, a diesel heater with its own tank, or a Mr. Heater Buddy (portable propane).
+  - **blutow:** an Espar B4 (petrol) ran 1,500+ hours over 3+ years before its first service, much of it above its rated altitude.
+  - **250912a:** Espar Airtronic AS3 B2L 2 kW gas heater; "buy it once."
+  - **Shawn182:** diesel with an external 2 gal tank. Heater Buddys use costly bottles, put moisture in the van, and shouldn't run while sleeping.
+  - **marklg:** NFPA 1192 doesn't allow fuel tanks inside except a propane locker.
+  - **For this build:** a gasoline Espar or Webasto drawing from the Transit's tank (a fuel-tank standpipe kit) avoids a second fuel tank inside. A diesel heater needs its tank outside or in a sealed locker.
+
+### Electrical
+- **#143851 "Lithium battery fire in Sprinter conversion"** (2025):
+  - **blutow:** a separate BMS with a cutoff is easy to install or configure so it silently doesn't work. The likely cause was charge voltage too high or an unbalanced cell.
+  - **Midwestdrifter:** for a battery in thermal runaway, water is your friend once nearby flammables are out. Don't breathe the smoke.
+  - **jstar89crx:** Victron's Lynx BMS has a mechanical disconnect.
+  - **For this build:** choose an LFP battery with an internal BMS (or a properly configured external BMS with a contactor). Set charge voltages to the battery maker's spec and carry an extinguisher.
+- **#56849 "How do you secure your house battery?"** (2017): a 180 lb AGM is a deadly projectile.
+  - Options: an 80/20 frame, a welded angle frame through-bolted to the floor, or 1/8″ angle "fences" plus hold-down straps.
+  - **Inertiaman:** TIG-welded cages through-bolted inside the seat pedestals.
+  - **For this build:** an 80/20 or angle cradle through-bolted to the floor with a threaded hold-down bar rather than a ratchet strap.
+- **#121361 "Best options with DC-DC?"** (2023–26):
+  - **wankel7:** with 200 Ah LFP on a 180 A alternator and 20 ft of 2 AWG, wire resistance kept charging near 70 A without a DC-DC charger. At 560 Ah he saw over 120 A and needed one.
+  - **johncelliot:** Redarc BCDC1250D (50 A).
+  - **blutow:** place the DC-DC charger near the house battery; input-side voltage drop matters little.
+  - **For this build:** a 30–50 A DC-DC charger next to the battery in the electrical bay, with a breaker right beside it.
+
+### 80/20 and cabinets
+- **#145829 "Cabinetry – materials and methods, 2026 edition"** (5 pages):
+  - **Midwestdrifter:** compares wood, metal and composite.
+  - **blutow:** welded ¾″ thin-wall tube frames skinned in ¼″ hex ply and bamboo on rivnuts. Thin steel bends and absorbs crash energy, so it asks less of the anchors.
+  - **hein:** expanded PVC glued with CA, which has held up since 2013 (a new Transit galley too).
+  - Honeycomb aluminum panels are light but costly.
+  - **For this build:** 80/20 stays the choice for the moving bed parts. Expanded PVC is a light option for non-structural panels (drawer fronts, end panels).
+- **#83713 "Clarification on T-slot extrusion systems"** (2020–23):
+  - T-slot profiles of the same nominal size from different makers often aren't interchangeable (Bosch-Rexroth, Blocan).
+  - **GeorgeRa:** uses only 80/20 for the 2° drop-lock.
+  - **Graphite Dave:** other T-slot brands also have the 2° feature. Even so, fasteners loosened until he switched to elastic stop nuts.
+  - **For this build:** buy all extrusion and fasteners from one system (80/20 or one compatible supplier) and use elastic stop nuts where possible.
+- **#38976 "80/20 hinged panel bed advice"** (2015):
+  - **Graphite Dave:** a full-width continuous aluminum hinge (McMaster, no holes, drill your own), stainless flat bar with knobs, and 3-hole economy nuts.
+  - **GeorgeRa:** 80/20 #2053 spring-pin latches, and 5370 stanchions with 1″ tube.
+  - **For this build:** a 2053-style spring-pin latch is a clean positive lock for the fold-down panel's stowed position.
+- **#66162 "Blade for cutting 80/20"** (2018): always clamp the work.
+  - **Graphite Dave:** an unclamped piece jammed and threw. Blades: Skarpaz NF121N, then PopularTools NF1210 (12″, 100 tooth), with Lenox wax and Tap Magic for aluminum.
+  - **For this build:** a 100-tooth non-ferrous blade, clamped stock, and wax or cutting fluid.
+- **#73327 "Galley cabinet mounting in sliding door area"** (2019–21):
+  - **kcshoots:** a floor tie-down about 12″ ahead of the slider opening and 3″ inside the step, plus the tie-down just behind the slider, held his cabinet solid enough to pull himself in by it.
+  - **Dave D:** two ¼-20 bolts into the pillar, M8 into a stock tie-down, and an M12 into the stock bench-seat bolt location.
+  - **For this build:** anchor the fixed 24″ section (jug and hookup) to the tie-downs and seat-mount threads around the slider, since there's little wall there.
+- **#6666 "Bolting to floor"** (2009):
+  - Through-bolt anything tall or heavy that can pry.
+  - Drill a pilot hole from below to be sure you miss things.
+  - **d_bertko:** 120 holes for L-track with ¼″ stainless bolts and large washers.
+
+### Fridge, insulation, ventilation, plumbing
+- **#36655 "Anchoring a chest fridge"** (2014):
+  - Four corner anchors stop X/Y sliding better than one strap.
+  - Handles are the weak link, so a strap over the top is safer.
+  - Use anti-slip matting.
+  - **For this build:** the BF65 is built in, so use a cleat plus a strap or screws into the 1515 floor frame (as the design doc says).
+- **#16600 "Fridge vents"** (2011):
+  - A 2-way absorption fridge wanted 30 sq in of vent top and bottom.
+  - **cedarsanctum:** a compressor fridge didn't need outside venting.
+  - **NBB:** even vented, a lot of heat stays inside.
+  - **For this build:** the BF65 is a compressor fridge, so the chimney to the top grille is the right approach and there's no hole through the body.
+- **#101986 "Van insulation thermodynamics"** (2021):
+  - Reflectix needs at least an inch of air gap (per a Reflectix rep) and is nearly useless below about 100 °F.
+  - 2″ of closed-cell spray foam still heat-soaks in a few hours.
+  - Insulation that gets wet dries slowly, which risks rust.
+  - **For this build:** Thinsulate, window covers, and ventilation; skip Reflectix.
+- **#47183 "Van air vent fan vs Maxxfan?"** (2016–19):
+  - **Paul_E_D:** a small Ventline fan plus cracked windows cooled the lower van and let the fridge cycle off, though air drawn in at window height worked worse than a stepwell intake.
+  - **Midwestdrifter:** large roof cuts need structure replaced.
+  - **For this build:** a stepwell floor intake is the key piece of ventilation under a pop top.
+- **#95186 "PEX vs braided nylon"** (2021): braided vinyl band clamps leak in the cold until re-tightened. PEX-A expansion fittings stay tight and the tube survived freezing solid.
+  - **hein:** Versilon C-544-A flexible pressure tubing.
+  - **For this build:** PEX-A or quality pressure tubing with proper fittings from the pump to the hookup, not vinyl and band clamps.
+
+## Make-up scrape 3 (2026-11-29, 9:50 AM PT): 18 threads
+Source: forum 5 sorted by views, continuing from page 87. Weighted toward the heater, battery, floor and mounting questions still open in the backlog, plus two more propane threads.
+
+### Heater (gasoline Espar or Webasto for this van)
+- **#25279 "Choosing an Espar"**:
+  - An Airtronic should run at high power at least half the time, or it fouls.
+  - It takes 75 mm ducting.
+  - **OrioN:** a D4 that idled 75% of the time fouled its glow pin.
+  - **For this build:** don't oversize. A 2 kW B2 suits a 148″ low roof.
+- **#126853 "Espar 2kw or 4kw for sprinter 170 extended?"** (2023–24):
+  - **blutow:** a 4 kW B4 petrol unit with altitude compensation, in a 170 with a lightly insulated floor. It kept up easily into the single digits °F, and has run over 1,000 hours without service. He keeps the intake and exhaust very short, with no muffler, for high altitude.
+  - **OrioN:** never mount a heater in the seat base. It's hard to service, it concentrates the heat, and hard hose bends hurt performance. His sits behind the sliding door, pointing forward, where it dries the wet floor and gear.
+  - **Tim Hodgson:** two 2 kW heaters in a 170 4x4; both run at −17 °F, and one is turned down to 55 °F overnight.
+  - **Franny:** set the altitude table in the mountains, or the heater cokes up.
+  - **For this build:**
+    - With the pop top down, 2 kW should be enough.
+    - The pop-top canvas loses far more heat than the steel roof, so in real cold keep the top down at night.
+    - A gasoline heater with altitude compensation (Espar B2/B4 high-altitude kit) matters for mountain trips.
+    - Mount it where it can be serviced, not in a seat base.
+- **#37334 "What is the best heater that is QUIET??"** (2015):
+  - **RonR:** an external Propex under the floor behind the slider step is much quieter than an inside Atwood. Insulate the ducts, and put at least two 90° bends in them, or fan and road noise come straight through.
+  - **GeorgeRa:** an Airtronic D2 steps 850 → 1,200 → 1,800 → 2,200 W and is quiet at 850 W once at temperature.
+  - **Graphite Dave:** a 12 V heated pad under you, run on its lowest settings, while the van stays cold. The fridge then runs less too.
+  - **For this build:** use insulated ducting with two bends, and set the heater's overnight setpoint low. A 12 V heated mattress pad is a cheap, quiet backup on the crosswise bed.
+- **#51020 "Espar under seat, smell at the slider"**:
+  - **Inertiaman:** routed 2 m of exhaust (the D2's maximum) under the chassis to exit behind the driver-side front wheel. That left only a smell at startup.
+  - **For this build:** put the exhaust exit on the driver side, away from the slider and the outdoor wash-up, within the heater's maximum length.
+- **#115515 "Diesel heater exhaust routing"** (2022–24):
+  - **Happy29:** drill ⅛″ drain holes at every low spot so condensate can't freeze and block the pipe. Keep brackets tight to the underbody so they don't snag off-road. With 6 ft of exhaust, the muffler only adds restriction and soot above 5,000 ft.
+  - **ddunaway:** the drain holes were learned the hard way. He stepped up the tube diameter after the muffler to offset the longer run.
+  - **kindnesskillsinthegop:** smelled exhaust even with a Maxxfan pushing positive pressure, so the exit should not sit right under the van.
+  - **For this build:** drill drain holes at the low spots, run the exhaust out to the side, clamp it close under the floor, and keep it clear of the gas tank strap.
+
+### Battery and electrical
+- **#72264 "Lithium battery heaters"**:
+  - A Victron 200 Ah needs 5 °C to charge.
+  - **hein:** use a battery wrap (Kats 22200) plus Thinsulate rather than a stick-on pad.
+  - **For this build:** use LFP with a low-temperature charge cutoff and a built-in heater, or a wrap. Keep it inside the van.
+- **#60998 "Battery location"**: under-van boxes (hein) against inside; either way, keep the battery at moderate temperatures.
+  - **For this build:** an inside electrical bay keeps the battery warm, and is where the backlog already puts it.
+- **#75160 "Electric wiring in floor - Bad idea?"** (2019):
+  - **220629:** fused, properly sized, stranded wire under the floor is fine. Protect it from chafe and from floor screws, and don't hide splices there.
+  - **kcshoots:** made his own slider step trim with a wiring channel (2/0 plus DC circuits). He ran AC, DC and water together in the floor channel, with no splices until they're up in the cabinets.
+  - **Graphite Dave:** three SO cords in slots in the 1″ polyiso floor layer. He split the load across two fuse blocks to cut down on floor wiring.
+  - **For this build:** one floor crossing under the aisle (fridge on the driver side, battery or electrical bay on the other) is acceptable. Use continuous runs in a slotted foam channel or conduit, with no splices. A fuse block on each side keeps that run short.
+- **#114685 "Roof wire pass-throughs"**:
+  - **kcshoots:** an Uxcell watertight box with glands.
+  - Scanstrut DS multi-gland.
+  - **Midwestdrifter:** use a rubber compression pass-through, not a blob of sealant.
+  - **For this build:** solar would go through the CCV cap, not the steel roof. Use a Scanstrut-type gland, plus a service loop long enough for the full pop-top lift.
+
+### Insulation and floor
+- **#47658 "Insulation in cold winter temps"**: Reflectix is useless in winter, and a heater is essential.
+- **#39340 "Floor insulation & redesign"** (2015):
+  - **C O L E M A N F U:** sound deadening in the low channels, then thin insulation, the stock floor, thin insulation again, ¾″ OSB and glued-down hardwood.
+  - **Midwestdrifter:** ½″ closed-cell foam glued under the floor to keep interior height.
+  - **d_bertko:** an Airtronic D2 kept them warm without raising the floor.
+  - **For this build:** with a 27″ bed and a pop top, headroom isn't the constraint, so a ½–¾″ foam floor layer under ply is worth it.
+- **#92446 "Water proofing Baltic Birch Subfloor"** (2020–23):
+  - **GJACK:** Baltic birch comes with water-resistant or waterproof glue. Coat it if it's the former, and seal the edges either way.
+  - **bsqr:** worried about ski-boot water at the edges of track slots, he switched to ½″ HDPE, CNC-cut by hein.
+  - **brownvan:** epoxy didn't cure over the acrylic adhesive on prefinished BB, so test first.
+  - **billintomahawk:** just use exterior-grade ply.
+  - **For this build:** use exterior or marine-glue ply for the subfloor, sealed at every cut edge and slot, especially at the slider (wash-up water) and the rear doors.
+
+### Mounting and L-track
+- **#42808 "L-track pointers, please"** (2015):
+  - **d_bertko:** swivel rings for temporary tie-downs, threaded studs for long-term furniture, double studs for critical loads, and adaptor plates. Floor track is flangeless, routed flush and through-bolted; wall and ceiling track is flanged, on rivnuts, so the flanges also hold the panels.
+  - **220629:** if cabinets aren't meant to come out, L-track is expensive overkill.
+  - **For this build:** the 80/20 cabinets bolt down permanently, so skip floor L-track under them. Use short wall L-track runs for the mattress-pad straps and cargo at the rear doors.
+- **#26536 "Mounting L-Tracks to walls..."** (2013):
+  - **d_bertko:** floor track through-bolted with stainless spreader washers, wall track on rivnuts every 4″ or so, and ceiling track at the rib intersections.
+  - **220629:** L-track is so rigid that its fasteners see mostly shear. Mercedes uses three per 5 ft.
+  - **Graphite Dave:** with no thermal break, his 80/20 sits near outside temperature on cold nights. Put wood between the frame and the body.
+  - **For this build:** rivnut the wall track into ribs, and add plywood breaks wherever 80/20 touches steel. The second point is already in the insulation notes.
+- **#91768 "Fixing overhead cabinets"** (2020–22):
+  - **pbansen:** 5/16″ rivnuts in the wall and ceiling ribs, connected to the 80/20 overhead frames with aluminum angle, plus 10-24 rivnuts for the wall panels. Headless 10-24 screws ground to a point locate the panel holes.
+  - **Graphite Dave:** a cardboard template tapped over Plusnut heads.
+  - **Philip53:** a wedge washer where the frame meets the curved ceiling.
+  - **marky:** be careful reusing existing holes in the ribs.
+  - **For this build:** the 51″ tall cabinet is scribed to the roof. Tie its top to the wall ribs with 5/16″ rivnuts and aluminum angle, using wedge washers where the wall leans. Use the pointed-screw trick to mark the wall panels.
+
+### Solar under a pop top
+- **#102998 "Rooftop solar panel - minimum air space?"** (2021):
+  - **autostaretx:** at least 1″ of clear airflow under rigid panels. Flexible panels glued flat run hot and die sooner.
+  - **marklg:** flexible panels bonded to twinwall polycarbonate, on 3D-printed ASA brackets with VHB tape and screws, so they can be replaced.
+  - **For this build:** with a full-length pop top, any solar sits on the CCV cap and adds weight to the lift struts. Ask CCV about rack points and the weight limit. A flexible panel on twinwall with a small air gap is the lightest option.
+
+### Propane (the user's 5 gal / 20 lb cylinder)
+- **#105471 "Small kink in propane line bend - is it ok?"** (2021):
+  - **ctmcdaniel (professional):** kinks in a fuel gas line that vibrates are "very much not okay"; they work-harden and crack.
+  - **Cheyenne:** above the regulator, replace it; below, use a compression elbow and leak test.
+  - **marklg:** have a propane shop inspect and leak-test the system.
+  - **For this build:** the Roam stove runs from a hose on a quick-disconnect, with no hard line in the van. Use a UL 21 propane hose, keep it supported and off sharp edges, and leak-test the quick-disconnect with soapy water.
+- **#123429 "How Do I Refill a 5lb Propane Tank?"** (2023): decanting from a 20 lb to a smaller cylinder needs proper fittings, and the check valves fight it.
+  - **Diver160651:** an adapter unscrewed in the wrong order dumped unregulated propane.
+  - **For this build:** exchange or refill the 20 lb cylinder at a station. Don't decant. If a small inside-locker cylinder is added later, have it filled at a station too.
+
+## Make-up scrape 4 (run 2026-11-29, 12:55 PM PT; scheduled for 10:34): 18 threads
+Source: forum 5 sorted by views, pages 87–100 (156 on-topic titles not yet cited). This run and make-ups 5–7 fired while the session sat idle and ran back to back once the user returned. Weighted toward propane mounting (the user's open question), latches and floors.
+
+### Propane: where the cylinder goes
+- **#13951 "Where did you mount your propane tank?"** (2010–23):
+  - **jackbombay:** behind the rear axle there's room for an 11 gal tank, with a remote fill.
+  - **Vanhandler:** a 12 gal tank in the same spot, with the muffler pulled over an inch and a heat shield on the tank.
+  - **maint:** his RV shop checked an under-mount against the RV code before he finished the plumbing. He had nearly switched to a sealed, vented interior box for a 20 lb cylinder.
+  - **For this build:** an under-chassis tank behind the rear axle is the permanent option. Have an RV or propane shop inspect it.
+- **#82286 "Propane tank passenger side undermount"** (2020–23):
+  - **sparkplug:** a Gas-It 25 L tank (200 × 884 mm) that bolts through the cross members.
+  - **marklg:** UK tanks have different fittings, and without ASME certification US propane shops may refuse to fill them. Buy Manchester.
+  - **For this build:** if you go under-mount, use a US ASME tank (Manchester) with a fill valve the local shop accepts.
+- **#9119 "LP tank mount on under carriage"** (2009):
+  - **d_bertko:** chose a gasketed, vented plumber's propane locker inside the van, holding a 20–40 lb cylinder for the outdoor kitchen. The 20 lb BBQ cylinder leaves room in the padlocked locker for valuables.
+  - **Hit The Road Jack:** a permanent under-mount tank can't be refilled at cheap exchange or fill stations; he carries a 20 lb cylinder in a hitch box.
+  - **For this build:** a hitch box and a vented locker both keep the swappable 20 lb cylinder. That suits the Roam's quick-disconnect better than a fixed tank does.
+- **#32662 "Under the chassis LPG tank mounting"** (2014–15):
+  - **d_bertko:** his used van's under-mount hung low, so refilling meant busted knuckles, and the guard bar showed rock hits.
+  - **Inertiaman:** a Manchester 6811 (42″ × 8″, 6.72 gal usable) mounted on the passenger side above the slider step.
+  - **For this build:** under-mount tanks have to be tucked high with a fill door, and that's a bigger job than a locker or hitch carrier.
+- **#47711 "Propane cooktop"** (2016):
+  - **d_bertko:** RV burners often have half a camp stove's BTUs. Big flames inside are a bad idea, so he cooks big meals outside.
+  - **Graphite Dave:** counter space matters more than a built-in stove. His stove is portable, used at a picnic table, on a fold-down shelf out the slider, or on the counter at the slider so steam goes out the door.
+  - **For this build:** the Roam case already follows this: portable, used at the slider or outside.
+
+### Latches, slides and hinges
+- **#45840 "Southco grabber latches, any good?"** (2016):
+  - **hein:** Southco flush-pull slam latches hold the drawer snug against the face and stop rattles. They look best recessed about 0.030″. Southco adjustable-torque hinges hold up overhead doors with no struts.
+  - **Graphite Dave:** part M1-63 (black, non-locking, for 0.475–0.675″ fronts) at about $11, in a 2″ hole. The last digit sets the front thickness: 4 is for 0.675–0.875″.
+  - **For this build:** for ¾″ ply drawer fronts, use Southco M1-64 (the 4 suffix), or M1-63 with a ¼″ counterbore.
+- **#127937 "Drawer slides and latches – sanity check"** (2024, 3 pages):
+  - **barndoor:** soft-close Blum slides aren't strong enough to also set a Southco latch, so he cut about a third off the latch spring.
+  - **gltrimble:** plastic Southco latches have been flawless for 6 years. The metal ones are heavy and reportedly rattle.
+  - **Airtime:** stainless Southcos don't rattle at all.
+  - **For this build:** plastic Southco M1 latches with ordinary full-extension slides, not soft-close (or trim the spring).
+- **#109058 "Overhead cabinet door hinges and latches"** (2022–24):
+  - **bsqr:** rubber bumpers where doors meet 80/20, and slam latches set to need firm pressure.
+  - **Built.Vans:** Blum Aventos HK lift hardware (hinge, lift, stay and soft close in one).
+  - **Dtronn:** soft duffel-style storage over the bed: no rattles or head strikes.
+  - **For this build:** the tall cabinet's upper doors can use a Southco latch and rubber bumpers on the 80/20.
+
+### Fasteners and mounting
+- **#25572 "Which rivnuts for 80/20?"** (2013):
+  - **Graphite Dave:** ¼-20 pre-bulbed inserts are easier than 5/16-18 and strong enough. Put a wood or plastic spacer between the 80/20 and the body, with one bolt into the van and one into the 80/20, so there's no metal path.
+  - **autostaretx:** set PlusNuts with a hardened bolt tool, about 6 ft-lb on a ¼-20.
+  - **For this build:** ¼-20 PlusNuts in the ribs, with a thermal-break spacer block between the van and the 80/20.
+- **#111189 "L-track in floor, how did you do it?"** (2022):
+  - Drill pilot holes up from below, or lay the track on the bare floor and drill only the ends as locators.
+  - **99sport:** put rivnuts on the tops of the corrugations. A fastener in a valley needs a spacer, or it won't hold preload and will loosen. Use a ⅛″ bit with a drill stop so you can't hit the fuel tank.
+  - **For this build:** anchor the cabinet floor rails on corrugation tops or factory tie-down points, with spacers anywhere else.
+- **#113537 "Best screws for roof ribs and second skin?"** (2022):
+  - **Midwestdrifter:** 10-24 rivnuts beat screws for panels. Mark panel holes with a center spike, and vacuum up metal shavings before they rust.
+  - **3Play:** piercing-point screws leave no shavings. Stainless screws in plain steel speed up corrosion and are weaker anyway.
+  - **For this build:** 10-24 rivnuts for wall panels, zinc-plated rather than stainless fasteners into the steel, and a magnet and vacuum after every hole.
+- **#10881 "Building wall, how do I attach to the frame?"** (2010): use grade 5 or better bolts in rivnuts where loads matter (in a crash, cheap bolts shear), plus locking nuts. Prime every drilled hole. Steel rivnuts, not aluminum.
+  - **For this build:** grade 5 or 8.8 hardware and nylon-insert nuts on the 80/20 floor anchors.
+
+### Floors
+- **#84595 "Need flooring thoughts (stock vs ply, insulating)"** (2020), on a 2018 passenger van:
+  - **JIB:** 1½″ XPS wrapped in thin Thinsulate under the stock floor, bolted back down to the factory rivnuts with 70 mm M8 bolts and crush spacers.
+  - **99sport:** ¾″ polyiso on top of the ribs, with the factory floor over it. Leaving the valleys open lets moisture escape; he found no rust after years.
+  - **marky:** 1″ Foamular 250 under ½″ underlayment, bonded with SEM 1K seam sealer.
+  - **For this build:** keep the passenger van's composite floor as the top layer over ½–¾″ foam, using longer bolts with crush spacers at the seat and tie-down points.
+- **#55095 "Flooring – please prevent me from making another mistake"** (2017–20):
+  - Thin ply left lying flat in a van warps.
+  - **Goofy foot:** ½″ marine ply bolted down stiffens the floor.
+  - **TooMuchHair:** Huber AdvanTech (19/32″) resists moisture far better than OSB.
+  - **For this build:** marine or AdvanTech-type panel, sealed, if the factory floor is replaced.
+- **#78021 "Flooring – before or after lower cabinets?"** (2019–26):
+  - **Graphite Dave:** full floor first. Bolt the ply to the D-ring holes, the 80/20 floor frame to the ply, and the cabinets to that frame, so it's all one 80/20 structure.
+  - **mtncrawler:** before laying the floor, set a grid of 3/8-16 T-nuts under it in the cabinet zones.
+  - **ehamilton65 (Nov 2026):** 1″ XPS over the whole floor with HDPE thermal-break pucks under the 80/20 legs.
+  - **For this build:** lay the insulated floor first, then the 80/20 floor rails on HDPE pucks, anchored at the tie-downs.
+- **#52110 "Well designed floor layers"** (2016):
+  - **hein:** minicell foam, ⅜″ in the corrugations plus ¼″ or more over them. It's waterproof, doesn't off-gas and meets FMVSS 302.
+  - Mercedes' body builder guide shows a recommended floor insulation stack.
+  - **For this build:** minicell in the corrugations is the moisture-proof base layer.
+- **#79591 "Factory floor removal and reinstallation"** (2019):
+  - **gth853s:** drilled out the floor rivets, set rivnuts, and used countersunk ¼-20 flat heads so the floor comes up again later.
+  - **Midwestdrifter:** furring or spacers around bolts through insulation, so the floor doesn't sink.
+  - **For this build:** a removable floor on rivnuts makes later wiring under the floor easy (see #75160).
+
+### Layout
+- **#96751 "Galley location debate: driver's side or sliding door?"** (2021):
+  - **kcshoots:** the counter at the slider can jut into the door area for more counter; it becomes a bar for outdoor cooking.
+  - **Graphite Dave:** seven reasons for the slider side, including the view, steam going out the door, and passing things to people outside.
+  - **gltrimble:** ½″ Baltic ply under the factory floor extends over the step well to support a galley there.
+  - **For this build:** the slide-out counter and the Roam at the slider are the classic arrangement. If the fridge moves to the rear bay, the fixed jug section moves 15″ into the slider opening, and per kcshoots that's workable.
+
+## Make-up scrape 5 (run 2026-11-29, ~1:10 PM PT; scheduled for 11:19): 18 threads
+Source: forum 5 by views, pages 87–100. All electrical, aimed at the next backlog item, the electrical bay.
+
+### System design and fusing
+- **#142667 "Roast my wiring diagram"** (2025, 4 pages):
+  - **autostaretx:** fuse each run for its expected current (about 20% over steady state) but never above what the wire can carry. His example: an MPPT making 30 A on 8 AWG gets a 40 A fuse, not 70 A.
+  - The OP's loads: fan, pump, fridge and diesel heater. The heater pulls about 125 W for the 20–30 s glow-plug warm-up.
+  - **For this build:** use the autostaretx rule on every branch: about 1.25× the load, no more than the wire's rating.
+- **#112151 "House battery question"** (2022, 5 pages):
+  - **marklg:** put an MRBF fuse right on each battery terminal; they carry about 2× their rating for 5 s. Size wire generously, and never use wire to limit current.
+  - **Nic7320:** fuses 25–100% above the maximum current.
+  - **For this build:** an MRBF terminal fuse on the house battery, sized for the inverter's surge if there is one.
+- **#38390 "Fuse vs circuit breaker on inverter"** (2015):
+  - **Midwestdrifter:** LFP can push thousands of amps into a short, so the main protection must be able to interrupt it. A class T fuse can break about 20,000 A.
+  - **icarus:** a big inverter doesn't make big loads sensible on a small bank.
+  - **For this build:** a class T or MRBF main fuse at the battery, sized for the inverter (or a ~100 A MRBF if there's no inverter).
+- **#80928 "Y.A.W.D. – yet another wiring diagram"** (2019):
+  - A 125 A terminal fuse on the battery post, then a 60 A breaker as the switch.
+  - A Blue Sea block under the driver seat, beside the factory fuses.
+  - **HarryN:** the order on the negative side is vehicle ground, then the shunt, then every load negative.
+  - **For this build:** every negative goes through the shunt, and the shunt is the only link to ground.
+- **#111744 "Please review electrical diagram"** (2022):
+  - **blutow:** solar needs a double-pole disconnect rated above the panels' open-circuit voltage. With a Cerbo GX and touch screen, the Digital Multi Control isn't needed (it disables remote control).
+  - **HarryN:** many 12 V batteries in parallel with no way to isolate them is a design smell. At that size, go to 24 V or 48 V.
+  - **For this build:** a small 12 V system with one or two batteries is fine. Put a DC-rated double-pole breaker between the solar and the MPPT.
+- **#91069 "Wire gauge selection"** (2020–21):
+  - Use the ABYC wire-size worksheet; voltage-drop choices matter more than ampacity on long runs.
+  - **elemental:** an Espar D2 averages about 34 W on high, so 12 hours is about 34 Ah.
+  - The OP drove Montreal to San Diego and back on the factory 92 Ah aux AGM, running a fridge, fan, heater and pumps.
+  - **For this build:** a gasoline Airtronic overnight is about 20–35 Ah, a sensible number for battery sizing.
+
+### Charging
+- **#103323 "B2B chargers: Sterling 60 A vs Victron Orion 30 A"** (2021):
+  - **blutow:** healthy LFP takes whatever current it's given until almost full, and the BMS is a safety valve, not a charge controller. So the charger sets the rate.
+  - **SSTraveler:** two Sterlings overheated and delivered about 22 A of a rated 30. A Kisae DMT1250 (50 A, with built-in MPPT) under the passenger seat has been solid.
+  - **For this build:** a Victron Orion-Tr Smart (30 A, or two in parallel) or a Kisae DMT1250 (DC-DC plus MPPT in one box). Give it ventilation.
+- **#109271 "Best option to keep the starter and aux battery charged"** (2022–23):
+  - **autostaretx:** the factory relay closes on the D+ (engine-running) signal, so solar on one battery doesn't flow to the other with the engine off.
+  - Fixes: a trickle charger from the house bank, or a DC-DC charger in reverse.
+  - **For this build:** for long sits, a small Victron Orion or a trickle charger from the house bank keeps the start battery topped up.
+- **#53381 "Adding alternator inverter-based charging"** (2017):
+  - **Graphite Dave:** a separate vehicle inverter powers the house charger while driving. Its negative bolts to the chassis at the passenger seat base, while the house 12 V system floats with two wires to every load.
+  - **HarryN:** a DC-DC charger is worth it with a big bank, little solar, long cable runs or mixed battery types.
+  - **For this build:** use a DC-DC charger. Note Dave's method (also on his Transit, per #115702) as the fallback.
+- **#122108 "Victron float and absorption on lithium"** (2023):
+  - **blutow:** holding LFP partly charged without ever reaching the top skips cell balancing, which can lead to early BMS cutoffs. Let it reach full now and then.
+  - Synchronize the BMV-712 after changing to lithium settings.
+  - **For this build:** use the battery maker's absorption and float voltages, and let it reach 100% regularly.
+
+### Hardware
+- **#140054 "Material for mounting inverter / electrical stuff?"** (2025):
+  - **Larry M:** ⅛″ GPO-3 (fiberglass-polyester, flame resistant) for the board.
+  - **oscarvan:** plywood ignites around 500 °F, so by then you're leaving the van anyway; ply is fine.
+  - **blutow:** cabinet skins on hex bolts, removable in 5 minutes, and the main panel on industrial Velcro, so everything is reachable.
+  - **For this build:** a ply backboard is OK, but make the electrical bay's face panel removable with a few bolts. Thinsulate (self-extinguishing) rather than foam around it.
+- **#104354 "Wires from Home Depot?"** (2021–23):
+  - **marklg:** a photo of solid-core Romex under his van that vibration rubbed through and shorted to the chassis. Use stranded SEOOW or SJEOOW for 120 V.
+  - **MyOtherCar:** Del City automotive wire has thinner insulation, so bundles stay smaller; don't use it for 120 VAC.
+  - **For this build:** stranded only; SEOOW for any 120 V.
+- **#81892 "Lever nuts in a van build"** (2019–20):
+  - Wago lever nuts suit low-current lights behind removable panels.
+  - For damp spots or frequent disconnects: Deutsch DT connectors, or crimped butt splices with adhesive heat shrink.
+  - Anderson plugs for the fridge.
+  - **For this build:** an Anderson plug at the fridge, so it can move between the tall cabinet and a rear bay, and Wagos at light fixtures.
+- **#88588 "Inexpensive battery monitor?"** (2020–24):
+  - The AiLi ($40) is a basic coulomb counter with a 100 A shunt and no Peukert or efficiency settings.
+  - **autostaretx:** a Hall-effect clamp version works on the positive cable, but it drifts and needs recalibration.
+  - **For this build:** a Victron SmartShunt (Bluetooth, no display) is the usual step up and fits the electrical bay.
+- **#104921 "Battleborn battery"** (2021):
+  - **blutow:** LFP chemistry is safe, but the energy is large; build DIY packs only if you'll learn it properly.
+  - **autostaretx:** LFP can go to 10% where AGM should stop at 50%. Never charge it below 0 °C unless it has heat or a cold cutoff.
+  - **For this build:** use a packaged LFP with an internal heater or cold cutoff, as the earlier rounds also concluded.
+
+### Lighting
+- **#57052 "Dimmable 12 V LEDs and dimmer switches"** (2017–18): PWM dimmers with recessed pucks and LED strips. Two levels (bright work light and dim lounge light) is the common setup.
+  - **For this build:** two dimmable zones, over the counters and over the bed.
+- **#71151 "Flickering LEDs on 12 V"** (2018):
+  - **ranchworld:** gave every dimmer its own ground wire back to the fuse panel, with no shared grounds and no body grounds, and had no flicker.
+  - **Midwestdrifter:** a half-volt sag (a loose crimp, or a big load like an induction cooktop) makes PWM-dimmed LEDs flicker.
+  - **For this build:** home-run the ground for each dimmer circuit to the negative bus.
+- **#30884 "How clean is isolated house 12 V?"** (2014):
+  - **treehouselab:** a mini-ITX computer on house 12 V for 5 years, with a reset about twice a year from an inductive spike.
+  - **d_bertko:** laptop power bricks tolerate wide inputs.
+  - **For this build:** laptops charge fine from a 12 V USB-C PD charger; no inverter is needed for work.
+
+## Make-up scrape 6 (run 2026-11-29, ~1:20 PM PT; scheduled for 12:04): 18 threads
+Source: forum 5 by views, pages 87–100. Water (the jug and wash-up hookup) and heater reliability.
+
+### Water and the wash-up hookup
+- **#62461 "On the necessity of hot water"** (2018), a jug-plus-sink plan with a pull-out sprayer out the slider:
+  - **sprint2freedom:** a sous-vide stick heats a shower reservoir (or the D2 through a small heat exchanger).
+  - **GeorgeRa:** a 1.5–3 gal insulated tank heated directly by a hydronic heater.
+  - **Graphite Dave:** 800 W heats about 6 gal in about 30 minutes.
+  - **For this build:** warm rinse water at the hookup is optional. A sous-vide in a cooler, or a kettle top-up, covers it without propane inside.
+- **#49844 "How the pros do it – fresh water system"** (2016):
+  - Outside Van puts fresh water in the wheel-arch area. Some builds have no grey tank and drain sinks to the ground, which isn't legal everywhere.
+  - Watch the weight when tanks and the galley sit on one side.
+  - **For this build:** the jug (98 lb full) and the slide-out sit on the passenger side, and the fridge and tall cabinet on the driver side. That's roughly balanced, and moving the fridge to a rear bay shifts more weight to the passenger side.
+- **#50533 "Fresh water tank: what do I need to know"** (2016):
+  - **Graphite Dave:** a pneumatic muffler on ¼″ tube as the tank vent, a ball valve in the slider step as the drain, and a separate shower-water tank heated whole, so no hot and cold mixing.
+  - **GaryBIS:** to winterize, tee the drain off the pump inlet line.
+  - **For this build:** with a jug, draining is just unhooking it. Put a ¼-turn drain on the pump's low point.
+- **#133297 "2-speed 12 V water pump for sink/shower?"** (2024):
+  - **Wrinkledpants:** years of Shurflo 4008 chatter at a trickle were cured by a Shurflo accumulator teed in after the pump.
+  - **Midwestdrifter:** variable-speed pumps with a pressure sensor give smooth 0.5–3 gpm.
+  - **Graphite Dave:** a small solar centrifugal pump, switched on only when needed, so a leak can't empty the tank.
+  - **For this build:** a bypass Shurflo plus a small accumulator ends chatter at low flow. Switch it off at the hookup panel when you're not using it.
+- **#19786 "Conversion house water pump"** (2012):
+  - **david klair:** a Shurflo 4008 on its rubber isolators still pulses loudly enough to hear outside.
+  - **Graphite Dave:** chose a variable-speed pump (Flojet 04405-143 class) with no accumulator, run only when needed.
+  - **For this build:** mount the pump on soft isolators, on the floor frame rather than a panel (panels drum).
+- **#16083 "RV plumbing"** (2011–15): PEX is easy, and holds up to freezing better than PVC or copper. SharkBite push fittings allow do-overs (use brass, not plastic); crimp fittings are cheaper for many joints.
+  - **For this build:** ½″ PEX-A with brass push or crimp fittings, from the jug to the pump to the hookup.
+- **#69699 "Inline water filter for RV system"** (2018–25):
+  - **hein:** a separate 5 gal drinking-water tank with its own spout and NSF tubing was one of his best features.
+  - **ENMeyer:** a touch of bleach before each trip.
+  - **dm07:** caught Legionnaires on a trip; it's 10–30% fatal for older or immunocompromised people.
+  - **Midwestdrifter:** Legionella needs inhaled mist from stagnant water.
+  - **For this build:** sanitize the jug and hose regularly, and don't leave water standing in the wand. Use a separate drinking jug or a filter pitcher.
+- **#98134 "Outdoor shower for Sprinter"** (2021–22):
+  - **Twindaddy:** a Camplux instant propane heater on the rear door, angled for privacy.
+  - **borabora:** a 2.5 gal solar shower.
+  - **marklg:** even 1 lb propane cans shouldn't ride inside unless they're in a vented locker; use brass caps if you must.
+  - **For this build:** the wash-up wand covers rinsing. A Camplux-type heater would run outdoors only, off the same 20 lb cylinder as the Roam stove.
+- **#4867 "Water system questions"** (2008–11): cold-weather travel means winterizing (drain or RV antifreeze) when the van won't be heated.
+  - **For this build:** drain the pump, hose and wand before a freeze, as the hookup note already says.
+
+### Grey water
+- **#69609 "Underbody grey water tank suggestions"** (2018):
+  - **Graphite Dave:** a bottom-inlet grey tank needs no trap.
+  - **ocbones:** a 21 gal grey tank in the spare-tire well of a 140, with the spare on the rear door.
+  - **For this build:** there's no sink, so the hookup drains on the ground like an outdoor shower. If a sink is ever added, use a 5 gal jug under it.
+- **#37897 "Spare tire space for grey water tank"** (2015): move the spare to a rear-door or bumper swing-out (Aluminess) to free the well for a tank.
+  - **OrioN:** the door-mounted spare barely changed handling.
+  - **For this build:** the spare-tire area is also a candidate for an under-mount propane tank (see #13951).
+
+### Heaters (fuel-fired, for a gasoline Airtronic on this van)
+- **#90599 "Espar heater fuel gunk & carbon buildup"** (2020):
+  - **sprint2freedom:** the atomizer screen is a yearly service item for a full-timer; replacing it is easier than cleaning.
+  - **OrioN:** his D4 has run 12 years, with one burner and two blower motors. He cleans with Carbon-Off.
+  - **rollerbearing:** torch off the carbon, then crack the rest loose with a water spritz.
+  - **For this build:** mount the heater where the burner can come out without pulling cabinets (see #126853).
+- **#71487 "Espar fuel line question"** (2018–23):
+  - **avanti:** an upfitter's Rixen install flamed out and smoked until the correct small-bore fuel line was fitted.
+  - **Munmile:** the dosing pump's pulse needs stiff, small, matched tubing to atomize properly.
+  - **For this build:** use exactly the Espar fuel-line kit (or Webasto's): small-bore hard line, no substitute hose.
+- **#45009 "High altitude Espar pump on generic heater?"** (2016–18), from a 144 with a CCV pop top used at 5,000–12,000 ft:
+  - Generic heaters flame out or shut down hot above about 6,000 ft.
+  - **Midwestdrifter:** Espar's high-altitude pumps deliver about 15% less fuel per stroke.
+  - **For this build:** a genuine Espar or Webasto with a factory altitude kit for Colorado use. Generic heaters at altitude are a fight.
+- **#71980 "Rixen D5 Espar system – duty cycle"** (2018): short cycling cokes D5 hydronic heaters.
+  - **Midwestdrifter:** run a heater monthly in the off season so the motor doesn't seize.
+  - **For this build:** run the air heater for half an hour once a month in summer.
+- **#103581 "Espar diesel heater and lithium batteries"** (2021–23):
+  - **Lasertrapper:** on an EcoFlow pack, the glow plug dragged the voltage to 11.5 V, and the heater failed 3 ignition tries and threw a code.
+  - **elemental and kcshoots:** LFP holds voltage better than AGM, especially cold. The cause is voltage sag in undersized wiring or packs, not lithium as such.
+  - **For this build:** feed the heater from the house bus with properly sized wire (10 AWG for its 20 A start fuse), not a portable power station.
+- **#126939 "Espar Airtronic D2 madness"** (2023):
+  - **sprint2freedom:** worn blower brushes cause faults 31 and 33 at around 7 years.
+  - **rollerbearing:** jump the yellow "enable" wire to rule out the controller; Espar's no-start PDF walks the multimeter checks.
+  - **For this build:** keep Espar's troubleshooting manual with the van, and budget a blower motor after 5–7 years.
+- **#95087 "Where to put an Espar if you have an electric seat"** (2021–22):
+  - **99sport:** an Espar recirculates cabin air and takes combustion air from outside. Heating outside air from 20 °F takes about 10× the energy.
+  - **sparkplug:** the D2 can be mounted on its side, exhaust down, glow plug up, which opens up other spots.
+  - **For this build:** with the passenger seat base taken (factory battery and harness), mounting it on its side in a cabinet bay is an option. Check the gasoline Airtronic's allowed mounting angles first.
+
+## Make-up scrape 7 (run 2026-11-29, ~1:30 PM PT; scheduled for 12:49): 18 threads
+Source: forum 5 by views, pages 87–100. Pop top in winter, insulation, ventilation, windows and seating. This is the last make-up run.
+
+### Pop top
+- **#93383 "Pop tops and winter camping"** (2020–21): **the most relevant thread so far for this van.** odingrey has a 144 low roof with a **CCV 4-season pop top**, Havelock wool, a 1″ foam floor and a **Webasto Airtop 2000 STC** (2 kW) under the passenger seat.
+  - At 41 °F outside, with the heater on full and the top up, it was 65 °F downstairs and in the 50s up top.
+  - At 32 °F, after 3 hours of trials (top lowered, a blanket hung across, a fan blowing up, the Maxxair on recirculate), the 2 kW heater still couldn't heat the whole volume.
+  - In the low 20s with 2 people and a dog it was "cold but not unreasonably": high 50s up top, low 60s down.
+  - **kcshoots:** check the rear doors and lower walls, which outfitters often under-insulate, and the frame contact points.
+  - **MT170:** 20+ years in a Sportsmobile pop top; they lowered the top to sleep when it was cold, and the heater then did fine. Also, many Montana and Wyoming campgrounds in bear country allow hard-sided campers only, and a pop top doesn't count.
+  - **For this build:**
+    - The crosswise bed is downstairs, so sleep with the top down below about 40 °F.
+    - A 2 kW heater is right for the van with the top down. With the top up in the cold, either it struggles or you need about 4 kW.
+    - Pack Thinsulate into the rear doors.
+    - Note the hard-sided-only rule for bear-country campgrounds.
+
+### Insulation
+- **#113674 "First step: insulation!"** (2022–23):
+  - **aksotar:** cut every hole in the body first (vents, windows), then deaden and insulate, then run wiring, then build.
+  - **Shawn182:** "insulating" paint like Lizard Skin slows radiant heat but isn't real insulation.
+  - **filmcan99:** Noico on about 25% of panels, Rockwool Safe'n'Sound in the walls, Thinsulate in the ceiling.
+  - **For this build:** the CCV top and any wire glands come first (CCV installs the top), then Thinsulate, then wiring, then the 80/20.
+- **#50405 "Approve my insulation + sound deadening"** (2016–20):
+  - **Mendobob:** 4″ of snow on the van showed every gap in the insulation; snow melted where it was missing.
+  - **This Old Light, on hein's advice:** ⅜″ minicell in the floor valleys plus ¼″ sheets, then the factory ply.
+  - **Graphite Dave's Transit roof:** polyiso with Great Stuff in the gaps, Reflectix with an air space, and a Macrolux twin-wall ceiling.
+  - **For this build:** after insulating, check for gaps with a thermal camera or a snowfall.
+- **#36593 "DuPont Tyvek Thermawrap R5"** (2014–18): polyester batting with a breathable Tyvek face. **d_bertko:** R-5 is light for a van; heat is cheap to make up, but cooling is expensive.
+  - **For this build:** Thinsulate SM600L is the same idea with better documentation.
+- **#54406 "Rigid foam insulation – squeaky?"** (2017):
+  - Foam rubbing on foam or metal squeaks.
+  - **sprint2freedom:** 3M construction seaming tape at every contact.
+  - **Graphite Dave:** glued Rmax with 3M 77, filled gaps with Great Stuff, and used Aerocel flexible foam where it curves.
+  - **For this build:** foam goes only in the floor. Tape every foam-to-foam joint.
+- **#34765 "Foam under fabric on walls"** (2014): 1/8″ ply, then thin Volara closed-cell foam, then vinyl, steam-stretched and stapled.
+  - **glasseye:** heavy MLV fell off its adhesive in roof heat.
+  - **d_bertko:** Reflectix has no real R-value without an air gap.
+  - **For this build:** for upholstered wall panels, white Volara under fabric, and no MLV overhead.
+- **#44071 "Insulation choices – kill me now!!!"** (2015–16):
+  - **hein:** spray foam bridges gaps and traps air pockets at panel seams. Pull Thinsulate strips into the ribs with a string and a shop vac.
+  - **Graphite Dave:** his Transit floor followed Orton's test floor (#40216).
+  - **For this build:** the shop-vac string trick for the roof and pillar ribs.
+- **#74569 "Insulating driver's door"** (2019–22):
+  - **kcshoots:** insulating the front doors noticeably cuts road noise and makes the door warmer against your arm.
+  - **gltrimble:** rear doors are sealed from outside and easy to do; front doors with roll-down windows can let moisture in.
+  - **For this build:** Thinsulate in the rear doors (also #93383), plus the front doors if you can stand the trim clips.
+
+### Ventilation and roof penetrations
+- **#72720 "Exhaust fan for smaller location"** (2019–21):
+  - **Gski:** a 3″ hole with a marine vent and a 43 cfm, 25 dBA computer fan for quiet continuous airflow.
+  - **WannaSprint:** a roof fan barely moves air with everything shut; cracking the slider an inch unloaded it.
+  - **For this build:** a small quiet fan with a matching inlet, since a fan with no inlet moves little.
+- **#128479 "Side ventilation option"** (2024–25): Embassy's Class B uses four sidewall scupper vents with small fans instead of a roof fan, keeping the roof clear for a hatch.
+  - **blutow:** exhaust should be high, where the warm, moist air is.
+  - **For this build:** with the roof taken by the CCV cap, a low sidewall or floor intake plus a high exhaust in the cap or a window is the pattern.
+- **#59699 "Sealant / adhesive for roof penetration"** (2017–25):
+  - Sikaflex 252 bonds and seals, and Jiffy Seal works over a grommet.
+  - **3Play:** nothing sticks to failed silicone or anything it touched. Sand it off and clean with toluene before resealing.
+  - **For this build:** never use silicone on the body. Use polyurethane (Sikaflex) or butyl at any gland through the CCV cap.
+- **#111222 "New, better ways to install Maxxair?"** (2022):
+  - **Lagom:** a wooden frame inside, two layers of butyl tape, metal strips over the flange, then Dicor self-leveling.
+  - **hein:** an adapter raises the joint above pooling water.
+  - **For this build:** not needed with the CCV top. If CCV fits a vent in the cap, ask what sealant they use.
+
+### Windows and stealth
+- **#63788 "Replacing passenger van emergency window"** (2018–Oct 2026): the emergency window behind the driver comes out at its top bolts and clamps.
+  - **TamagoVan:** a CR Laurence T-vent went in with sealant.
+  - **RVBarry (Oct 2026):** AM Auto (Van Windows Direct), Motion Windows, and Mercedes OEM sliders.
+  - **For this build:** if a passenger-van window needs to open, check for Transit versions of the AM Auto or CRL T-vents. An opening window plus the stepwell intake gives cross-flow without a roof fan.
+- **#47718 "Opening window with screen for rear door?"** (2016–21): aftermarket rear-door vent windows exist (Van Windows Direct).
+  - **GeorgeRa:** open rear windows can draw exhaust in while driving.
+  - **For this build:** use an opening rear window only when parked.
+- **#64875 "Is there a way to look stealthy with side windows?"** (2018):
+  - **danpaul000:** his Espar exhaust plume at night gave him away to a polite police officer.
+  - **For this build:** with a passenger van and a pop top, stealth isn't the aim. Insulated window covers do the real work.
+
+### Seating
+- **#96113 "Mounting 2-point seatbelts in a side bench"** (2021):
+  - **Cheyenne:** side-facing seats cause severe hip and pelvic injuries in a crash; the EU banned travel in them in new motorhomes from 2007.
+  - **autostaretx:** NHTSA hasn't crash-tested side-facing seats.
+  - **For this build:** the factory forward-facing 2-seat bench stays the only rear seating. Don't seat anyone sideways on the cabinets.
+- **#60590 "2 person seat"** (2017): shops convert the 3-seat bench to a 2-seater (Shop Dog Motors, New Image Vans, about $860).
+  - **gltrimble:** a 31″ Ford Transit double seat from eBay.
+  - **For this build:** the user's van already has a factory 2-seat bench; the Transit 31″ and 36″ doubles are the size references.
+- **#105979 "Dinette with seat belt / shoulder harness"** (2022–23):
+  - **RVCuisineScene:** a Transit double seat bolted through its tracks with ⅝″ grade 8 bolts, plus a Lagun table.
+  - **Motormad:** a floor-to-ceiling steel bench frame with 12 M12 bolts into 5 mm plates, which doubles as a bulkhead.
+  - **For this build:** the tall cabinet behind the bench is a natural bulkhead. Tie it to the floor and wall ribs firmly enough to stop cargo behind it.
+
+## Round 11 (run 2026-11-29, ~1:45 PM PT; scheduled for 10:17): 18 threads
+Source: forum 5 sorted by views, pages 101–112 (154 on-topic titles not yet cited). The model part of this round was v51 (water pump bay). The electrical bay was skipped because its location depends on the user's fridge decision.
+
+### 80/20 and the bed
+- **#96314 "Total weight of my 80/20 framing"** (2021): a 144 framed in 1515 modeled at 290 lb.
+  - **Graphite Dave:** 1515-ULS weighs 0.079 lb/in ($0.39/in), and 1010 weighs 0.042 lb/in ($0.23/in). The same frame in 1010 would be about 154 lb. What matters is joint stiffness, not bolt strength; 15-series connectors make rigid joints cheaply. Make your own angle connectors from 3/16″ plate, with holes placed so carriage bolts fit.
+  - **kcshoots, motoervan:** all-10-series builds, using 1×2 where loads are higher, and the joint design is what counts.
+  - **For this build:** at about 0.08 lb/in, every 10 ft of 1515 is about 9½ lb. Add an 80/20 weight total to the model's cut list (new backlog item). Use 1010 or 1020 for non-structural pieces, like the panel-storage rails.
+- **#82267 "Bed platform sheeting"** (2020–21): skin options for a welded aluminum frame: ½″ ply, foam-core composite, or hollow-core slab doors cut down and re-edged (Wheeljack).
+  - **99sport:** in a sandwich panel each face carries the bending load, so the core-to-skin bond is everything.
+  - **For this build:** the fold panel is ¾″ ply with edge battens. A hollow-core slab door, trimmed and re-edged, would be a lighter option.
+- **#72466 "Composite panel for bed platform"** (2019):
+  - **Graphite Dave:** each panel framed with 1″ aluminum tube at the ends and 1″ wood edges and stiffener, hung on a 27″ continuous hinge riveted to the tube and bolted to the 80/20.
+  - **julie777, TTMartin:** Harbor Freight tri-fold aluminum ATV ramp sections as bed slats: 30 lb, rated 1,500 lb.
+  - **For this build:** Dave's tube-edged panel on a continuous hinge is the same pattern as the fold-down panel.
+- **#41709 "Anyone with a low roof, custom interior ideas"** (2015):
+  - **Inertiaman:** a low-roof Sprinter has 63.2″ of standing height. Anyone over about 5′3″ ducks, and over about 5′9″ bends.
+  - **For this build:** the full-length pop top is what makes the low roof livable. Cooking at the counter and dressing happen with the top up, and sleeping with it down in the cold (#93383).
+
+### Heater
+- **#52655 "Where did you install your air heater and why?"** (2016–23):
+  - **Wrinkledpants:** under the passenger seat it's easy to rebuild, and blows across the floor like floor heat. Its exhaust exits behind the mud flap, so slush doesn't freeze it, and it takes combustion air from the frame rail like the factory block heater, so the air is clean when driving. It can be aimed at the slider to dry boots, or up to warm the bed at −20 °F.
+  - **For this build:** passenger-seat base or the factory bench base. Take combustion air from the frame rail and exit the exhaust behind a mud flap.
+- **#104540 "Heater under the passenger seat – why diagonal?"** (2021):
+  - **Nightpanda:** moving the D2 from behind the driver seat to under the passenger seat made warm air flow front to back across the whole van, a "huge improvement".
+  - **firebat45:** put his behind the driver-side rear wheel well, exhausting out the back under the bumper, near the bed.
+  - **For this build:** blowing from the front toward the bed works. With the pop top, aim the outlet low and toward the rear.
+- **#52230 "OK to run Espar D2 while driving?"** (2016–25):
+  - Yes, and the manual supports it.
+  - **Wrinkledpants:** frame-rail intake keeps dust out. Start it low and drive up to altitude rather than starting it high.
+  - **borabora:** set a 23-hour maximum timer, because the thermostat makes it easy to forget the heater is on.
+  - **For this build:** pre-warm the rear while driving to camp.
+- **#31321 "Espar locations"** (2014):
+  - **OrioN:** a D2 at 7,500 BTU against a Propex at 6,480: two 8 gal propane tanks last about 4 days running 24/7, while the same space as a diesel tank lasts about 21.
+  - Don't wrap the heater in insulation; its thermistor needs airflow around it.
+  - **For this build:** running a heater on the 20 lb cylinder would drain it in a couple of days of cold weather. The gasoline heater on the Transit's tank is the right call.
+- **#56989 "Factory Espar vs aftermarket?"** (2017–21): Mercedes' factory heater is a D5 hydronic coolant heater.
+  - **Graphite Dave:** Espar service centers couldn't fix it because it uses Mercedes controls; even Rixen's couldn't diagnose them.
+  - **For this build:** an aftermarket gasoline Airtronic with Espar's own controller is serviceable by any Espar dealer.
+- **#42015 "Catalytic heaters"** (2015):
+  - **GeorgeRa:** stay away from any open-combustion heater, catalytic or not, in the living space. It adds moisture and can make CO, and the ventilation it needs defeats the heat.
+  - **Inertiaman:** Propex's Expanse is an 8 L under-chassis propane water heater.
+  - **For this build:** no Buddy-type heater inside, even with the propane on board for cooking.
+
+### Battery
+- **#108364 "LiFePO4 300 Ah heated"** (2022), a price survey running $1,512–$4,499:
+  - **elemental:** Ampere Time says don't charge their unheated batteries below 0 °C at any current. The cutoff can live in the BMS, in an external relay, or in the charger.
+  - **blutow:** a single battery is a single point of failure, since a BMS can die without warning; two batteries add redundancy.
+  - **crockej:** a 300 Ah LiFeBlue died suddenly in the Mojave.
+  - **For this build:** two 100 Ah heated batteries rather than one 200 Ah keeps lights and the fridge on if a BMS fails.
+- **#76835 "Cold charging lithium"** (2019):
+  - **Davydd and hein:** no LiFePO4 charges below freezing without a heat source. "Low-temp" batteries heat themselves from their own charge, so one that's fully drained can't warm itself.
+  - **hein:** seat-heater pads with a digital thermostat, wrapped in Thinsulate, in under-van boxes.
+  - **For this build:** buy self-heating batteries, and don't drain them flat in the cold.
+
+### Solar
+- **#112261 "2-pole solar disconnect switch"** (2022–23):
+  - **Nic7320:** some cheap controllers switch the negative, so a single-pole break can leave parts live; a double-pole breaker covers every case. Some controllers can be damaged by panel voltage with no battery connected.
+  - **Graphite Dave:** a Blue Sea 7208 (15 A) for 13 years. Keep the MC4 connectors off the roof where you can.
+  - **For this build:** a 2-pole DC breaker between the cap's panel and the MPPT. Connect the battery first and disconnect solar first.
+
+### Water and showers
+- **#73889 "Water pump recommendations"** (2019):
+  - **Midwestdrifter:** diaphragm pumps are loud. Fix with hose loops on the inlet and outlet, rubber isolation mounts, and a Thinsulate-lined box. Check valves and diaphragms can be replaced.
+  - **OrioN:** restricting a pump's flow overheats it unless it has a bypass.
+  - **For this build:** v51's pump bay already has rubber feet. Add a hose loop each side and line the bay with Thinsulate.
+- **#115253 "Water fill spout – inside or outside?"** (2022–24):
+  - **AllanB:** a hose under pressure can rupture a tank if the vent can't pass water; vents need a ½″ bore.
+  - **Graphite Dave:** fills inside at the slider with a radiator-fill valve on the hose, and the system is never pressurized.
+  - **For this build:** the jug is filled outside the van, so there are no fill or vent fittings at all.
+- **#128942 "Hot shower discussion"** (2024):
+  - **Wrinkledpants:** six years and 1.7 years full-time, showering at gyms 50% of the time and campgrounds 40%. An XPLR indoor shower into a collapsible dog pool covers the rest.
+  - **Diver160651:** rarely uses his outdoor shower except to rinse muddy gear.
+  - **For this build:** the wand at the slider hookup is the realistic "shower" for rinsing feet and gear. Body showers happen elsewhere.
+
+### Cooking and windows
+- **#83010 "Best 2-burner cooktop"** (2020–21):
+  - **marklg:** the cheapest Dometic drop-in had broken cover hinges in 2 of 3 RV-show units; better models are fine.
+  - **Graphite Dave:** a Camp Chef with 17,000 BTU burners and the regulator on the hose.
+  - **For this build:** the user's Roam has its own built-in two-burner stove. Check its regulator is matched to the 20 lb cylinder's quick-disconnect.
+- **#133214 "XPLR Outfitters 4-season window covers"** (2024): heavy, rigid, magnetic, and reversible (silver out in summer, black out in winter). They cover the windshield and fan.
+  - **Onhiatus:** always crack the fan with covers on, or condensation builds.
+  - **For this build:** XPLR-style covers for the passenger van's many windows are worth the money with a pop top. Keep a vent cracked overnight.
+
+## Round 12 (2026-11-29, 1:57 PM PT): 18 threads
+Source: forum 5 by views, pages 101–112. Weighted toward the user's new electrical plan (a 320 Ah LiFePO4, a Renogy 30 A controller, a 2,000 W inverter, 200 W of solar), plus floor insulation and window covers.
+
+### Inverter and cabling (for the 2,000 W inverter)
+- **#85199 "Inverter size – what did you go with? (poll)"** (2020–21):
+  - **Graphite Dave:** two 1,000 W inverters, one engine-powered and one house. Run a smaller (600 W) microwave rather than buying a bigger inverter.
+  - **billintomahawk:** a Xantrex Prowatt SW600 is plenty for coffee grinders and chargers when cooking and heat aren't electric.
+  - **For this build:** with propane cooking and a gasoline heater, 2,000 W only matters for a hair dryer, an induction plate or power tools. Most of the time the inverter can stay off; its idle draw adds up.
+- **#77843 "Inverter cables"** (2019), for a Xantrex Freedom 2000:
+  - **Shawn182:** build cables yourself from bulk 2/0 with a proper crimper and cutters (about $100 in tools).
+  - **autostaretx:** marine supply houses sell tinned cable and will crimp lugs. Measure each run with a pull-string first.
+  - **HarryN:** a 2 kW system costs far more than the inverter and battery, and pros use 24 or 48 V at that size.
+  - **For this build:** at 12 V and 2 kW, short 2/0 tinned cable with a hydraulic or ratchet crimper. The model's runs are under 3 ft.
+- **#43680 "Inverter installation"** (2015):
+  - **icarus:** 1,200 W pulls about 100 A from 12 V, so wire it straight to the battery with a fuse, not to the under-seat connector box.
+  - Graphite Dave and LooseRocks: cable lengths measured with rope, and lugs from a battery store or a quality crimper.
+  - **For this build:** the inverter feeds straight from the battery through the class T fuse and switch, never from the van's aux connectors.
+- **#143764 "Second opinion for my electrical system build"** (Oct 2025, 4 pages):
+  - **blutow:** an ampacity chart only says the insulation won't melt. Size for voltage drop too. His Victron 3 kW uses doubled 2/0, and he split 4 batteries into 2 banks each with its own 2/0 run.
+  - The OP's batteries are rated 100 A continuous each, so each gets a 100 A MRBF fuse at its terminal.
+  - **For this build:** the battery's continuous rating sets its fuse. If the 320 Ah battery's BMS is 200 A or less, the 2,000 W inverter is limited by it (see the model's check).
+- **#67444 "Critique my electrical system"** (2018), with 360 Ah LiFePO4 and 400 W of solar:
+  - **Letmehelp:** a PWM controller on 400 W of panels in parallel gives about 23 A at 12 V, so 400 W behaves like 276 W. LFP wants charge current near 1/8–1/10 of its capacity (36–45 A for 360 Ah).
+  - **ThomD:** fuse both ends of the house-to-bus link. Wire panels series-parallel to keep amps down.
+  - **For this build:** if the Renogy is the PWM Wanderer, expect about 70% of the panel's rating; an MPPT Rover gets nearly all of it. A 320 Ah bank would like 30–40 A of charge, so solar alone (about 15 A peak) is slow. That's another reason for a DC-DC charger.
+- **#104191 "Battery meltdown… scary"** (2021–22): a Great West Sprinter's house battery cables melted, along with the wires under the van. A shop had left a positive lead loose after generator work, and it vibrated onto the steel battery box. Rewiring with in-line fuses cost $2,500.
+  - **marklg:** an MRBF fuse on each battery terminal.
+  - **For this build:** use a class T or MRBF fuse right at the battery positive, cover the terminals with boots, and keep loose leads off the steel. The battery on its ply shelf helps.
+
+### Grounding and charging from the van
+- **#73045 "AGM starter and lithium house battery – same chassis ground?"** (2019):
+  - **avanti and autostaretx:** a chassis bond is normal, but if more than one house item (the inverter case, the solar) also bonds to the frame, current shares the frame path and shows up as voltage offsets.
+  - **smead:** bonding a 24 V house system to the chassis upset his radio.
+  - **For this build:** one negative path from the house system to the chassis, at the shunt's load side, plus the inverter's case ground lug. No other house negatives to the body.
+- **#72421 "How much can the stock alternator deliver to the house battery?"** (2019):
+  - **Graphite Dave:** Mercedes allows about 40 A for aux charging; respect it. 300 W of solar on an MPPT refills his 255 Ah daily, with alternator charging as a backup.
+  - **For this build:** a 30–40 A DC-DC charger is the safe alternator draw on a Transit too. Ford's upfitter guide sets its own limits; check the BEMM for the 2022 Transit's alternator.
+- **#117603 "Alternator charging cut-off?"** (2023–25):
+  - **HuckFinnAdventures:** a Renogy 40 A DC-DC charger with its enable (D+) input wired through a toggle switch, so alternator charging can be turned off on demand.
+  - **kcshoots:** a 200 A relay switched on by a 90-second delay after engine start lets the batteries settle first.
+  - **For this build:** a Renogy DCC-class 30–40 A charger with an enable switch gives control without stressing the alternator.
+
+### Battery heat
+- **#94211 "Battleborn heated battery"** (2021):
+  - **kcshoots:** four Battle Borns under his van for 4 years; only at 14 °F did the BMS block charging.
+  - **blutow:** heaters that run only on charge current waste the start of a drive just warming the battery.
+  - **borabora:** a battery's thermal mass and its own charge and discharge heat keep it above freezing on most 3-season nights.
+  - **SSTraveler:** a Lithionics 315 Ah with an internal heater and Bluetooth.
+  - **For this build:** the battery is inside the cabin behind the fridge, so it stays far warmer than under-van batteries. A heated battery matters only for winter trips that leave the van cold.
+
+### Mounting
+- **#69583 "Sheet metal thickness for plusnut / rivnut selection"** (2018–20):
+  - **manwithgun:** Plusnuts hold better in thin sheet thanks to the bigger blind-side flare; rivnuts may seal the hole better. Where you can reach both sides, a plain bolt and fender washer is best.
+  - **gltrimble:** a serious rivnut tool plus 60 rivnuts costs less than 60 Plusnuts.
+  - **sparkplug:** M6 well nuts where weather sealing matters.
+  - **For this build:** Plusnuts in thin wall sheet, through-bolts wherever both sides are reachable (the floor anchors), and well nuts at any exterior hole.
+
+### Floor and insulation
+- **#75274 "Thinsulate floor – securing problem"** (2019): PVC furring strips held screws badly.
+  - **GSWatson:** use T-nuts from below or screw into the van floor. ⅜″ ply is too thin; go ½″ or more and join the edges.
+  - **Sunny&75:** ¾″ MDO, biscuit-jointed, through-bolted with sealed washers.
+  - **Robert-NE:** compressed Thinsulate under a floor does nothing.
+  - **For this build:** firm foam (minicell or XPS) under the floor, not Thinsulate, with a fastener into the van at each panel edge.
+- **#61673 "Looking for low profile floor insulation"** (2017–23):
+  - **Midwestdrifter:** ½″ rigid foam plus ¼″ in the rib valleys is the sweet spot. With nothing under the floor, things freeze on it at −10 °C; with ½″, it stays above freezing. Set rivnuts in the factory rivet holes for cabinet anchors.
+  - **Wanted:** slept on a bare floor in German snow and woke "borderline hypothermic".
+  - **For this build:** ½–¾″ foam is enough, and the cabinets anchor at the factory holes.
+- **#114561 "Radiant barriers – the facts"** (2022), quoting Joseph Lstiburek (building-science author): radiant barriers have no R-value. "Insulating" paint and bubble foil aren't insulation.
+  - **Midwestdrifter:** a denser product always conducts more than real insulation.
+  - **For this build:** this settles it: Thinsulate and foam only, no Reflectix or Lizard Skin as insulation.
+- **#52254 "Thinsulate install tips"** (2016–19):
+  - Cut it with sharp fabric scissors (Fiskars), not knives.
+  - 3M 90 spray on both surfaces, let it get tacky, then press. Wear a respirator.
+  - A wire fish pulls it into the ribs; small tight pieces need no glue.
+  - **For this build:** buy scissors and 3M 90, and a respirator.
+
+### Windows and ventilation
+- **#116225 "DIY window covers"** (2022–23):
+  - **Midwestdrifter:** Reflectix (shiny side out) helps in summer. In winter, use a dark side out and ½–1″ of batting; ½″ is the practical start.
+  - **Onhiatus:** foil-foam covers with magnets under gaffer tape, 4 windows in about an hour.
+  - **Pickleball:** Thinsulate AU4002 sewn in fabric.
+  - **For this build:** DIY covers for the passenger van's many windows: Thinsulate in fabric with magnets, light side out in summer and dark side out in winter.
+- **#37999 "Wall covering for winter camping"** (2015):
+  - **RonR:** even thin HullLiner on bare metal turned cold, wet metal into "cool to the touch" with no condensation.
+  - **d_bertko:** ½″ polyiso panels wrapped in fabric, pressed into the windows, were the warmest option in his house.
+  - **For this build:** cover every bit of exposed metal around the slider and door frames with thin liner fabric, not just the panels.
+- **#55675 "Floor vent modification"** (2017):
+  - **julie777:** screen it with metal mesh against mice; it must close for dusty roads. A gate valve (RV dump-valve type), maybe cable- or dash-operated.
+  - **sprint2freedom:** two 4″ screened deck plates; with the fan on high, each one sends a jet of fresh air up past waist height.
+  - **For this build:** two 4″ screened deck-plate vents in the slider step area, paired with the pop-top windows.
+
+## Round 13 (2026-11-29, 2:50 PM PT): 18 threads
+Source: forum 5 by views, pages 87–112 (titles skipped earlier). Weighted toward the fuel-fired heater, the next model item, plus moisture and floors.
+
+### Heater
+- **#36627 "Aux battery AND Espar under passenger seat?"** (2014–21):
+  - **Inertiaman:** fitted a D2, a 115 Ah battery, a 300 W inverter, a battery switch, a socket and a shunt in one passenger seat pedestal.
+  - **ddunaway:** the heater body doesn't get very hot, but its outlet air reaches about 170 °F, so keep anything heat-sensitive away from the outlet duct.
+  - **For this build:** under the bench there's room for the heater. Keep the first foot of outlet duct away from the foam, bags and wiring.
+- **#43917 "Aux cabin heater: help getting started"** (2015–16), a Chinese heater at 6,000 ft:
+  - **Colorado_Al:** a sea-level fuel pump run long above its altitude rating cokes up the burner. Espar sells a high-altitude dosing pump (about $170).
+  - **220629:** run it on kerosene once a year to burn off soot.
+  - **Nasko1:** the fuel pump only worked mounted near the tank; mounted near the heater, fuel ran back and it shut off.
+  - **For this build:** mount the dosing pump close to the tank and angled per the manual, and get the altitude kit.
+- **#93982 "Splitting your auxiliary line for Espar heater"** (2021–24):
+  - **B_rad:** teed a D2 into the factory aux-heater fuel line with no problems, though he rarely runs both at once.
+  - **mean_in_green:** drop the tank and fit a standpipe, which is the permanent fix.
+  - **Kajtek1:** most fuel-line trouble is air leaks on the suction side.
+  - **For this build:** the gas Transit has no aux fuel port, so a gasoline heater needs a standpipe in the tank (drop the tank, or use an installer).
+- **#55202 "Webasto / Espar heater"** (2017):
+  - **sprint2freedom:** the D2 steps through standby, low, medium, high and boost by itself, and takes an insulated van from 25–30 °F to 70 °F in about 10 minutes. Get the muffler.
+  - **kcshoots:** air heaters are the easy route; a muffler is worth it near other campers.
+  - **For this build:** fit the exhaust muffler. A larger heater spends more time on low and sooted more.
+- **#51106 "Propex heat system – how much electricity?"** (2016):
+  - **Capt Jack:** D2 output runs 2,100 BTU (low) to 7,500 BTU (boost), on 0.10–0.28 L/h of fuel. It handled −10 °F in an insulated 144.
+  - **Midwestdrifter:** diesel holds about 1.5× propane's energy per gallon.
+  - **For this build:** a 2 kW gasoline Airtronic uses roughly 0.1–0.28 L/h, so a cold night burns less than a gallon from the Transit's tank.
+- **#83023 "Diesel heater shorting out power"** (2020):
+  - **JoeyB:** "2 kW" is heat, not electrical draw. Draw is about 8–9 A during glow-plug start, then under 1 A.
+  - **RVBarry:** if voltage at the heater is more than 5% below the battery during start, the wire is too small; more than 10% suggests a loose connection.
+  - **For this build:** run 10 AWG to the heater from the fuse block, and check voltage drop at start-up.
+- **#68978 "Webasto DualTop Evo 6 for high altitude"** (2018–25), from a Colorado owner at 10–11,000 ft:
+  - **Wrinkledpants:** run high-altitude heaters at full power for 30 minutes at low altitude regularly, to burn them clean.
+- **#70313 "Espar D2 fault code"** (2018):
+  - The n5i (005) fault came from crossed control wires with the high-altitude kit and an EasyStart Select controller.
+  - **Sdavis:** insulate every unused harness wire individually.
+  - **vanski:** a correct wiring diagram for the 801 controller, the altitude kit and an aux sensor.
+  - **For this build:** follow Espar's own diagram for the altitude kit, and cap each unused wire separately.
+- **#143491 "12 V electric heaters"** (Oct 2025):
+  - **autostaretx:** 600 W from 12 V is 50 A, so 100 Ah lasts 2 hours; DC heaters aren't the way to go.
+  - **marklg:** a gallon of diesel holds 38 kWh.
+  - **mkeys:** a 12 V or low-voltage heated blanket beats a bunk warmer for two.
+  - **gltrimble:** a 350 W heater on shore power keeps a well-insulated van above 50 °F.
+  - **For this build:** even the 314 Ah battery can't heat the van electrically. Use the fuel heater, plus a heated blanket for the bed.
+
+### Moisture, insulation and floors
+- **#33954 "Moisture barrier?"** (2014): most long-term owners skip a vapor barrier and leave the walls able to breathe.
+  - **d_bertko:** spray-foamed walls held up through 1,000 nights.
+  - **surlyoldbill:** two sleepers make a lot of moisture, so always keep some ventilation.
+  - **For this build:** Thinsulate (no vapor barrier), plus a cracked pop-top window or the floor vent at night.
+- **#40166 "Insulation temperature test"** (2015): with 132 °F sheet metal, Thinsulate against the metal then EZ Cool over it ran cooler than the reverse.
+  - **hein:** 3M tests Thinsulate for salt spray, humidity, odor and mold, and it also damps panel resonance.
+  - **For this build:** Thinsulate goes against the skin, and any foil layer goes inside it with an air gap.
+- **#114380 "Flooring for wide temperature changes"** (2022): click vinyl planks gapped and swelled with temperature.
+  - **Oilyhands:** ¼″ ply plus ¾″ of cork underlay under the factory floor, re-bolted with longer bolts at the factory tie-downs.
+  - **hein:** porch paint plus rugs.
+  - **For this build:** keep the passenger van's factory floor as the wearing surface over foam or cork, rather than planks.
+
+### Fridge, frame, wiring, stove, vents
+- **#112410 "3-way fridge install & sealing to wall"** (2022):
+  - Absorption fridges need a sealed box ducted to outside vents.
+  - **maint:** for anywhere in the western US, a compressor fridge wins on solar and on ease of install.
+  - **For this build:** the compressor fridge (BF65 or whatever the user's is) needs only cabin air, so the rear bay's vent slots and gap are enough.
+- **#40660 "Bed support question"** (2015):
+  - **Graphite Dave:** his Transit's four hinged panels, framed in 1″ 80/20 at 30″ height, make a 54″ bed. He uses 80/20 for how easily things bolt to it, not for weight.
+  - **Inertiaman:** compares stiffness (moment of inertia) of angle and tube.
+  - **For this build:** the same panel-on-hinges idea as the fold-down panel.
+- **#57311 "Truly waterproof wire splices"** (2017):
+  - **rollerbearing:** from oceanography work, hot glue inside heat shrink seals splices even at depth.
+  - Adhesive-lined shrink seals battery lugs.
+  - **For this build:** use adhesive-lined heat shrink on every lug and any under-van splice (the heater and pump leads).
+- **#4863 "Safe to cut into seat pedestal?"** (2008): don't cut seat pedestals, because the belt anchors depend on them. Pull the seat to fit things inside instead.
+  - **For this build:** the factory bench and seat bases stay uncut. The heater sits beside or under the bench without cutting its legs.
+- **#39639 "2-burner propane stove for a van"** (2015):
+  - **d_bertko:** outdoor stoves run about 15k BTU on high pressure, while RV cooktops are low pressure. Don't mix their regulators.
+  - **kjg912:** a sheet-metal heat shield behind the stove.
+  - **Graphite Dave:** don't build a stove into the counter; a portable 17k BTU Camp Chef works inside or out.
+  - **For this build:** the Roam's stove regulator must match its burners, and the case's lid panel needs a heat shield (already in the model's note).
+- **#65717 "Solar over MaxxFan / Fantastic Vent"** (2018): panels over fans block the lid, though they do act as a rain cover. Side-venting fans fit under panels.
+  - **For this build:** if CCV fits a vent in the cap, keep the 200 W panel clear of its lid.
+
+## Round 14 (run 2026-11-29, ~5:55 PM PT; scheduled for 3:42): 18 threads
+Source: forum 5 sorted by views, pages 113–124 (158 titles, filtered by topic and against the cited IDs). Weighted toward the fuel-fired heater (this round's model item), 80/20 bed and slide hardware (the last model item), thermal breaks and anchoring.
+
+**80/20, beds and cabinets**
+- **#113052 "Using HD drawer slides with 80/20"** (2022, 1 page): 80/20 linear bearings are poor for cantilevered loads, so use real slides.
+  - **WarPhil:** use very low-profile bolt heads so they don't rub the moving slide member. Accuride 3732 slides are 1½″ tall, which suits 15-series.
+  - **kcshoots:** 1/4-20 × ⅜″ round-head bolts (flanged where it matters) into profile nuts. 60″ lock-in/lock-out slides rated 600 lb carry a 48″ × 6 ft bike deck between two 80/20 wheel-well boxes.
+  - **For this build:** check that the slide bolts for the counter's 3″ slides sit flush, or they'll rub the inner member. Flanged button heads (the same 80/20 3320 style) are fine.
+- **#69066 "High Bed Install Using 8020?"** (2018–21, 1 page): a 45″-high 80/20 bed hung on the wall's two uprights.
+  - **220629:** a steel ledger along the wall with slightly oversized through-bolt holes, so the body can flex; legs to the floor aren't needed.
+  - **pbansen:** 80/20 shines at 90° (cabinets, overhead boxes); shimming it to a curved, leaning wall for a heavy dynamic load is hard.
+  - **For this build:** supports the planned wall ledger under the 3″ butcher-block strip. Let it float slightly in oversized holes rather than tying the 80/20 rigidly to the wall.
+- **#121912 "Fabricated high-bed wall supports"** (2023–24, 3 pages):
+  - **Bbgq:** a sliding, hinged bed platform in Unistrut, with the channel opening sideways (about 4× stiffer that way). Leave about ¼″ of side play in any slide so the body can flex.
+  - **Shawn182:** strut frame with a few wall bolts and four legs to the floor: "beyond rock solid".
+  - **For this build:** the slide + flip design should keep a little side play in the counter slides too; don't shim them tight against the wall rail.
+- **#68812 "Transverse bed ideas better than 2×4"** (2018–20, 2 pages): a crosswise bed is worth it in a 144 and gains little in a 170; you can't use the rear door curve.
+  - **Graphite Dave:** a thin full-width platform could be 1½″ polyiso with ⅜″ ply faces, glued, with wood edges.
+  - **gltrimble:** Transit doubles come in 31″ and 36″ widths.
+  - **For this build:** confirms the crosswise bed in a 148. Polyiso-cored panels are a weight option for the fold-down panel.
+- **#52328 "Cabinet weight reduction techniques"** (2016, 1 page):
+  - **GeorgeRa:** 80/20 framing needs no structural backs; panels are cosmetic only (his are HDPE).
+  - **Graphite Dave:** 15-series with baskets instead of doors, thermally isolated with plywood hangers. LED strip lights ride in the bottom slot on a ⅛″ × ¾″ flat bar slid in from the end.
+  - **For this build:** skip backs on the slide-side cabinets (the wall is the back), and the slot-mounted LED trick fits the lighting backlog item.
+
+**Anchoring and thermal breaks**
+- **#64543 "Length of bolt for bench seat brackets"** (2018, 1 page): with about 1″ of floor added, the seat-bracket bolts need to be about 1″ longer.
+  - **autostaretx, vavaroutsos:** the factory bolts are class 10.9 (M12 × 1.5). Replace them with 10.9, not 8.8 hardware-store bolts, because they hold belted passengers.
+  - **For this build:** the frame sits on the OEM seat-mount points. Use 10.9 bolts there, the right length for the U-bracket stack, especially where the bench stays.
+- **#54065 "Isolate L-track from wall"** (2017–21, 2 pages):
+  - **cody:** ¼″ closed-cell foam under floor L-track, worried it lets the bolts loosen.
+  - **Cheyenne:** oversized holes and nylon top-hat washers so the bolt never touches the track.
+  - **LooseRocks:** dense wood is fine for most breaks; G10/FR4 where strength matters (wear a respirator when cutting it).
+  - **For this build:** for the thermal-breaks backlog item, use hard breaks (FR4 or ply) under bolted 80/20 feet, not soft foam, which lets bolts lose preload.
+- **#42141 "Add pop-up top to low roof"** (2015, 1 page): an early thread that ended with "go with Colorado Camper Van's pop top".
+
+**Heater (the model item)**
+
+The user told us mid-round that they run a portable Hcalory Toolbox 2S Plus diesel heater on the ground outside when parked, with its duct going in at the bottom of the passenger-side D-pillar and up to an outlet at the top. So the fixed-install notes below only matter for a future built-in heater; the lines marked "For this build" are written for the user's setup.
+- **#125725 "Diesel heater exhaust routing"** (2023–24, 2 pages): a heater under the passenger seat with the exhaust exiting behind the front-right mud flap.
+  - **blutow:** runs a gasoline Espar B4 at up to about 12,000 ft and smells nothing at the slider. He never opens the slider window while it runs and has a CO alarm on the ceiling behind the passenger seat.
+  - **Happy29:** keep the intake and exhaust short and free-flowing; at altitude they run rich, not lean.
+  - **Midwestdrifter:** a strong fuel smell in the exhaust means a combustion-air problem; extending the exhaust makes coking worse.
+  - **For this build:** the same logic applies outside: a fuel smell at the van means the heater's combustion air or exhaust is wrong, and the exhaust extension should point away and downwind, not toward the slider or the duct.
+- **#136339 "Heater with aux battery under the passenger seat"** (2024–26, 2 pages): a 2 kW heater and an AGM battery share the seat base, the heater on a CNC-cut mounting plate made from the manual's template, the battery held with ¼″ threaded rods.
+  - **For this build:** not needed; the user's heater stays outside.
+- **#92615 "Espar install questions"** (2020, 3 pages):
+  - **Kevin H:** a D2 in a 170 with Thinsulate is plenty to the mid-20s °F.
+  - **YOLOMOG:** the pump's ticking is more annoying than the fan; mount it outside on the rubber mount.
+  - **Brian in BC:** mounted a D4 outside in a box after bench-testing it, ducting through a 5″ elbow.
+  - **For this build:** Brian's outside box ducted in through a 5″ elbow is the closest match to the user's setup, and he found outside much quieter.
+- **#54198 "Airtronic vs Hydronic"** (2017, 1 page): Airtronic (air) is simpler and very effective for cabins. Hydronic only makes sense for hot water, and it's best kept separate from the engine's coolant loop.
+  - **For this build:** an air heater (the user's is). Hot water stays outside (the wash-up hookup).
+- **#5376 "Where to fit an Airtronic D2"** (2009, 1 page): under a front seat is common.
+  - **rlent:** mount it on the same side as the fuel tank so the fuel line never crosses the driveshaft or exhaust.
+  - **d_bertko:** a few inches off the wall so the glow pin can be serviced; mid-van placement spreads the heat without long ducts.
+  - **For this build:** only matters for a future built-in heater; the user's heater carries its own tank.
+- **#65263 "Exhaust temperature near wood"** (2018, 1 page): the exhaust measures 300 °F+ in free air and browns paper quickly. Keep 2″ of air around it through any wood floor; use the mounting plate in a 5″ hole.
+  - **For this build:** the user's toolbox heater has its outlet directly above its exhaust (per a review), so keep the first stretch of duct off the exhaust extension.
+- **#82709 "Fuel pump zip-tied, not bolted"** (2020–22, 2 pages): hang the dosing pump at its 15–35° angle on vinyl-coated P-clamps or a rubber exhaust hanger, not zip ties, which fail. Only relevant to a fixed install.
+
+**Electrical and water**
+- **#83768 "Mounting Renogy inverter vertically"** (2020, 1 page): Renogy's manual says horizontal.
+  - **calbiker:** vertical with the fans at the bottom may run cooler.
+  - **Cheyenne:** "vertical" here means on a vertical surface; the risk is something falling into the fans.
+  - **For this build:** the inverter on edge in the electrical bay should have its fans low and a guard so nothing in the bay can block them. Check its manual.
+- **#123422 "DC-DC charging"** (2023, 2 pages): a Renogy 40 A DC-DC charger works with a smart alternator; its enable wire goes to an engine-running signal (D+ on the Sprinter) with a 2 A fuse, and it switches on 12–15 s after starting.
+  - **For this build:** the Sprinter's fuse points don't apply to the Transit; Ford documents its upfitter connection points. Run the charger's enable wire through a switch, as 30all did.
+- **#62783 "Where do you source/dump onboard water?"** (2018, 2 pages): jerry cans or military water cans are durable and simple; others fill a fixed tank from cans.
+  - **For this build:** the pull-out 11 gal jug is the same approach.
+
+## Round 15 (2026-11-29, 6:52 PM PT): 18 threads
+Source: Write-Ups (forum 119) by views, pages 1–8 (151 build threads not yet cited). Picked for low roofs, pop tops, passenger and crew vans, 80/20 and mounting, the user's floor-anchor question (this round's model item), electrical and windows.
+
+**80/20 and mounting**
+- **#7757 "80-20 framing"** (2009–12, 2 pages): Graphite Dave's first 80/20 van.
+  - The slot deforms when the bolt is tightened, which acts like a lock washer against vibration.
+  - ¼″ ply under the floor frame isolates the 80/20 from the steel floor.
+  - Wall attachment: slide 5/16-18 carriage bolts into the slot facing the wall, drill through the van's inner structure, and reach up from below to fit elastic stop nuts.
+  - **For this build:** the same carriage-bolt-in-the-slot method suits the wall rail at window-sill height. Use elastic stop nuts on every through-bolt.
+- **#12672 "Mounting overhead cabinets"** (2010–16): Graphite Dave bolts 3/16″ aluminum angle through each side of a roof rib, with tapered wood spacers so the angles sit square, rather than hanging weight from a rivnut in the rib face.
+  - **For this build:** if anything ever hangs from the roof ribs outside the pop-top opening, clamp both sides of the rib rather than relying on a face rivnut.
+- **#52227 "E-track rear deck bed support"** (2016–21), in a passenger van: E-track screwed over the plastic trim under the rear windows.
+  - **pfflyer:** bed boards bolted at one end in an enlarged hole and left loose at the other, so the bed can "float" as the body flexes.
+  - **For this build:** let one end of long members float (slotted holes) where the 80/20 meets the wall, matching round 14's advice.
+- **#23285 "Telescoping lofted bed"** (2012): **d_bertko:** platform weight wants to go to the floor; reinforcing a whole wall adds weight. He spreads wall loads with L-track and 6″ backing.
+  - **For this build:** the cabinets already carry the bed to the floor. The wall rail only needs to resist side loads.
+- **#64321 "189 holes and counting"** (2018, 8 pages), a 170 crew:
+  - Two Maxxfans sealed with butyl tape and a thick coat of direct-to-metal paint on every cut edge.
+  - The water pump, air compressor and tank on a ⅜″ aluminum plate under the van on M10 Plusnuts.
+  - The previous installer had moved the aux battery connection somewhere unsafe; he relocated it.
+  - **For this build:** paint every hole you drill (DTM or primer) before fitting a rivnut or bolt.
+
+**Passenger, crew and pop-top vans**
+- **#53631 "Crew 144 pop-top camper for 5"** (2017–24, 5 pages): a factory crew low roof with a Sportsmobile pop top, kept for factory seating so kids ride in OEM seats.
+  - Two years on: almost no problems.
+  - 2024: the battery stopped charging because the pop top's upward-facing DC plug for the solar had corroded near the ocean. He swapped it for a plug that faces down so water can't sit in it. He also added a 10 A inline fuse at the panel output and covered every exposed positive terminal.
+  - **For this build:** the 200 W panel's cable gland or plug on the CCV cap should face down or sideways, never up. Put a fuse on the solar lead near the panel.
+- **#43256 "144 4x4 passenger/camper combi"** (2015–16): bench seats that unclip let a family van switch between hauling people and camping.
+  - **jme3505:** a 12 AWG extension cord pushed through an existing hole as the shore-power inlet.
+  - **Spike HG:** Mercedes' upfitter portal documents the alternator and aux battery retrofit.
+  - **For this build:** Ford's equivalent is the Transit Body Builder's Layout Book and upfitter documents; check them for the customer connection points before wiring a DC-DC charger.
+- **#46004 "T1N passenger van conversion"** (2016–24): wheel-well boxes and a galley that bolt to the factory floor seat brackets and wall PlusNuts, so the van can go back to seating.
+  - **Paul Eisenberg (2023):** a heater bracket that lifts the exhaust, fuel and intake joints into the cabin is dangerous; use a sealed turret instead.
+  - **For this build:** confirms anchoring the cabinets at the factory seat-mount points, as you've done.
+- **#55218 "Greta Van Blau, '16 144 low roof"** (2017, 10 pages): a low roof with a **CCV pop top** (arctic insulation, paint-matched, with a Maxxair fan in the cap). He chose CCV after reading both the complaints and the Sportsmobile top failures. An Espar D2 with the high-altitude sensor ran 4 times a night in the mid-40s °F.
+  - **For this build:** CCV does offer a Maxxair fan in the cap. That answers the open ventilation question: ask CCV whether yours has one or can take one.
+- **#42550 "2014 low roof conversion, Wanderweg"** (2015–17): low roof with a Sportsmobile pop top. He sealed body tabs that went straight through to the outside with urethane before insulating, used Thinsulate, and dropped Reflectix from the floor once he learned it has no R-value.
+  - **For this build:** look for open tabs and holes in the walls before insulating, and seal them.
+- **#54995 "The Hoff," a 144 low roof** (2017–20): a Transit seat on a sliding-door cubby mount. An on-demand propane water heater on the rear door plus a pump in a fender box for a hot outdoor shower was "my lady's favorite upgrade by far."
+  - **For this build:** the wash-up hookup could feed an outdoor propane water heater the same way, running outside only.
+
+**Electrical**
+- **#105940 "2021 Bike and Hike 170 2wd gas build"** (blutow, 2022–25, 7 pages): a gas van with a Multiplus 3000, Lynx distributor, SmartShunt, two 30 A B2B chargers, Blue Sea DC and AC panels and an inverter pre-charge circuit, all built on a panel and tested before it went into the van. An Espar gasoline heater was added later.
+  - **For this build:** build and test the electrical board on the bench before mounting it in the bay. A pre-charge resistor avoids the spark when the inverter's switch first closes.
+- **#36885 "Yet another DIY electrical build-out"** (Midwestdrifter, 2014–17):
+  - **RonR:** an inverter's DC current rises as battery voltage falls (1,000 W is about 71 A at 14 V and 100 A at 10 V), so size cables and fuses at the low-voltage end.
+  - **d_bertko:** if you drive often, the alternator does much of the work: daily use = solar + bank size ÷ days between drives.
+  - **For this build:** the 2/0 cable and 250 A fuse already allow for the 2,000 W inverter at low voltage. A DC-DC charger matters more the more you drive.
+- **#37857 "OrioN's electrical system"** (2015–17): only one neutral-to-ground bond may exist in the AC system at a time, at the active source. A fuse at each end of the alternator-to-house cable, since current flows both ways.
+  - **For this build:** if you add a shore-power inlet, use an inverter/charger with a transfer switch that handles the neutral bond, and don't bond neutral at an outlet.
+
+**Insulation, windows and curtains**
+- **#39931 "Closed-cell spray foam: learnings"** (2015–22): it needs heavy prep (tape the ribs, degrease); fit rivnuts before spraying. Professional spraying warped some body panels (jackbombay).
+  - **For this build:** Thinsulate remains the better choice.
+- **#18615 "Orton DIY: headliner removal and insulation"** (2011–16): step-by-step B-pillar and headliner removal (seatbelt D-ring bolts are T-40; spring clips fall out, so have spares).
+  - **For this build:** buy a bag of trim clips before pulling the D-pillar trim to fit the heater duct or insulation.
+- **#22667 "DIY window double glazing with Lexan"** (2012–25): a Lexan panel inside each factory window, sealed to the surround. Condensation forms where air is stagnant; one owner left a breather gap, and another drilled small holes later.
+  - **For this build:** for the passenger van's windows, an inner Lexan pane with a breather gap, or 3M shrink film, is a cheap upgrade from covers alone.
+- **#15706 "Privacy curtains and window covers: magnets rock!"** (2011–17): neodymium magnets sewn into pockets in black cloth. Strip magnets are too weak; bare strong magnets scratch paint. Dual Lock also stops rattles.
+  - **For this build:** sew the magnets into pockets for the window covers.
+
+## Round 16 (2026-11-29, 7:45 PM PT): 18 threads
+Source: forum 5 by views, pages 125–136 (146 titles not yet cited). Weighted toward thermal breaks and floors (this round's model item), the roof fan the user is about to install, the solar gland, the propane question that's still open, and the fridge bay's ventilation.
+
+**Thermal breaks and floors (the model item)**
+- **#121972 "Insulating the floor and sub floor"** (2023–24):
+  - **Midwestdrifter:** anchor heavy items and cabinets straight to the chassis; the floor then needs only light fixing. Where rigid foam goes under the floor, use wood blocks in place of foam at the edges and under every through-floor bolt, or the foam crushes locally.
+  - **OrioN:** glue foam to the steel and ply to the foam, and bolt anything that could become a projectile through the ply, foam and steel.
+  - **99sport:** the foil or paper facing on foam board barely sticks to the foam; peel it before gluing.
+  - **For this build:** the hard pads under the U-bracket anchors and post feet are exactly Midwestdrifter's wood blocks. Drawn in the model this round.
+- **#53743 "Insulating cab pillars, floor & seat pedestals"** (2017):
+  - **PaulDavis:** every exposed bit of metal is a direct path outside; insulation slows the big flat panels, but a van stays a tin can.
+  - **hein:** pull Thinsulate strips behind the pillar trim with a string, clear of seatbelt mechanisms and airbags.
+  - **DieselFumes:** Thinsulate under a floor mat squashes flat and stops working; use ⅛″ closed-cell foam there.
+  - **For this build:** Thinsulate strips behind the D-pillar trim can share the cavity with the heater duct, as long as they stay off the hot end.
+- **#59619 "Ready to insulate"** (2017): **hein:** Thinsulate's fibers don't absorb water and dry out; foam board can trap moisture. A breathable wall with no vapor barrier works well in vans, with the wall panels doing that job.
+- **#80898 "Do weekend warriors need insulation?"** (2019):
+  - **220629:** don't strip a passenger van's factory interior just to insulate for occasional camping. A 14 × 14 roof vent is the bare-minimum essential.
+  - **marklg:** in mild weather, airflow matters most: screened windows and a roof exhaust fan.
+  - **For this build:** with factory trim on the passenger walls, insulate only where panels come off anyway (behind the cabinets, the rear doors, the pillars).
+- **#125249 "Condensation / winter camping / van storage"** (2023, 3 pages):
+  - **Onhiatus:** 3–4 people sleeping all winter with a D2, and the Maxxair never below 40% on exhaust while camping.
+  - **OffroadHamster:** watch the dew point; the inside humidity climbs to about 85% overnight, so run the fan when outside temperatures drop near the dew point.
+  - **For this build:** with the new cap fan, run it on low exhaust all night in the cold, with the outside heater blowing dry air in.
+
+**Roof fan and solar gland (the user's next jobs)**
+- **#69832 "Maxxair and solar space, off-center mount?"** (2018–21): **gltrimble** fits panels both in front of and behind a center fan. **HarryN:** under about 400 W, the alternator does most of the charging anyway.
+  - **For this build:** with the 200 W panel just behind the middle of the cap, the front is the natural fan spot (as the model now shows).
+- **#111755 "Dead Maxxfan"** (2022–23): a solid green light is the fan's protected mode after a voltage spike, which MaxxAir support says is more common with lithium batteries. Pulling the fuse for a minute resets it. Airxcell sends free replacement boards for affected serial numbers.
+  - **For this build:** put the fan's fuse somewhere you can reach easily, since pulling it is the reset.
+- **#101141 "Maxxfan repair stories"** (2021–22): failed boards with the beep and green light; one installer's leak traced to silicone.
+  - **For this build:** butyl and the sealant CCV recommends, not silicone, as the model's note says.
+- **#97796 "Solar gland FAIL"** (2021): a glued-only gland lifted because stiff PV wires turning 90° lever it up.
+  - **autostaretx:** drill 4 corner holes, butyl tape under the flange, small bolts with nylon-insert nuts, then Dicor over the screws and edge. Put the hole toward the front of the gland's footprint to cut the lever.
+  - **SSTraveler:** Eternabond tape to rescue a lifting one; tie the wires off to relieve strain.
+- **#65963 "How to secure the roof solar cable entry cover?"** (2018): same advice (screws, butyl and Dicor lap sealant). Graphite Dave keeps the MC4 connectors outside so the panel can be swapped.
+  - **For this build:** check that the gland on your cap is screwed as well as sealed, with the cables tied off so they don't lever it, and pointing sideways.
+
+**Propane (still waiting on the user's choice)**
+- **#119642 "Safe way to transport a small propane bottle"** (2023): **marklg, quoting NFPA 1192:** a propane compartment needs two vents, one at the top and one at the bottom, each 0.5 sq in for every 7 lb of propane stored. NFPA 1192 5.2.3 doesn't list the rear wall or bumper among allowed outside mounting spots. A sealed box with no vents is dangerous: a leaking valve or regulator builds pressure until it bursts.
+  - **For this build:** a 20 lb cylinder needs two vents of about 1½ sq in each (roughly 1⅜″ holes). A rear-door or bumper carrier isn't in NFPA 1192's allowed list, according to marklg; check that before choosing it. A hitch box or a floor-vented locker are the options to compare.
+- **#48750 "Propane tank storage"** (2016–18): a sealed, floor-vented 20 lb locker; **rollerbearing:** vent area scales with the propane stored. **gltrimble:** a Manchester 10 × 23 under-mount tank on a 170 holds almost 5 gal.
+
+**Battery, fridge, cabinets and heater**
+- **#88497 "Battery over the wheel well, or behind it?"** (2020–21): over the well is fine; the slightly higher center of gravity matters little. **VanGoSki** sets cells on ¼″ minicell foam in the tray, and spreads battery and inverter around the well.
+  - **For this build:** matches the battery on the saddle. A ¼″ minicell pad under the cradle helps with vibration.
+- **#124668 "Battery bank securement"** (2023–25): **99sport:** an 80/20 frame bolted to the floor and the wall with rivnuts. **Midwestdrifter:** rated hook bolts or straps tensioned to D-rings.
+- **#86023 "Air holes for the fridge cabinet?"** (2020): **gltrimble** wired an 80 mm computer fan in parallel with the fridge's own condenser fan, so it exhausts the warm air only while the compressor runs.
+  - **For this build:** with only about ⅞″ behind the BF65 in its bay, an 80 mm fan on the compressor circuit pulling air out through the bay's vent slots is cheap insurance.
+- **#117614 "Cabinet door hinges"** (2023–25): IKEA UTRUSTA (Blum-made) hinges work on ½″ fronts with 80/20 frames; Striker Fabrication sells Blum hinge mounts for 15-series.
+  - **For this build:** the tall cabinet's doors can use these.
+- **#125046 "Vertical L-track support"** (2023–24): L-track stiffness varies by maker; Unistrut behind recessed track spreads the load.
+- **#82763 "Hazy inside from diesel heater"** (2020): a new heater burns off casting oil for the first hours, so run it on high outside first. A haze that stays means a gasket or core problem; use a CO alarm that shows ppm.
+  - **For this build:** run the new Toolbox heater on high for a few hours before ducting it in.
+
+## Round 17 (2026-11-29, 8:35 PM PT): 18 threads
+Source: Write-Ups (forum 119) by views, pages 9–16 (156 build threads not yet cited). Picked for passenger vans, 80/20 practice and fasteners, the roof fan and air inlets, the heater, walls and shore power.
+
+**Roof fan and air inlets**
+- **#23817 "MaxxFan install at rear of 170"** (2012–16): fans fitted over a roof rib by notching it and building up aluminum flat bar.
+  - **220629:** his plastic vent flange cracked after about 7 years; Eternabond tape resealed it. "My next van and vent will have a metal flange."
+  - **For this build:** the CCV cap has no steel ribs, but check the flange and sealant every season, and keep Eternabond in the van as the fix.
+- **#14979 "Orton DIY: air vent"** (2011–17): Graphite Dave's 3½ × 4½″ floor vent ahead of the rear wheel well, framed with 80/20 and wood blocks, with a ¾″ ply cover on a ¼″ closed-cell gasket that lifts on a pull cord. It feeds air past the fridge coil and up to the roof fan.
+  - **GaryJ:** the van's body has pressure-relief vents behind the rear corner bumper covers, with rubber one-way flaps; removing the flaps turns them into an inlet for a roof exhaust fan (dust and exhaust are the risk).
+  - **For this build:** the cap fan's inlet could be a gated floor vent like Dave's near the slider, or the body vents. Check where the Transit's are before relying on them, and keep the heater duct's port capped so the fan doesn't pull through it.
+- **#98293 "2018 144 passenger 'partial' conversion for 4 seasons"** (2021–23, 4 pages): Onhiatus kept the factory passenger interior, had a shop install the fan and heater, and camped 40–50 winter nights. He added a heater snorkel to cut condensation.
+  - **For this build:** the same "metal tent first, then build" path as this van.
+
+**80/20 and fasteners**
+- **#53977 "Removable 80/20 sleeper storage benches"** (2017): after 800 lb of particle-board cabinets, the owner switched to 80/20.
+  - **Graphite Dave:** set panels ⅛″ back from the extrusion's face rather than in the slot; that stops rattles and lets panels come off. His F connector is for removable panels and G for fixed ones.
+  - **For this build:** mount drawer-bay and end panels on clips behind the face, not in the slot, for quiet panels that come off for access.
+- **#65091 "Sourcing 80/20 or T-slots"** (2018–20): 80/20's own shipping can double small orders; Grainger is sometimes cheaper for long lengths, and tnutz.com sells cheaper clone fasteners (mixed reviews). Don't mix metric and inch profiles.
+  - **GeorgeRa:** buy fasteners from 80/20 or McMaster; an off-brand eBay batch was a mistake.
+- **#50314 "Plusnut, jack nut, well-nut installation"** (2016): Plusnuts for thin sheet, rivnuts for thicker. Deburr each hole so the nut grips, and prime it before inserting.
+- **#36306 "Side wall structure height and strength"** (2014–24): the horizontal beam at sill height is strong enough to bolt a bed rail to; PaulDavis recalls a wall load spec of around 400 lb. **d_bertko** still puts the weight on columns to the floor.
+  - **For this build:** the wall rail at sill height only needs to take side loads, because the cabinets carry the bed to the floor.
+- **#42719 "Elevated three-panel bed kit"** (2015–17): Unistrut rails on four 5/16″ rivnuts per side; 1⅝″ Unistrut can rub bench seats, so use ¾″ there.
+
+**Heater**
+- **#59064 "Living in a van at 9,600 ft: Webasto 2000STC review"** (2017–20): running it on low too long at altitude without burning it clean on high at lower elevations ended in an error code and a service visit (jed212). Kerosene burns off soot.
+  - **For this build:** the Toolbox heater's altitude mode plus regular high-power runs, as earlier rounds said.
+- **#38168 "Homemade silencers for an Eberspacher heater"** (2015): moving the ticking dosing pump to the side and wrapping it loosely in foam made it silent; intake and exhaust silencers exist. **hein:** don't wrap a solenoid pump tightly, since it gets warm.
+  - **For this build:** with the heater outside, set it on a rubber mat so it doesn't drum on the ground.
+
+**Walls, floors and insulation**
+- **#17877 "Orton DIY: walls"** (2011–21): about half of Graphite Dave's wall stiffeners weren't glued to the skin at the factory, so he finished them with structural adhesive before insulating. He kept wiring out of the walls, using a 1½″ square wireway up high instead.
+  - **For this build:** check the stiffeners behind the panels you remove, and run new wiring in the cabinets or a wireway, not the walls.
+- **#91548 "Radiant barrier experiment results"** (2020–21): a ¾″ air gap between the hot skin and the insulation cut heat transfer most in desert sun. Compare temperatures as differences, not percentages of °F.
+- **#29297 "Composite flooring: waterproof, rotproof, DIY"** (2013): a fiberglass-skinned foam-core floor, with closed-cell foam strips at the wall edges so wall liners lap over them and keep water out.
+- **#25247 "Interior trim: final finishing touches"** (2013–14): wheel-well covers and pillar trim from ply, foam and vinyl, templated in cardboard.
+
+**Passenger vans, shore power and galley**
+- **#85636 "2019 passenger van weekender"** (2020–24): the passenger van's speakers, rubber floor and finished interior save cost over a cargo van. Run wiring, deadening, insulation and fan work while the headliner is down. Fuse panel under a seat.
+- **#26465 "Upfitting 2013 Sprinter family passenger van"** (2013–14): an upfitted seating layout; seat rows can be reversed by moving the floor plate.
+- **#33053 "ELCI circuit breaker in a conversion"** (2014–16): if you add shore power, the shore ground goes to the chassis through the inverter/charger, and Victron's manual for the 12/2000 calls for an earth-leakage breaker on the input.
+  - **For this build:** only matters if shore power is added later.
+- **#58567 "Portable galley project"** (2017–20): a removable galley on L-track, using carriage bolts ground down to slide into the track, with a fender washer and wing nut.
