@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 18, 2026-11-29)
-**Read so far: 306 new threads** across make-up scrapes 1–7 and rounds 9–18 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 19, 2026-11-29)
+**Read so far: 324 new threads** across make-up scrapes 1–7 and rounds 9–19 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -62,7 +62,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 16:** under-floor foam needs wood or hard blocks at the edges and under every through-bolt, or it crushes (#121972). Run the roof fan on low exhaust all night in the cold (#125249); pulling its fuse resets a MaxxFan stuck on a green light (#111755). Screw the solar gland down as well as sealing it, since stiff cables lever it up (#97796). NFPA 1192, as marklg reads it, wants two propane locker vents (top and bottom, 0.5 sq in each per 7 lb) and doesn't list a rear wall or bumper as an outside mount (#119642).
 - **Round 17:** set panels ⅛″ back from the 80/20's face on clips, not in the slot, to stop rattles (#53977). An inlet for the cap fan can be a gated floor vent or the body's rear-corner pressure vents with their flaps removed (#14979). Plastic fan flanges can crack after years; Eternabond fixes it (#23817). Check that the wall stiffeners are glued before insulating (#17877).
 - **Round 18:** for the son's car seat, the only forum answer is the factory forward-facing bench (#22790), which matches the model's legroom check; no one recommends a side- or rear-facing child seat. A Y-valve on a heater's intake lets you mix fresh and recirculated air for drying wet gear in the cold (#52317). Never hold a heavy panel on with VHB alone; bolted feet or a frame with Dicor over the edges is what lasts (#121159). A second fuse block near a cluster of loads cuts wiring (#122616). Thinsulate goes in before wiring, with ½″ clearance and grommets where wires pass metal (#91524).
-- **Unread leads:** forum 5 by views is read through page 148 for the most relevant titles. Write-Ups (forum 119) pages 1–16 are skimmed by views; about 270 build threads there are unread. The next round goes to Write-Ups from page 17, then forum 5 from page 149.
+- **Round 19:** a CCV installer's side-by-side with Sportsmobile (#77350) gives the CCV upper bed on a low-roof *Sprinter* as 54 × 80″, 66″ from the floor to the bed boards; the Transit's will differ, so measure yours (the model still uses a 53 × 76″ placeholder). Parents on the forum have long put small children in upper bunks or cab hammocks, always with a barrier on the open side (#16698). A 12 V heated mattress pad on its lowest setting kept Graphite Dave warm at 39 °F and used less battery than heating the van, because the fridge ran less (#20383). Individually switched warm-white reading lights at each bed (#11782). The MaxxFan Deluxe lid can rattle at speed; felt pads under the lid, or driving with it open, fix it (#63994).
+- **Unread leads:** forum 5 by views is read through page 148. Write-Ups (forum 119) are read through page 24 for the relevant titles; about 230 build threads there are unread. The next round goes to Write-Ups from page 25, then forum 5 from page 149.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1472,3 +1473,52 @@ Source: forum 5 sorted by views, pages 137–148 (about 140 titles, filtered by 
 - **#13399 "Catches and latches"** (2010–18): Sportsmobile uses Southco; NBB's stainless ones hold 150 lb. GJACK used Sea-Dog square rim latches.
 - **#69414 "5 gallon jugs for water system"** (2018): jug owners like filling anywhere and drying the jugs between trips; a separate drinking jug avoids taste worries.
 - **#99012 "Dual-zone fridge, who's using one?"** (2021–22): with one battery and a cloudy weekend, the freezer is the first thing to lose. Some run two separate fridges instead.
+
+## Round 19 (2026-11-29, 10:20 PM PT): 18 threads
+Source: Write-Ups (forum 119) sorted by views, pages 17–24 (156 build threads not yet cited). Picked for pop tops and CCV, families with small children, passenger vans, lighting (this round's model item), latches and the roof fan. From this round on, vehicle-specific Sprinter details are marked as such.
+
+**CCV pop top**
+- **#77350 "Sportsmobile pop top vs Colorado Camper Van pop top comparison"** (2019), from slamit, an installer who has owned both several times:
+  - **CCV:** much larger in height, width, bed and windows; an insulated winter option; a rear window; zippered blackout shades with curved zipper corners; and room for a roof fan. Almost anyone can sit up in it. Its base price includes everything except paint match. It keeps the C-pillar intact, which he says helps rigidity in wind.
+  - **Sportsmobile:** lower profile, opens the whole van without moving panels, a nicer interior finish, usually a bit cheaper, but a narrower T-shaped bed (40″ at the legs, 53″ at the shoulders).
+  - **CCV bed on a low-roof Sprinter:** 54 × 80″; 75″ from the floor to the closed top, 66″ to the bottom of the bed boards. On a high roof the bed narrows to 45″.
+  - **Farfrumwork:** CCV installs can take 3+ weeks; slamit says 5–8 days for a top-only install.
+  - **For this build:** these bed and height figures are **Sprinter-specific**. The model's upper bed is a 53 × 76″ placeholder; measure your CCV bed boards (length, width, and height from the floor) and the model will match. A 54″-wide bed is plenty for a parent and a toddler, but the edge barrier still matters.
+- **#42440 "Weekender #3, campervan pop top daily driver"** (2015–16), slamit's crew low roof with a CCV top: the top bed is 7 ft × 48″+ and 40″ tall, LED lighting top and bottom, and a roof fan he calls one of the most important things to have, paired with pop-out windows.
+- **#105194 "High roof 4wd pop top build, Weekender 5.0"** (2021–22): a CCV top on a high-roof crew van for a family of 5+, a bolt-on light bar with no holes drilled, a 47 gal tank.
+
+**Families and small children**
+- **#16698 "Family camper"** (2011): a factory bench (more comfortable than a folding bench) plus bunks for three kids, including a bunk over the front seats.
+  - **treehouselab:** a canvas hammock hooked to anchor points by the front windows made a bed for an infant in a '71 VW camper.
+  - **For this build:** upper bunks for small kids are a long tradition, but each relies on a real barrier on the open side, as the pop-top bed note says.
+- **#92853 "Weekend warrior for family of 4"** (2020–Nov 2026), a toddler and a second child planned:
+  - The first winter, short trips meant the power sliding door and dash cam kept running the starting battery down; they moved them to the house side.
+  - A 175 W Renogy panel on custom brackets to the factory roof rails, Scanstrut gland, an Espar heater, and a CO alarm.
+  - A digital rearview mirror after a rear-door bike rack blocked the view.
+  - **For this build:** your lights and roof fan run from the starting battery today; once the Renogy is in, move them to the house fuse block so short trips can't flatten the start battery.
+- **#59918 "Crew camper lite for a family of four"** (2017–18), a standard-roof crew van replacing a Vanagon: kept the factory windows and relied on front vent windows and good airflow; worried about weight up high; storage boxes under the crew bench; a simple alcohol stove.
+- **#18967 "Family of five travel van"** (2011–12): **boardster** warns that awning windows in the sliding door take a beating when the door is slammed open; one or two roof fans with rain sensors instead.
+
+**Passenger vans**
+- **#42631 "2016 Sprinter passenger van conversion"** (2015): the buyer switched to a 2015 Transit. Before drilling a passenger van, find the upfitter drawing showing where holes can safely go.
+  - **For this build:** for the Transit, that's Ford's Body Builders Layout Book.
+- **#41840 "144″ passenger van to adventure Sprinter"** (2015): the rearmost seat was bolted to the wall, giving two more attachment points without pulling trim. The bed sits on Cooper B-Line strut channels with a vinyl-wrapped ply base.
+  - **For this build:** Sprinter-specific; check whether any of your removed passenger seats left wall-mounted points you can reuse.
+- **#30174 "Removing rear heater and AC from passenger van"** (2013–14): the factory rear heater came out with 4 screws; plug the coolant lines.
+  - **For this build:** Sprinter-specific. Many Transit passenger vans have a rear heater and A/C too; check what's behind your rear trim before planning cabinets there.
+- **#46767 "Shop4Seats integrated seat-belt seat installed"** (2016–17): an aftermarket belted seat needs its own frame brackets and must sit over one of the frame beams; one owner removed a muffler heat shield.
+  - **For this build:** another reason to keep the factory bench for your son.
+
+**Lighting (the model item)**
+- **#11782 "LED lights"** (2010): individually switched reading lights at each bunk so one person can read while another sleeps (Mrdi). Warm-white LEDs behind a glass shade from Sailor Sam's (bstory); d_bertko's 10 W xenon reading lights equal about 2.4 W of LED.
+  - **For this build:** a switched warm-white reading light at each bed (downstairs and up in the top), separate from the main ceiling lights.
+- **#20383 "Orton DIY: 12 V bed heating pad"** (2012): a 36 × 60″ 12 V bunk warming pad between the foam and mattress pad. On its lowest setting (1 of 7) at 39 °F he slept warm, and the battery used less overnight because the fridge ran less in the cold van.
+  - **For this build:** a 12 V heated pad for the downstairs bed, and a low-setting one for the pop-top bed if it has a timer and overheat protection (check the maker's guidance for use with a toddler).
+- **#22370 "Orton DIY: privacy/thermal curtains"** (2012): magnets fell off when doors closed; he set ¼-20 inserts in the factory trim holes with carriage bolts as buttons, and curtains with buttonholes hang on them. Cab curtains in two overlapping pieces with a Reflectix insert for winter. Put the wider curtain on the door you open second.
+
+**80/20, latches and the fan**
+- **#37942 "80/20 to L-track"** (2015): Outside Vans screws L-track to ⅛″ stainless plates fastened to the ribs; one owner added more 14 ga plate riveted to the body.
+- **#74632 "DIY easy drawers and boxes"** (2019–20): **GeorgeRa** recessed his drawer fronts so Southco M1 latches engage the 80/20 1.5″ profile directly. **monoloco:** epoxy adds no strength over PVA in drawer joints.
+- **#30444 "Hinge source"** (2014): **Graphite Dave:** pushbutton latches opened on the road; Southco M1-63s work and make opening easier. Southco's E6 adjustable-torque hinges hold doors open overhead.
+- **#63994 "Fan rattle"** (2018–21): MaxxFan Deluxe lids can rattle; felt pads under the lid, or leaving it open, fixed it. The supplied rattle fix worked for Graphite Dave. **bcman:** the MaxxAir Plus has been rattle-free for 5 years.
+  - **For this build:** when you install the cap fan, keep some felt pads handy.
