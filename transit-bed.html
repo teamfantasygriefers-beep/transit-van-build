@@ -103,6 +103,10 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
           <button id="v-34" aria-pressed="true">3/4</button>
           <button id="v-close" aria-pressed="false">Close-up</button>
           <button id="v-top" aria-pressed="false">Top</button>
+          <button id="v-side" aria-pressed="false">Side</button>
+          <button id="v-slider" aria-pressed="false">Sliding door</button>
+          <button id="v-in" aria-pressed="false">Inside</button>
+          <button id="v-up" aria-pressed="false">Pop top</button>
         </div>
         <div class="chip" id="chip"><i></i><span id="chipTxt">Stowed</span></div>
         <div class="hint">Drag to orbit · scroll or pinch to zoom</div>
@@ -215,6 +219,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
           <label class="paint">Paint <select id="paint"><option value="white" selected>Oxford White</option><option value="silver">Ingot Silver</option><option value="red">Race Red</option><option value="blue">Blue Jeans</option><option value="black">Agate Black</option></select></label>
           <label><input type="checkbox" id="t-pop" checked> Pop top</label>
           <label><input type="checkbox" id="t-popBed" checked> Pop-top bed (raise the top to see it)</label>
+          <label><input type="checkbox" id="t-night"> Night lighting (LEDs on)</label>
           <label><input type="checkbox" id="t-dims" checked> Dimensions</label>
           <label data-sol="slide-fold slide-lift slide-slats slide-flip"><input type="checkbox" id="t-leg"> Center legs</label>
           <label data-sol="slide-slats slide-flip"><input type="checkbox" id="t-store" checked> Panel storage</label>
@@ -251,7 +256,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 let BB=1.5;/* butcher block thickness, set from the Your dimensions panel */
 const GAP=0.0625, SLOT_W=0.625, SLOT_CTR=1.0, SLIDE_H=1.75, PLY=0.75;
 const P={gap:36,cabH:27,clear:24,depth:16.5,len:48,travel:15.5,liftT:14.25,slatT:13,flipT:15.5,tallW:20,tallH:51,tallEnd:1,rearEnd:1,stackW:24,floorL:143.7,cargoG:12,rwE:12,wwL:35,wwH:11.5,wwD:7.7,wwR:21,doorW:51.2,benchW:40,benchD:28,rearUnit:'drawers',vanRef:'meas',jugType:'gal11',popStyle:'vertical',popSpan:'full',paint:'white',wheel:'cover',bbT:1.5,popL:84,popW:54,popFront:6,popLift:24,fModel:'bf65',fridgeAt:'rear',fanAt:'front',nBay:22.25,nW:17.9,nH:21.1,nD:21.3,bayW:34,fL:31,fW:18.5,fH:18.8,fsH:2.5,slideH:3,slideW:0.75,matt:3,fold:0.75,caseType:'r95',caseL:47.2,caseW:18.9,caseH:11.4};
-const opts={ghost:false,dopen:false,matt:true,van:true,dims:true,leg:false,xray:false,store:true,tall:true,stack:true,bench:true,stl:true,jug:true,ext:true,pop:true,kit:true,kitOpen:false,elec:true,hw:true,heat:true,popBed:true};
+const opts={ghost:false,dopen:false,matt:true,van:true,dims:true,leg:false,xray:false,store:true,tall:true,stack:true,bench:true,stl:true,jug:true,ext:true,pop:true,kit:true,kitOpen:false,elec:true,hw:true,heat:true,popBed:true,night:false};
 let p=0, sol='slide-flip', mech=null;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=id=>document.getElementById(id);
@@ -296,7 +301,7 @@ const scene=new THREE.Scene();
 const camera=new THREE.PerspectiveCamera(38,1.6,0.5,2000);
 const controls=new THREE.OrbitControls(camera,renderer.domElement);
 controls.enableDamping=true;controls.dampingFactor=.08;
-scene.add(new THREE.HemisphereLight(0xffffff,0x56606a,0.85));
+const hemi=new THREE.HemisphereLight(0xffffff,0x56606a,0.85);scene.add(hemi);
 const d1=new THREE.DirectionalLight(0xffffff,0.75);d1.position.set(50,110,80);scene.add(d1);
 const d2=new THREE.DirectionalLight(0xffffff,0.35);d2.position.set(-70,-20,-60);scene.add(d2);
 
@@ -1187,6 +1192,40 @@ function rearFridgeBay(c,ink){
    passenger-side D-pillar and runs up the pillar to an outlet at the top. Size is a guess (Hcalory doesn't publish it). */
 const POPBED={l:76,net:20};
 const HEATER={name:'Hcalory Toolbox 2S Plus (TB2S+)',l:17,w:10,h:14,duct:3.5,tankL:6,kw:8};
+/* interior lighting: warm-white LED strip in the bottom slot of each counter's aisle-side face rail (Graphite Dave's flat-bar trick, #52328),
+   ceiling strips along the pop-top opening (or two pucks), a switched reading light at each end of the crosswise bed and one in the pop top.
+   "Night lighting" dims the daylight and turns them on. */
+const LIGHT={k:0xffd9a8,read:0.5};
+function lighting(c,ink){
+  const {Gp,H,C,W,L,box}=c,lay=layout(c),useStl=!!(stlGeo&&opts.stl),on=!!opts.night;
+  const roofY=useStl?STL.roof:H+C,wallX=(useStl?STL.w/2:W/2+3)-0.6;
+  const g=new THREE.Group();c.root.add(g);parts.lights=g;
+  const led=new THREE.MeshStandardMaterial({color:0xfff4e2,emissive:LIGHT.k,emissiveIntensity:on?1.4:0.12,roughness:.4});
+  const bodyM=new THREE.MeshStandardMaterial({color:0x2a2d30,roughness:.6,metalness:.3});
+  const runs=[];const pt=(x,y,z,i,d,par)=>{if(!on)return;const l=new THREE.PointLight(LIGHT.k,i,d,1.6);l.position.set(x,y,z);(par||g).add(l)};
+  /* counter strips */
+  const ys=H-6.6;
+  [[-1,lay.slideRear+1,lay.slideFront-1],[1,lay.foldRear+1,L/2-1]].forEach(([sg,za,zb])=>{if(zb-za<6)return;const len=zb-za,x=sg*(Gp/2+0.15);
+    box(g,0.3,0.25,len,led,x,ys,(za+zb)/2,false);runs.push(len);
+    const n=Math.max(1,Math.round(len/30));for(let i=0;i<n;i++)pt(x+sg*-3,ys-1,za+(i+0.5)*len/n,1.2,60)});
+  /* ceiling: strips along both edges of the pop-top opening, or two pucks */
+  if(useStl&&opts.pop&&opts.ext){const sp=popSpan(),z1=lay.zD+STL.len,zf=Math.min(z1,z1-sp.front)-2,zr=Math.max(lay.zD+2,z1-sp.front-sp.L+2),ow=Math.min(P.popW,STL.w-2*STL.roofInset-6);
+    if(zf-zr>6)[-1,1].forEach(sg=>{const x=sg*(ow/2+1.2);box(g,0.6,0.3,zf-zr,led,x,roofY-0.5,(zf+zr)/2,false);runs.push(zf-zr);
+      for(let i=0;i<3;i++)pt(x,roofY-3,zr+(i+0.5)*(zf-zr)/3,0.9,90)});}
+  else[(lay.zD+lay.zF)/2-20,(lay.zD+lay.zF)/2+25].forEach(z=>{const ms=new THREE.Mesh(new THREE.CylinderGeometry(2.6,2.6,0.5,24),led);ms.position.set(0,roofY-0.5,z);g.add(ms);pt(0,roofY-3,z,1.2,90)});
+  /* reading lights at each wall end of the crosswise bed, switched separately (#11782) */
+  const reads=[];
+  [-1,1].forEach(sg=>{const x=sg*wallX,y=H+11,z=0;box(g,0.8,2.2,2.2,bodyM,x,y,z,false);
+    const sh=new THREE.Mesh(new THREE.CylinderGeometry(0.9,1.3,1.6,16),bodyM);sh.position.set(x-sg*1.4,y-0.3,z);sh.rotation.z=sg*0.9;g.add(sh);
+    const lens=new THREE.Mesh(new THREE.CircleGeometry(1.1,16),led);lens.position.set(x-sg*1.95,y-0.9,z);lens.rotation.set(-Math.PI/2,0,sg*0.9);g.add(lens);
+    pt(x-sg*3,y-2,z,LIGHT.read*2.4,40);reads.push(sg<0?'passenger':'driver')});
+  /* clip-on reading light at the rear end of the pop-top bed */
+  if(parts.popBed&&parts.popBed.info){const B=parts.popBed.info,z0=B.z1-B.bl,x=B.bw/2-4,y=B.top+6,z=z0+1;
+    box(parts.popBed,2,2,1,bodyM,x,y,z,false);const lens=new THREE.Mesh(new THREE.CircleGeometry(0.8,16),led);lens.position.set(x,y,z+0.55);parts.popBed.add(lens);
+    pt(x-2,y-2,z+3,LIGHT.read*2,36,parts.popBed);reads.push('pop top')}
+  parts.lightInfo={runs,reads,strip:runs.reduce((a,b)=>a+b,0)};
+  hemi.intensity=on?0.16:0.85;d1.intensity=on?0.05:0.75;d2.intensity=on?0.03:0.35;if(on)scene.background=new THREE.Color(0x1a1f24)}
+
 function extHeater(c,ink){
   const {W,H,C,box}=c,lay=layout(c),useStl=!!(stlGeo&&opts.stl),G=-28.8,ox=(useStl?STL.w/2:W/2)+1.8;
   const roofY=useStl?STL.roof:H+C,belt=useStl?STL.belt:roofY,lean=useStl?STL.roofInset:0;
@@ -1938,6 +1977,7 @@ function build(){
   mech=S.build.call(S,c);
   if(opts.kit)kitCase(c,ink);
   if(opts.heat)extHeater(c,ink);
+  lighting(c,ink);
   /* tally the 80/20 drawn in the build (not the van): 1.5 × 1.5 sections are 1515, 1.5 × 3 are 1530 */
   {let a=0,b=0;const skip=new Set();parts.van.traverse(o=>skip.add(o));
     root.traverse(o=>{if(!o.isMesh||skip.has(o)||!o.geometry||!o.geometry.parameters)return;const p=o.geometry.parameters;if(p.depth===undefined||p.width===undefined)return;
@@ -2174,6 +2214,9 @@ function report(){
       ['Class T fuse 250 A + holder, battery switch, shunt',1,'accessory'],['2/0 AWG cable, red + black, with lugs',1,'about 6 ft'],['Vented bay panel, ¾″ ply, on screws',1,`${fmt(c.L/2-1.75)} × ${fmt(c.H-BB-4.5)}`],
       ['12 V fuse block, 2-pole DC solar breaker',1,'accessory'],['Inverter cooling fan (optional)',1,'80–120 mm, 12 V']);
   }
+  if(parts.lightInfo){const I=parts.lightInfo,ft=I.strip/12,amps=ft*0.18+I.reads.length*0.25+(I.runs.length>2?0:0.6);
+    r.w.push(['note',`Lighting (turn on Night lighting to see it): warm-white (2700–3000 K) LED strip in the bottom slot of each counter's aisle-side face rail, carried on ⅛ × ¾″ flat bar slid in from the end (Graphite Dave, #52328), lights the aisle and the floor without glare in your eyes from the bed; ${I.runs.length>2?'two more strips run along both edges of the pop-top opening for the ceiling':'two ceiling pucks light the middle'}. A separately switched reading light at each end of the crosswise bed${I.reads.includes('pop top')?' and a clip-on one at the rear of the pop-top bed':''} lets one person read while the others sleep (#11782). Put the strips on two dimmable zones (counters, ceiling). About ${fmt(ft*12)} of strip in all, roughly ${amps.toFixed(1)} A at full brightness for everything, so your existing 10 A light fuse covers it. Give each dimmer its own ground wire back to the negative bus, or PWM-dimmed LEDs can flicker (#71151). The lights run from the van's starting battery today; move them to the house fuse block when the Renogy goes in, so a night of reading can't leave you unable to start the van (#92853). A dim amber or red light by the slider step helps you check on your son at night without waking him.`]);
+    r.cuts.push(['Warm-white 12 V LED strip (2700–3000 K), aluminium channel or flat-bar carrier',1,`about ${Math.ceil(ft)} ft`],['12 V LED reading lights, individually switched',I.reads.length,'accessory'],['12 V PWM dimmers (counter and ceiling zones)',2,'accessory'],['⅛ × ¾″ aluminium flat bar for the strips in the 1515 slot',I.runs.filter(x=>x<80).length,'cut to the strip runs'])}
   if(opts.heat&&parts.heat){const HB=HEATER,fb=opts.elec&&parts.scc==='cubby';
     r.w.push(['ok',`Heater (your setup): the ${HB.name} sits on the ground outside when you're parked. Its ${fmt(HB.duct)} (90 mm) duct goes in at the bottom of the passenger-side D-pillar and runs up inside the pillar, behind the van's inner sheet metal, to an outlet at the top, so it doesn't touch the fridge bay or the cubby beside it (the model draws the hidden run see-through). Nothing burns inside, no fuel is stored inside and there are no holes in the floor, which sidesteps most of the install problems on the forum (base gaskets, exhaust joints, fuel lines). It's drawn about ${HB.l} × ${HB.w} × ${HB.h}″ with its ${HB.tankL} L tank; Hcalory doesn't publish the size, so measure yours if it matters.`]);
     r.w.push(['note',`Exhaust and CO: the heater warms the air it pulls in around the box and blows that into the van, so exhaust that drifts to its intake goes straight inside. Point the exhaust extension away from the van and downwind, keep the intake end upwind, never set it under the van or in an enclosed space, and keep the remote's CO alarm plus a fixed one inside. With outside air blowing in, crack a pop-top window so the air has a way out; that also helps with condensation. Cap the duct port when the heater's packed away and while driving, and check where your tailpipe exits: if it's near this corner, keep the port capped whenever the engine runs.`]);
@@ -2326,6 +2369,7 @@ $('d-caseType').addEventListener('change',()=>{const k=CASES[$('d-caseType').val
 $('t-ext').addEventListener('change',e=>{opts.ext=e.target.checked;build();report()});
 $('t-pop').addEventListener('change',e=>{opts.pop=e.target.checked;build();report()});
 $('t-popBed').addEventListener('change',e=>{opts.popBed=e.target.checked;build();report()});
+$('t-night').addEventListener('change',e=>{opts.night=e.target.checked;build();report()});
 $('d-jugType').addEventListener('change',rebuildAll);
 $('d-popStyle').addEventListener('change',rebuildAll);$('d-fanAt').addEventListener('change',rebuildAll);$('d-popSpan').addEventListener('change',rebuildAll);$('paint').addEventListener('change',rebuildAll);$('wheel').addEventListener('change',rebuildAll);
 $('t-ghost').addEventListener('change',e=>{opts.ghost=e.target.checked;build();report()});
@@ -2376,9 +2420,17 @@ $('stow').addEventListener('click',()=>animateTo(0));
 let camTween=null;
 function views(){const c=geo(),y=c.H*0.75;return{
   'v-rear':[[0,y+14,-c.L/2-140],[0,y,0]],'v-34':[[-95,95,-120],[0,y-4,0]],
-  'v-close':SOLS[sol].close(c),'v-top':[[0,230,0.1],[0,0,0]]}}
+  'v-close':SOLS[sol].close(c),'v-top':[[0,230,0.1],[0,0,0]],...insideViews(c)}}
+function insideViews(c){const lay=layout(c),useStl=!!(stlGeo&&opts.stl),roofY=useStl?STL.roof:c.H+c.C,wx=useStl?STL.w/2:c.W/2+3,mid=(lay.zD+lay.zF)/2,sd=(lay.doorZ0+lay.zF)/2;
+  return{'v-side':[[-wx-250,34,mid+8],[0,22,mid+8]],
+    'v-slider':[[-wx-62,46,sd-6],[-4,24,sd-22]],
+    'v-in':[[-9,50,lay.zF-2],[2,22,lay.zD+14]],
+    'v-up':(()=>{const B=parts.popBed&&parts.popBed.info,lift=P.popLift||36,top=roofY+lift*0.75,zb=B?B.z1-B.bl/2:lay.zD+40,ze=B?B.z1:lay.zD+80;
+      return[[-6,top,Math.min(ze+46,lay.zF+20)],[0,B?B.top-4:roofY+6,zb]]})()}}
 function setView(id,instant){
   document.querySelectorAll('.views button').forEach(b=>b.setAttribute('aria-pressed',b.id===id));
+  if(id==='v-slider'&&parts.door&&pd<0.5)$('doorBtn').click();
+  if(id==='v-up'&&parts.pop&&pt<0.5)$('popBtn').click();
   if(id==='v-close'&&SOLS[sol].closeXray&&!opts.xray){opts.xray=true;$('t-xray').checked=true;opts.matt=false;$('t-matt').checked=false;applyVis();apply()}
   const [ps,t]=views()[id];
   if(instant||reduced){camera.position.set(...ps);controls.target.set(...t);controls.update();return}

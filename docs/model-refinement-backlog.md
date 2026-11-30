@@ -55,11 +55,16 @@ Each scheduled round takes the top unchecked item, builds it, publishes it, chec
 
 - [x] Pop-top bed (v67, from the user: his wife and 18-month-old son sleep upstairs, over the rear, with no edge guard yet): placeholder 53 × 76″ panels at roof level with a 3″ mattress, shown once the top is raised, and a suggested 20″ full-width mesh barrier on the open front edge, behind a "Pop-top bed" toggle. Report notes on the edge guard (CPSC guardrail and gap guidance), gaps at the canvas walls, guarding the lift switch, warmth with the top up, and a second CO alarm upstairs.
 
+- [x] Lighting and camera views (v70): a "Night lighting" toggle dims the daylight and turns on warm-white LEDs: a strip in the bottom slot of each counter's aisle-side face rail (on ⅛ × ¾″ flat bar, #52328), strips along both edges of the pop-top opening, a separately switched reading light at each wall end of the crosswise bed and a clip-on one at the rear of the pop-top bed (#11782). New camera buttons: Side, Sliding door (opens the slider), Inside (from behind the front seats) and Pop top (raises the top and looks at the upper bed). A lighting report note (two dimmable zones, about 3 A in all on the existing 10 A fuse, dimmer grounds home-run to the bus, move the lights to the house battery, a dim amber step light for night checks on the toddler) and cut-list lines. Round 19: checked with headless renders through serve.py; `tools/smoke.py` rewritten in the repo.
+
 ## To do (top first)
+- [ ] **Fridge bay fan:** a small 12 V fan on the fridge bay's vent slots, switched with the compressor or a thermostat, since only about ⅞″ is left behind the BF65 (Transit forum "Thoughts on fridges", Sprinter-Source #86023). Report note and cut-list line.
+- [ ] **DC-DC charger:** a 30–50 A DC-DC charger beside the battery or in the cubby, with an enable switch, and the report's charging numbers updated (rounds 10–14). Note the Transit's own upfitter connection points rather than Sprinter ones.
+- [ ] **Window covers:** insulated covers on the passenger van's side, slider and rear-door windows, with a toggle (rounds 12, 15, 18; Orton's button-hung curtains #22370).
+- [ ] **Slider floor vent:** a screened, gated 4″ floor vent in the slider step as the cap fan's inlet (#101212, #55675, #14979), with a check that it clears the step well and the hookup.
 - [ ] **Propane cylinder location:** waiting on the user to choose a hitch or rear-door carrier, or a sealed floor-vented locker. Model it once chosen.
 - [ ] **Pop-top bed size:** waiting on the user's measurements of the upper bed (length, width, where it starts from the rear). Match the model once known.
 - [ ] **Floor anchor positions:** waiting on the user's measurements (distance from the rear doors and from the wall for each factory seat-mount point under the cabinets). Move the anchors once known.
-- [ ] **Lighting and camera:** an interior lighting option, plus named camera views for the side, the sliding door and inside.
 
 ## Local checks
-`render2.py` in the GitHub repo renders the model headless with vendored three.js r128 and takes a camera position and target, so a round can check its work without the browser.
+`tools/smoke.py` in the GitHub repo loads the model through `serve.py` in headless Chromium, clicks every view button and toggle (day and night), saves a screenshot per view and prints page errors.
