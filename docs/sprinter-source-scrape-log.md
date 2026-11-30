@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 17, 2026-11-29)
-**Read so far: 288 new threads** across make-up scrapes 1–7 and rounds 9–17 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 18, 2026-11-29)
+**Read so far: 306 new threads** across make-up scrapes 1–7 and rounds 9–18 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -61,7 +61,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Mounting, round 15:** passenger-van builders anchor cabinets at the factory seat brackets plus wall PlusNuts, so the van can go back to seating (#46004). Carriage bolts in the 80/20 slot with elastic stop nuts tie rails to the wall (#7757). Let one end of long members float in slotted holes. Paint every hole you drill before fitting hardware.
 - **Round 16:** under-floor foam needs wood or hard blocks at the edges and under every through-bolt, or it crushes (#121972). Run the roof fan on low exhaust all night in the cold (#125249); pulling its fuse resets a MaxxFan stuck on a green light (#111755). Screw the solar gland down as well as sealing it, since stiff cables lever it up (#97796). NFPA 1192, as marklg reads it, wants two propane locker vents (top and bottom, 0.5 sq in each per 7 lb) and doesn't list a rear wall or bumper as an outside mount (#119642).
 - **Round 17:** set panels ⅛″ back from the 80/20's face on clips, not in the slot, to stop rattles (#53977). An inlet for the cap fan can be a gated floor vent or the body's rear-corner pressure vents with their flaps removed (#14979). Plastic fan flanges can crack after years; Eternabond fixes it (#23817). Check that the wall stiffeners are glued before insulating (#17877).
-- **Unread leads:** forum 5 by views is read through page 136 for the most relevant titles. Write-Ups (forum 119) pages 1–16 are skimmed by views; about 270 build threads there are unread. Round 18 goes to forum 5 from page 137, then Write-Ups from page 17.
+- **Round 18:** for the son's car seat, the only forum answer is the factory forward-facing bench (#22790), which matches the model's legroom check; no one recommends a side- or rear-facing child seat. A Y-valve on a heater's intake lets you mix fresh and recirculated air for drying wet gear in the cold (#52317). Never hold a heavy panel on with VHB alone; bolted feet or a frame with Dicor over the edges is what lasts (#121159). A second fuse block near a cluster of loads cuts wiring (#122616). Thinsulate goes in before wiring, with ½″ clearance and grommets where wires pass metal (#91524).
+- **Unread leads:** forum 5 by views is read through page 148 for the most relevant titles. Write-Ups (forum 119) pages 1–16 are skimmed by views; about 270 build threads there are unread. The next round goes to Write-Ups from page 17, then forum 5 from page 149.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1420,3 +1421,54 @@ Source: Write-Ups (forum 119) by views, pages 9–16 (156 build threads not yet 
 - **#33053 "ELCI circuit breaker in a conversion"** (2014–16): if you add shore power, the shore ground goes to the chassis through the inverter/charger, and Victron's manual for the 12/2000 calls for an earth-leakage breaker on the input.
   - **For this build:** only matters if shore power is added later.
 - **#58567 "Portable galley project"** (2017–20): a removable galley on L-track, using carriage bolts ground down to slide into the track, with a fender washer and wing nut.
+
+## Round 18 (2026-11-29, 9:45 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 137–148 (about 140 titles, filtered by topic and against the cited IDs). Picked for the family's sleeping and seating, propane, ventilation, the fan, solar mounting, wiring and window covers.
+
+**Seating and the toddler**
+- **#22790 "Child car seat in conversion Sprinter"** (2012): a family with an infant needed a real forward-facing belted seat for the car seat.
+  - **Colorado_Al:** fitted a factory bench seat behind the driver, and built a top bunk for the child over the rear side bench.
+  - **GeorgeRa:** in an '85 Westfalia the kids slept in a cab hammock on the door posts. One morning in Yosemite he found bear prints on the window beside his youngest.
+  - **For this build:** the son's car seat belongs on the factory forward-facing bench, as now. Measure the seat installed against the tall cabinet (the model shows about 14 5/16″ from the bench's front edge to the front seat backs). Child bunks in pop tops and cab bunks are a long tradition, but they all rely on a real barrier on the open side.
+- **#53958 "2nd row of rear-facing seats?"** (2017): rear-facing rows are legal in some places, but check locally; some kids get carsick facing backward.
+  - **For this build:** no reason to move the bench; keep the factory seat and its mounts.
+
+**Propane (still the user's open choice)**
+- **#106829 "Manchester 6813 propane tank or alternative"** (2022–Jan 2026): the 5–8 gal under-floor Manchester 6813/6814 went on backorder for months.
+  - **ionlyski (2026):** a new 6813 arrived with liquid sloshing in it. Manchester's customer service was helpful; small horizontal tanks can foam when filled fast by powerful dispensers, so fill them gently.
+  - **marklg:** Manchesters fit the passenger-side undermount if you can get one.
+  - **For this build:** an undermount is still the permanent option, but check availability first; a hitch box or vented locker keeps the swappable 20 lb cylinder.
+- **#26229 "1 lb Manchester tank inside the van?"** (2013): refillable 1 lb cylinders have a positive shutoff, but all of Manchester's listed uses are outdoors and few stations have the right filler. **d_bertko:** a 12 V-heated portable shower avoids propane inside entirely.
+- **#7477 "Cool propane tank"** (2009): composite see-through cylinders (Ragasco, Lite Cylinder) show the level and are about half the weight of steel. Some states only fill white-painted tanks, so check locally.
+  - **For this build:** a 20 lb composite cylinder would let you see how much is left for the Roam stove and the outdoor water heater, and it doesn't rust.
+
+**Ventilation and drying**
+- **#52317 "Fresh air while using a Webasto Airtop"** (2016–20), for ski trips near 0 °F:
+  - **Midwestdrifter:** a Y-branch flap valve on the heater's intake lets you blend outside air and recirculated air, so you choose how much fresh air comes in.
+  - **Wrinkledpants:** a cracked window or roof vent lets spindrift in, and airflow depends on the wind.
+  - **AKCub:** a floor vent with a hose to the ceiling pulls warm, wet air from up high.
+  - **For this build:** the user's outside heater already blows in outside air, which dries the van; the cap fan on low gives it a way out (as the model notes say).
+- **#33659 "RV ventilation"** (2014): fans slow down by pulsing 12 V on and off (PWM), not by lowering voltage. Windows and vents you can leave open in rain (awning-style) help most.
+- **#17832 "Passive vent source"** (2011): fuel smell right after refueling comes in through the door seals when a front window is opened and the cabin pressure drops. Sidewall flip-vents can scoop air in or out.
+  - **For this build:** after refueling, run the dash fan on fresh air before opening a window.
+
+**Roof fan and solar mounting**
+- **#133411 "LeMans low-profile fan feedback"** (2024–Oct 2026): **hein** runs a LeMans in his Transit low roof; fuse it at 10 A, and reversing it while it still spins blows the fuse (a resettable breaker avoids that). It's louder than his AirPlus; RVBarry measured about 7 A at spin-up and 6 A running.
+  - **For this build:** another data point for the fan fuse: fans like these draw well under 10 A, so check the pre-run wire's gauge against the existing 20 A fuse, as the model note says.
+- **#121159 "Solar panel air gap and VHB tape?"** (2023): **marklg (+7):** never mount a heavy panel on VHB alone; panels coming off at speed can kill someone. **Graphite Dave:** four feet bolted through the roof have held his 300 W panel for 7 years. **kj4oll:** VHB on a fiberglass roof worked, but holding an aluminum frame the panel bolts to, with Dicor over the tape edges. **autostaretx:** panels close to the roof can vibrate against it.
+  - **For this build:** check how the 200 W panel is fixed to the CCV cap: bolted feet or a bonded frame with sealed edges, with a little air gap and no contact with the cap.
+
+**Electrical and insulation**
+- **#122616 "Second fuse block"** (2023): **kcshoots** runs 8 fuse blocks, each near its loads, with one feed from the battery; voltages stay within hundredths. **HarryN:** prefers 24 V for 2 kW systems.
+  - **For this build:** the cubby fuse block beside the fridge, plus a small second block at the front for the existing lights and fan feeds, keeps runs short.
+- **#79583 "Inverter chassis ground necessary?"** (2019): code calls for the inverter's case ground wire regardless of mounting (Graphite Dave). With shore power, a mis-wired pedestal can make the skin "hot", so bond it.
+  - **For this build:** bond the inverter's case lug to the body, as the electrical note says.
+- **#79221 "Freezing temps, lithium batteries"** (2019–21): Victron batteries block charging below a set temperature (5 °C default, down to 2 °C). **aksotar:** ½″ cork plus Thinsulate around his batteries was fine at −20 °F.
+  - **For this build:** the self-heating Renogy inside the cabin covers this; a cork pad under it adds a little insulation.
+- **#91524 "Wiring or Thinsulate first?"** (2020–21): **hein:** Thinsulate first, wires inside it, with grommets, split loom or edge guard and ½″ clearance from metal edges (SAE). **Montucky's order:** deadening, roof fan, flares, insulation, heater, wiring and plumbing, floor, ceiling, walls, cabinets.
+- **#51141 "Insulated window covers (how we did it)"** (2016): DIY covers took much more work than expected, and loose magnets didn't hold; covers need to overlap the frame. A buyer quoted about $500 for a full set from an eBay maker.
+
+**Latches, water and fridge**
+- **#13399 "Catches and latches"** (2010–18): Sportsmobile uses Southco; NBB's stainless ones hold 150 lb. GJACK used Sea-Dog square rim latches.
+- **#69414 "5 gallon jugs for water system"** (2018): jug owners like filling anywhere and drying the jugs between trips; a separate drinking jug avoids taste worries.
+- **#99012 "Dual-zone fridge, who's using one?"** (2021–22): with one battery and a cloudy weekend, the freezer is the first thing to lose. Some run two separate fridges instead.
