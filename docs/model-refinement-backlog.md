@@ -73,8 +73,11 @@ Each scheduled round takes the top unchecked item, builds it, publishes it, chec
 
 - [x] Windshield cover (v78): with "Insulated window covers" on, a fitted insulated windshield cover sits just inside the glass, overlapping the A-pillars by about 1½″ (XPLR-style, #130960; the cab glass is the biggest heat loss, #31521), with the split cab curtain closing off the front door windows. Report note and cut-list line updated. Round 26: checked with a headless render (front 3/4).
 
+- [x] Joint heat check (v79): orange rings mark the seven 2/0 joints in the electrical bay (battery posts, class T fuse, switch, shunt, inverter posts) with a "Heat-check these 2/0 joints" label; a report note (check under near-full inverter load after the first trips and each season with an IR thermometer; clean and re-torque anything warmer than its cable; hydraulic crimps with matched dies and a cut-open test crimp; conductive grease) and cut-list lines (#124007). Round 27: checked in a headless run (joint count, report text, no errors).
+
 ## To do (top first)
-- [ ] **Joint heat check note:** a report note and cut-list line for checking every 2/0 joint (battery, class T fuse, switch, shunt, inverter) under load after the first trips, with a cheap IR thermometer (round 25 #124007), plus marking the joints in the model. Added round 25.
+- [ ] **Pump accumulator:** draw the optional small accumulator in the pump bay (v51 mentions it), teed in on the pressure side, with a note: it slows pump cycling and chatter at low flow (#125470, #133297). Added round 27.
+- [ ] **Slider insect screen:** a magnetic-center screen on the sliding-door opening, drawn as a toggle, with a note (#56626): lets the slider stay open on summer evenings with the toddler inside. Added round 27.
 - [ ] **Propane cylinder location:** waiting on the user to choose a hitch or rear-door carrier, or a sealed floor-vented locker. Model it once chosen.
 - [ ] **Pop-top bed size:** waiting on the user's measurements of the upper bed (length, width, where it starts from the rear). Match the model once known.
 - [ ] **Floor anchor positions:** waiting on the user's measurements (distance from the rear doors and from the wall for each factory seat-mount point under the cabinets). Move the anchors once known.
