@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 36, 2026-12-01)
-**Read so far: 630 new threads** across make-up scrapes 1–7 and rounds 9–36 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 37, 2026-12-01)
+**Read so far: 648 new threads** across make-up scrapes 1–7 and rounds 9–37 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -80,7 +80,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 34:** ferrules may not fit the Orion's terminals; ring-cut and twist fine-strand cable instead (#127102). Bonded aluminum pads (Click Bond epoxy) hold a solar panel on a fiberglass top without holes (#115844). The van's metal is the only vapor barrier; never add another (#62107). A rear-door vent pulls in dust and fumes while driving (#47508).
 - **Round 35:** an open slider can roll shut on a 5° slope at a touch, a crush risk with a toddler; strap or stop it (#6815). Battery amp-hours set run time, but its continuous current sets what inverter it can run, and a cold inverter switched on can trip a BMS (#114001). One fuse sized to the wire protects a run; a second adds nothing (#98728). A $20 12 V seat-heater pad works as a bed warmer at about 100 W (#97620).
 - **Round 36:** power a heater from the house battery on 10 AWG, never the starting battery (#127098). A fixed 12 V supply never charges a starting battery; it needs 12.7 V or more (#115906). Cheap MC4 pins pull back and arc; leave slack and use factory crimps (#124032). Expect water on the floor; open channels let it drain (#106335).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 232. The next round goes to forum 5 from page 233 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Round 37:** use pure copper wire, not copper-clad aluminum, and ring or Anderson terminals rather than spades on a fridge circuit (#107780). On the Transit the body holes already suit PlusNuts; use a drill stop (#108997). Avoid holes in the body skin for outside lights (#114697). Set a shunt's charged voltage just under absorption, or solar fakes "full" (#110971).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 236. The next round goes to forum 5 from page 237 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2185,3 +2186,37 @@ Source: forum 5 sorted by views, pages 229–232. Vehicle-specific Sprinter deta
 - **#77237 "Propane hose and fitting question"** (2019): RV quick-disconnects go after the regulator; put a shutoff valve just upstream of any quick-disconnect in case it leaks.
 - **#31659 "Removing the slider door panel"** (2014): trim-clip tools pop the slider's inner panel off; plan to insulate it last.
 - **#102363 "Drilling straight through 80/20"** (2021): bolting floor rails straight through the extrusion's centre to the factory anchor points works (kcshoots); use a drill press or a 90° guide.
+
+## Round 37 (2026-12-01, 7:05 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 233–236. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#107780 "Powering a 12 V fridge with speaker wire"** (2022): 14 AWG speaker wire to a 4.4 A fridge burned at the spade connectors twice. It turned out to be copper-clad aluminum; poor crimps and loose spades made it worse. **rollerbearing:** wires heat evenly, so burning at a connector means a bad crimp or a loose female spade.
+  - **For this build:** the v83 fridge note's 12 AWG copper circuit stands; use pure copper (not CCA) and crimped ring or Anderson terminals, not spade connectors.
+- **#69584 "Seat base bolt for ground"** (2018): don't use the chassis as the return for an inverter's high current; run positive and negative cables to the battery (Boxster1971).
+  - **For this build:** your inverter's negative already goes to the battery through the shunt; the chassis bond is only the case ground lug.
+- **#110971 "Victron solar charging, this can't be right"** (2022): a SmartShunt jumped to 100% each morning because its "charged voltage" was set to float and the tail current tripped as solar fluctuated. **blutow:** set charged voltage just under absorption, not float.
+  - **For this build:** applies to any shunt monitor you add; set it so solar's ups and downs don't fake "full".
+- **#77129 "Solar charging lithium and the starter battery"** (2019): a one-way DC-DC won't let solar reach the starter battery; **marklg** uses a guarded manual switch and relay to join them in an emergency.
+- **#128466 "PWM pump control"** (2024): PWM controllers slow a pump smoothly where a resistor stalls it; heaters that monitor their own pump current won't tolerate one.
+- **#108997 "PlusNut: minimizing spinners"** (2022): blue Loctite (heat to about 400 °F to release) or a dab of rubber cement on the bolt; **OrioN:** hundreds of PlusNuts without a spinner. **Graphite Dave:** on the *Transit* the body holes were already the right size for PlusNuts; put a stop on the drill bit.
+  - **For this build:** applies directly to your Transit; check the factory holes before drilling.
+
+**Body penetrations and outside**
+- **#84306 "Floor holes: bulkhead, grommet?"** (2020): **hein** makes generous holes lined with a durable rubber sleeve (EPDM, not inner tube, which perished) so cables can be added later; marklg uses waterproof cord glands with Dicor where wet.
+  - **For this build:** the one floor crossing for the CCP2 cable wants a gland or sleeved hole, sealed, with room to add a wire later.
+- **#114697 "Exterior wall-mount lights"** (2022): avoid holes in the body skin (leaks, and replacements may not match); mount lights under the van aiming outward, on a rack, or use magnetic solar lights (Midwestdrifter, Twindaddy).
+  - **For this build:** with a fiberglass cap and no rack, magnetic or clamp-on lights fit best.
+- **#116830 "Reinforcing a Renogy solar panel"** (2023–24): after reports of panels failing at the leading edge, owners frame them with 80/20 (rounded profile at the front) bolted every 6″, plus VHB against vibration.
+  - **For this build:** worth checking on the 200 W panel's front edge on the cap.
+- **#109604 "Storage box ventilation for a gas can"** (2022): carrying gasoline at the back is a fire risk in a rear-end crash; Rotopax cans or diesel are safer choices (marklg).
+- **#72316 "Rear-door table / work bench"** (2019): fold-down tailgate tables, or a Lagun pedestal table with receivers at the slider and rear.
+
+**Floors, insulation and air**
+- **#126768 "Finished flooring options"** (2023): genuine Lonseal coin flooring stayed scratch-free for 5+ years under bikes and boards; cheap imitations scratch easily.
+- **#96441 "Temperature-stable waterproof vinyl plank"** (2021): every vinyl plank shrinks in the cold and gaps open; roll vinyl (Lonseal, Altro) glued down is what pros use.
+- **#43447 "Condensation grate material"** (2015): an air gap behind insulation like an airliner's skin vs. closed-cell spray foam that keeps moist air off the skin; either way the van has to breathe (about 400 ml of water a day per person from breathing).
+- **#65808 "Air filter for roof vents"** (2018): axial roof fans can't pull through a filter; a small blower ducted from a window or floor vent through a pleated filter makes the van slightly positive-pressure and keeps dust out (Midwestdrifter).
+- **#86627 "Venting a fresh water tank"** (2020): a vent line that terminates below the tank's top siphons water out after filling; vent from the top and keep the outlet high.
+- **#94458 "UV water purifying"** (2021): UV kills microbes but needs a sediment filter ahead and a flow rate it can handle; it doesn't remove chemicals.
+- **#41150 "Mounting L-track to walls"** (2015): 1/8″ aluminum flat bar or angle behind the track bridges between wall uprights; Unistrut is the cheap alternative.
