@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 21, 2026-11-30)
-**Read so far: 360 new threads** across make-up scrapes 1–7 and rounds 9–21 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 22, 2026-11-30)
+**Read so far: 378 new threads** across make-up scrapes 1–7 and rounds 9–22 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -65,7 +65,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 19:** a CCV installer's side-by-side with Sportsmobile (#77350) gives the CCV upper bed on a low-roof *Sprinter* as 54 × 80″, 66″ from the floor to the bed boards; the Transit's will differ, so measure yours (the model still uses a 53 × 76″ placeholder). Parents on the forum have long put small children in upper bunks or cab hammocks, always with a barrier on the open side (#16698). A 12 V heated mattress pad on its lowest setting kept Graphite Dave warm at 39 °F and used less battery than heating the van, because the fridge ran less (#20383). Individually switched warm-white reading lights at each bed (#11782). The MaxxFan Deluxe lid can rattle at speed; felt pads under the lid, or driving with it open, fix it (#63994).
 - **Round 20:** on an 80/20 bed frame, use gusseted (4-hole) corner brackets where people climb in, because plain L-brackets loosen there over time (#110902). Leaving an inverter on overnight with no load cost Graphite Dave 7% of a 255 Ah battery; switch it off when not in use (#37613). Bare metal on the rear doors and window frames leaks heat; curtains and window covers make a big difference (#13642). Insulation everywhere beats extra-thick insulation in a few places, and shiny barriers do little without an air gap (#120415). Passenger-van owners with small kids like all the glass and found it fine to 15–20 °F with covers (#74815).
 - **Round 21:** for shore power, a small standalone LiFePO4 charger is enough (a 10 A AC charger puts back about 100 Ah an hour at 12 V, per SSTraveler); old RV converters won't fully charge lithium (#137893, #108386). Strap a fridge down at four corners with turnbuckles to eyebolts through the frame (#56574). Through-bolts get fender washers or backing plates under the floor, and stainless resists road salt (#69459, #97754). Factory dome lights are switched on the ground side, so add-on lights wired to them need that in mind (#57842).
-- **Unread leads:** forum 5 by views is read through page 148. Write-Ups (forum 119) are read through page 40 for the relevant titles; about 180 build threads there are unread. The next round goes to Write-Ups from page 41, then forum 5 from page 149.
+- **Round 22:** a Transit owner with child seats put a Transit double seat in his conversion with the belt retractors on the aisle side so the buckles are easy to reach (#116292); keep your son on the factory bench and check the buckle side is reachable with the car seat in. Reflectix with a sealed air gap behind it traps moisture; don't build one (#63579). Fixed slider glass is preferable to a venting window, since slamming the slider pounds vent mechanisms (#85441).
+- **Unread leads:** forum 5 by views is read through page 148. Write-Ups (forum 119) are read through page 48 for the relevant titles; about 160 build threads there are unread. The next round goes to Write-Ups from page 49, then forum 5 from page 149.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1606,3 +1607,43 @@ Source: Write-Ups (forum 119) sorted by views, pages 33–40 (160 build threads 
   - **For this build:** with the jug system, winterizing is just running the pump dry with the jug out and blowing out the hose, as the notes already say.
 - **#53433 "Freeze protection thermostat"** (2017–19): about the house left behind, not the van: a mechanical backup thermostat so a dead battery in a programmable one can't freeze the pipes.
 - **#57713 "RVIA/ANSI/NFPA RV construction standards"** (2017): NFPA 1192 drafts can be read free with an account.
+
+## Round 22 (2026-11-30, 6:30 PM PT): 18 threads
+Source: Write-Ups (forum 119) sorted by views, pages 41–48 (160 build threads not yet cited). Picked for latches, bed supports, seating with child seats, slides, ventilation, window covers, electrical and propane. Vehicle-specific Sprinter details are marked.
+
+**Seating and kids**
+- **#116292 "Transit two-seater, left or right version, bolted in 2nd row"** (2023): Transit double seats come in 31″ and 36″ widths with the legs on either side. **jmole**, with child seats installed, put the belt retractors on the aisle side so they don't stick into the walkway and the buckles are easy to see and reach (car seats only work buckled). **MyTime** bolted Transit seat rails through ⅛″+ plate and the floor, and found one leg over the fuel tank, needing the tank lowered and 3/16″ steel brackets under the frame.
+  - **For this build:** these are Transit seats, so this one applies directly. Keep your son on the factory bench and its factory mounts; when you fit the car seat, check you can reach its buckle with the tall cabinet in place.
+
+**Latches, drawers and beds**
+- **#145450 "Cabinet and drawer latches, still looking"** (Jan–Apr 2026): an owner who finds finger-pull slam latches painful went with Serg Supply's adjustable slam latches (6–18 mm fronts, 25 × 86 mm cut-out) and is "extremely happy". **blutow:** slam latches on drawers are no harder than normal pulls; the cost is the only drawback. **vreihen:** toolbox-style full-length grab handles that release the latch as you pull.
+  - **For this build:** the model's Southco M1-64s are one option; full-width handle latches are kinder to small hands, which matters as your son grows.
+- **#142911 "IKEA Skorva bed supports FTW"** (2025): four Skorva beams and brackets ($60), two sheets of ⅜″ Baltic birch and L-track fittings make a removable bed for a fraction of a commercial system.
+- **#136706 "EngineersWhoVanLife: 80/20 galley drawers"** (2024): a guide to under-mount drawer slides, which need no cross frames.
+- **#97403 "Garage slide-out: drawer slide vs linear slide"** (2021): linear slides aren't full-extension and don't lock; a pickup bed-slide has both and a much higher rating.
+- **#114849 "Hinged top on an 80/20 bench"** (2022–23): **Graphite Dave:** full-length aluminum piano hinge without holes (3″ open, ¼″ pin, 0.090″ leaf) drilled where you need it; on extrusions with the angled anti-vibration slot lips, add a flat washer under the hinge so it sits flat.
+  - **For this build:** the same tip applies wherever a hinge or bracket bolts flat onto the 15-series slot face.
+
+**Ventilation and windows**
+- **#57661 "Step vent project"** (2017): a 10 × 4″ laser-cut acrylic step vent with stops for closed, half and full open, as the roof fan's inlet.
+  - **For this build:** close to the planned slider floor vent (backlog).
+- **#85441 "Ventilation"** (2020): **gltrimble:** fixed glass in the slider; venting windows there get pounded by the door and rattle. **MT170:** a slider window helps see the lane when merging.
+- **#63579 "Reflectix with an air gap"** (2018): foam backer rods glued behind Reflectix make an air gap, but **avanti** warns it creates a sealed space that pumps in humid air and can't dry out.
+  - **For this build:** no sealed air gaps behind panels; Thinsulate, and window covers on the inside of the glass.
+- **#138822 "Max fan spacer"** (2025): one owner poured liquid rubber into a dam to make a level seat for a roof fan's flange.
+
+**Electrical**
+- **#72920 "Ground interior house batteries to frame"** (2019): any bare-metal body point with a big enough bolt and cable works for a chassis ground; others run a dedicated negative to every load.
+  - **For this build:** one chassis bond from the shunt's load side, as the electrical notes say; the DC-DC charger's negative goes to a chassis point near the driver's seat pedestal.
+- **#86882 "Battery disconnect relay"** (2020): Gigavac latching contactors or Blue Sea remote battery switches, driven by the battery monitor's relay, cut the house feed on low voltage.
+- **#94677 "LiFePO4 top balancing"** (2021): DIY cells top-balanced in parallel at 3.65 V for 236 hours; use an accurate meter.
+  - **For this build:** your Renogy is a packaged battery with its own BMS, so none of this is needed.
+- **#51240 "Shore power cord hazards"** (2016): corroded or loose shore connectors overheat; **GeorgeRa** switched to a 30 A SmartPlug inlet.
+- **#104183 "LED cube light mounts to factory hole"** (2021): a lit switch has a third terminal for its own light's negative.
+
+**Water and propane**
+- **#136707 "EngineersWhoVanLife: camper van water system"** (2024): a guide to tanks, PEX-A vs PEX-B and hot water. **KomradQuestion** filters on the fill side; earlier threads warn that carbon on the fill strips the chlorine that keeps stored water clean (electrical-plumbing-heat-research.md).
+- **#93931 "Over the wheel well water tanks"** (2021): curved 20–24 gal wheel-well tanks (Agile Off Road, Northwest Conversions, Titan Vans).
+  - **For this build:** Sprinter-specific shapes; your jug system doesn't need one.
+- **#149510 "Mopeka tank monitors"** (Nov 2026): Mopeka's ultrasonic sensors were less accurate on water tanks than Wema/KUS; they come from propane gauging. **marklg:** foil-backed insulation near SeeLevel sensors throws them off.
+  - **For this build:** a Mopeka sensor stuck under your 20 lb propane cylinder is what it's made for: a phone gauge of how much is left for the Roam stove.
