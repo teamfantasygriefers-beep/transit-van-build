@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 33, 2026-12-01)
-**Read so far: 576 new threads** across make-up scrapes 1–7 and rounds 9–33 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 34, 2026-12-01)
+**Read so far: 594 new threads** across make-up scrapes 1–7 and rounds 9–34 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -77,7 +77,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 31:** an inverter turns roughly 10% of its load into heat, so a closed inverter bay needs a fan under heavy loads (#107472). Fuses belong upstream at the bus bar (#104598). Check which battery each 12 V socket runs from on a dual-battery van (#73117). Keep outside lights low and warm for dark-sky neighbors (#117324).
 - **Round 32:** use a potable-rated flexible hose at the pump; cheap clear vinyl makes water taste of plastic (#90823). Size a breaker about 25% over the load: 70–80 A at CCP2 for the Orion XS (#97553). Minicell under ¾″ ply makes a silent floor where slat lattices creak (#82499). Check every load's polarity before connecting a LiFePO4 battery (#86427).
 - **Round 33:** a cable with a battery at each end needs a fuse at both ends (#141880). Zinc-rich cold galvanizing on drilled hole edges stops rust where paint won't hold (#125915). A self-heating battery's heater bypasses the shunt, so winter state of charge reads high (#107452). Magnetic outside screens on the front door windows pair with a slider screen for bug-free cross-flow (#126606).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 220. The next round goes to forum 5 from page 221 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Round 34:** ferrules may not fit the Orion's terminals; ring-cut and twist fine-strand cable instead (#127102). Bonded aluminum pads (Click Bond epoxy) hold a solar panel on a fiberglass top without holes (#115844). The van's metal is the only vapor barrier; never add another (#62107). A rear-door vent pulls in dust and fumes while driving (#47508).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 224. The next round goes to forum 5 from page 225 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2077,3 +2078,40 @@ Source: forum 5 sorted by views, pages 217–220. Vehicle-specific Sprinter deta
 - **#64850 "Leveling bed"** (2018): a rolled moving blanket or foam wedge under one side of the mattress; head high.
 - **#83177 "170 extended body pop top?"** (2020): CCV fits pop tops on long-wheelbase vans; Kajtek1 notes Sprinter roof bows are about 22″ apart.
   - **For this build:** Sprinter rib spacing; your CCV top on the Transit is already done.
+
+## Round 34 (2026-12-01, 4:35 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 221–224. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#127102 "Fine-stranded wire and terminations"** (2023): getting 6 AWG fine-strand into the Victron Orion's screw terminals; **bigb** found #6 ferrules didn't fit the Orion at all; ring-cutting the insulation and giving the strands a light twist worked. **marklg:** don't solder big cable (it goes brittle); prefer crimped lugs with adhesive heat shrink where you can.
+  - **For this build:** the model's DC-DC note no longer says "ferrule"; it now says ring-cut and twist, as this owner found.
+- **#140622 "Conserving the starter battery during long stays"** (2025): opening doors at camp wakes the dash and drains the starting battery over 2–3 days; **blutow** keeps a trickle charge from the house side on the chassis battery all the time (a Victron Multiplus's trickle output, or a DC-DC run backwards).
+  - **For this build:** the Orion XS can trickle the starter battery from the house battery; turn that on for long stays.
+- **#120144 "Battery monitor not seeing DC-DC charging"** (2023): a DC clamp meter finds current in each wire fast; a charger in absorption or float sends very little, so a monitor showing near zero may be right.
+- **#108044 "Electrical questions from a first-timer"** (2022): an AC breaker belongs between the shore inlet and the inverter/charger; the only house-to-chassis link in that build was through the Orion's negative.
+- **#98026 "A good battery maintainer"** (2021): Victron's Bluetooth chargers let you set float to suit the battery; measure at the battery terminals, because the voltage at the charger reads higher than at the battery.
+- **#93106 "12 V multi-port USB charging"** (2020): **kcshoots** fitted two dozen Blue Sea USB ports; RVBarry uses Blue Sea switched 12 V sockets with Anker USB-C PD plugs, easy to upgrade as standards change.
+  - **For this build:** the USB-C PD outlet at the bed is next on the backlog.
+
+**Solar on a fiberglass top**
+- **#115844 "Solar on a fiberglass roof with no rails"** (2022–23): **kcshoots** bonded aluminum pads to a Sportsmobile fiberglass top with Click Bond epoxy and bolted the panel to them; pulling up, the roof broke before the bond. **Graphite Dave** bolted through with wood stringers between the ribs underneath.
+  - **For this build:** applies directly to your CCV cap; ask CCV how your 200 W panel is fixed and whether bonded pads were used.
+
+**Insulation, windows and condensation**
+- **#62107 "More condensation than expected"** (2017): an uninsulated van at 17 °F with an unvented propane heater dripped from the ceiling. **avanti:** only one vapor barrier, and the van's metal is already it; never add a second. **sprint2freedom:** crack the roof vent or run the fan on low; warm wet air collects at the top.
+  - **For this build:** your heater is vented and outside, so the main moisture source is breathing; run the cap fan on low.
+- **#40730 "DIY dual-pane windows"** (2015): 3 mm Lexan on the window rubbers made a big difference; a small hole in each corner stopped fogging. Sealed panes fog unless they have desiccant.
+- **#54887 "Best practices for insulating"** (2017): foam soaked with water insulates poorly; rock wool resists mold; whatever you use, cover flammable foam.
+- **#63514 "Underbody insulation and sound"** (2018): closed-cell foam and wool under the factory rubber floor and up the wheel wells cut road noise and warmed toes (kcshoots); butyl mats on the big flat panels; **hein:** Thinsulate strips poked into frame holes block noise and come back out if they don't help.
+- **#47508 "Vent in the rear door?"** (2016): a rear-door vent sits in the low-pressure area behind the van and pulls in dust and fumes while driving (Old Crows); **RonR** made one work with a damper.
+  - **For this build:** keep the cap fan as the exhaust and the slider floor vents as the inlet; don't add a rear-door vent.
+- **#61647 "Concealing floor gaps at the edges"** (2017): closed-cell backer rod in the gap, then a flexible caulk; it lets the floor and walls move without squeaks.
+- **#104404 "Lauan for upholstered wall panels?"** (2021): cheap lauan's top veneer delaminated under adhesive; ¼″ Baltic birch with Volara foam and fabric glued with 3M 90 has lasted since 2016; painted 3/16″ lauan has held up for another owner.
+
+**Seats, beds and heater**
+- **#88409 "Second-row seat after the floor?"** (2020–22): seats can go in after the floor, bolted through steel plates underneath, with steel bars in the subfloor round the mounts so it doesn't compress.
+  - **For this build:** your factory bench stays on its factory mounts, so this doesn't apply.
+- **#97081 "Bed height analysis paralysis"** (2021): 20″ of headroom over a bed is too tight to roll over; sleep on a temporary platform first.
+  - **For this build:** check the headroom over the pop-top bed with the top up when you measure it.
+- **#52937 "4-person sleeping with half-height bunks"** (2017): a UK family van with stacked half-height berths for two small children.
+- **#82369 "Espar D2 blower motor at 3,551 hours"** (2020): brushed blower motors last about 2,000–3,500 hours (fault 31); the newer S2 has a brushless motor rated about 5,000.
