@@ -546,6 +546,16 @@ function vanDetail(van,lay,ink,box){
       for(let k=-2;k<=2;k++)box(van,3.9-Math.abs(k)*0.7,0.05,0.12,ring,vx,vy+0.2,z+k*0.8,false);
       box(van,0.4,0.6,1.6,ring,vx+2.4,vy+0.4,z+1.6,false)});
     {const sp=label('Floor vents (fan inlet)',1.8,ink);sp.position.set(vx-4,4,z1-10);van.add(sp)}}
+  /* hold-open strap: with the slider open, a short webbing strap from the door's leading edge to a D-ring on the rear jamb inside,
+     so a touch on a slope can't roll the door shut on a small child (#6815); shown only when the door is open */
+  {const sg2=new THREE.Group();van.add(sg2);const web=new THREE.MeshStandardMaterial({color:0xe46a1c,roughness:.8}),stl=new THREE.MeshStandardMaterial({color:0x8d949a,metalness:.7,roughness:.3});
+    const yS=33,a=new THREE.Vector3(-(w+2.2),yS,dz0+2.6),bpt=new THREE.Vector3(-(w-2.6),yS,dz0-1.6);
+    const cS=new THREE.CatmullRomCurve3([a,new THREE.Vector3(-(w+0.4),yS-0.6,dz0+0.6),new THREE.Vector3(-(w-1.2),yS-0.4,dz0-1.0),bpt]);
+    const st=new THREE.Mesh(new THREE.TubeGeometry(cS,16,0.22,6,false),web);st.scale.set(1,1,1);sg2.add(st);
+    const dr=new THREE.Mesh(new THREE.TorusGeometry(0.55,0.12,8,16),stl);dr.position.copy(bpt);dr.rotation.y=Math.PI/2;sg2.add(dr);
+    box(sg2,0.3,1.6,1.0,stl,-(w-3.0),yS,dz0-1.6,false);
+    const hk=new THREE.Mesh(new THREE.TorusGeometry(0.45,0.1,8,16,Math.PI*1.4),stl);hk.position.copy(a);hk.rotation.y=Math.PI/2;sg2.add(hk);
+    sg2.visible=pd>0.95;parts.doorStrap=sg2}
   /* insect screen across the sliding-door opening, just inside the door: two fine-mesh halves meeting at a magnetic centre seam,
      hung from a strip along the top of the opening and held down the sides by magnets in the binding (#56626); vertical below the
      beltline, then leaning in with the wall up to the top of the opening */
@@ -2364,6 +2374,8 @@ function report(){
   if(opts.fvent&&parts.fvents&&stlGeo&&opts.stl){const n=parts.fvents,area=Math.round(n*Math.PI*2*2);
     r.w.push(['note',`Floor vents (drawn): ${n} screened 4″ deck-plate vents with closing gates in the floor of the sliding-door step well, toward its front end so they clear the fixed section's foot and the Roam case's night spot. They're the low inlet the cap fan needs: an exhaust fan pulling against a closed van moves little air, and a floor vent low by the slider plus the fan high in the cap sets up a steady draft (#77914, #101212). Two 4″ plates give about ${area} sq in of opening against the fan's 196 sq in (14 × 14″), which is enough for the fan on low through the night; open a window as well on hot days or when cooking. Use stainless or aluminum screen fine enough for mosquitoes and tough enough for mice (#55675), and a gate you can close for dusty roads, driving and cold nights. Before cutting, look under the step well: on your Transit check where the exhaust, fuel and brake lines, and the slider's lower track run, and keep the vents well away from the exhaust and from where the outside heater sits. Seal the cut edges with primer and paint, and bed the plates in butyl or polyurethane, not silicone.`]);
     r.cuts.push(['Screened 4″ deck-plate floor vents with closing gates',n,'4″ hole saw, stainless screen, butyl']);}
+  if(parts.doorStrap){r.w.push(['note',`Slider hold-open strap (drawn with the door open): a short webbing strap with a hook clips the slider's leading edge to a D-ring on the rear jamb inside. An open slider holds on gentle ground, but owners report it can roll shut at a light touch on as little as a 5° slope (#6815), which is a real crush risk with your son climbing in and out. Park nose-uphill if you can, check how firmly your Transit's slider latches open on a slope, and clip the strap whenever the door is open at camp; unclip it before closing.`]);
+    r.cuts.push(['Slider hold-open strap with hook, and a D-ring on the rear jamb',1,'1″ webbing, about 8″']);}
   if(opts.screen&&parts.screen){const S=parts.screen;
     r.w.push(['note',`Slider insect screen (drawn): a fine-mesh screen just inside the sliding-door opening, about ${fmt(S.w)} wide by ${fmt(S.h)} tall, in two halves that meet at a magnetic centre seam so you can walk through and it falls shut behind you (#56626). It lets you leave the slider open on summer evenings with your son inside, and with the cap fan on exhaust it makes the whole doorway the fan's inlet. Hang it from a strip along the top of the opening (hook-and-loop on the trim, or the door's track bolts), and sew magnets into the side binding so it holds to the door frame; leave the bottom weighted rather than fixed so it clears the step. Buy one cut for the Transit's opening, not a Sprinter one, or make it from no-see-um mesh if you camp where midges bite. Check that it doesn't foul the slider's track and latch as the door closes, and roll it up for driving.${parts.frontScreens?` With the screens on, the model also draws magnetic mesh socks over the outside of both front door windows (Skeeter Beater style, or home-made from fiberglass screen with magnets sewn into the binding, #126606): roll the cab windows down a few inches and air crosses the van from the cab to the slider with the bugs kept out. They're quiet enough to drive with and shed rain, so they can stay on at camp.`:''}`]);
     r.cuts.push(['Slider insect screen, magnetic centre seam',1,`about ${fmt(S.w+1)} × ${fmt(S.h+1)}`],...(parts.frontScreens?[['Magnetic front door window screens (pair)',1,'fit the Transit front doors']]:[]));}
@@ -2554,7 +2566,7 @@ $('d-fridgeAt').addEventListener('change',()=>{const v=$('d-fridgeAt').value;
 let tween=null,pf=0,tweenF=null,pt=0,tweenT=null,pd=0,tweenD=null;
 /* the Transit slider pops out about 2½″, then rolls back along its track over the rear side glass */
 function applyDoor(){const d=parts.door;$('doorRow').hidden=!d;$('doorBtn').hidden=!d;$('extBtn').textContent=opts.van?'Hide van':'Show van';if(!d)return;
-  const o=ease(clamp(pd/0.22)),k=ease(clamp((pd-0.22)/0.78));d.g.position.x=-2.6*o;d.g.position.z=-(d.len-3)*k;
+  const o=ease(clamp(pd/0.22)),k=ease(clamp((pd-0.22)/0.78));d.g.position.x=-2.6*o;d.g.position.z=-(d.len-3)*k;if(parts.doorStrap)parts.doorStrap.visible=pd>0.95;
   $('sD').value=Math.round(pd*1000);$('oD').textContent=pd<=0?'Closed':pd<0.999?'Sliding':'Open';$('doorBtn').textContent=pd>0.5?'Close slider':'Open slider'}
 $('sD').addEventListener('input',e=>{tweenD=null;pd=e.target.value/1000;applyDoor()});
 $('doorBtn').addEventListener('click',()=>{const to=pd>0.5?0:1;tweenD={from:pd,to,t0:performance.now(),ms:reduced?1:2000*Math.abs(to-pd)+1}});

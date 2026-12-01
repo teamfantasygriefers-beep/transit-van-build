@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 35, 2026-12-01)
-**Read so far: 612 new threads** across make-up scrapes 1–7 and rounds 9–35 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 36, 2026-12-01)
+**Read so far: 630 new threads** across make-up scrapes 1–7 and rounds 9–36 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -79,7 +79,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 33:** a cable with a battery at each end needs a fuse at both ends (#141880). Zinc-rich cold galvanizing on drilled hole edges stops rust where paint won't hold (#125915). A self-heating battery's heater bypasses the shunt, so winter state of charge reads high (#107452). Magnetic outside screens on the front door windows pair with a slider screen for bug-free cross-flow (#126606).
 - **Round 34:** ferrules may not fit the Orion's terminals; ring-cut and twist fine-strand cable instead (#127102). Bonded aluminum pads (Click Bond epoxy) hold a solar panel on a fiberglass top without holes (#115844). The van's metal is the only vapor barrier; never add another (#62107). A rear-door vent pulls in dust and fumes while driving (#47508).
 - **Round 35:** an open slider can roll shut on a 5° slope at a touch, a crush risk with a toddler; strap or stop it (#6815). Battery amp-hours set run time, but its continuous current sets what inverter it can run, and a cold inverter switched on can trip a BMS (#114001). One fuse sized to the wire protects a run; a second adds nothing (#98728). A $20 12 V seat-heater pad works as a bed warmer at about 100 W (#97620).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 228. The next round goes to forum 5 from page 229 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Round 36:** power a heater from the house battery on 10 AWG, never the starting battery (#127098). A fixed 12 V supply never charges a starting battery; it needs 12.7 V or more (#115906). Cheap MC4 pins pull back and arc; leave slack and use factory crimps (#124032). Expect water on the floor; open channels let it drain (#106335).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 232. The next round goes to forum 5 from page 233 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2150,3 +2151,37 @@ Source: forum 5 sorted by views, pages 225–228. Vehicle-specific Sprinter deta
   - **For this build:** your slide-out counter is on the slider side; the model's counter corners are square, worth easing at the doorway end.
 - **#103915 "Three-way propane splitter"** (2021): **3Play:** propane locker vented at top and bottom, with the outside vent baffled so driving pulls air out rather than ramming it in; propane sinks, so put an LP alarm low.
 - **#37891 "Shorten exhaust"** (2015): an exhaust turned down about 2 ft past the muffler (allowed by the upfitter guide); a chrome tip rusted fast.
+
+## Round 36 (2026-12-01, 6:15 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 229–232. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#127098 "Diesel heater electricity source?"** (2023): power a heater from the house battery, never the starting battery, so a cold night can't leave you unable to start; heaters draw about 8 A at startup and complain of low voltage on thin wire, so run 10 AWG and size for 1% drop (marklg).
+  - **For this build:** your outside Hcalory's 12 V lead should come from the house fuse block, not a lighter socket on the starting battery.
+- **#115906 "Did I nuke my starter battery with a trickle charge?"** (2022): a converter putting out exactly 12 V never charged the battery; maintaining lead-acid needs 12.7–13.2 V or more (autostaretx, borabora).
+  - **For this build:** use the Orion XS's proper trickle mode for the starting battery, not a fixed 12 V supply.
+- **#93269 "DC-DC charger installation"** (2020–22): mount the DC-DC near the house battery with short output leads; give it ventilation. **borabora:** a chassis ground near the charger is fine for 30–40 A; above that run a wire. Grounding a house system to the starter battery's negative post can bypass the van's master disconnect.
+  - **For this build:** Sprinter-specific master disconnect; the principle (one clean ground path) applies on the Transit too.
+- **#81757 "Monitoring battery temperature"** (2019): for lithium, the temperature sensor matters most for blocking charging in the cold; it can also drive fans in the heat.
+- **#124032 "Solar connector intermittent problems"** (2023): cheap MC4 pins pull back in sloppy bodies and can open the circuit or arc. **HarryN:** buy a pre-made MC4 extension and cut it, keeping factory crimps on the roof; **Nic7320:** leave a strain-relief loop by each connector.
+  - **For this build:** check the 200 W panel's MC4s on the cap have slack and factory crimps.
+- **#97244 "PlusNut: how tight to pull?"** (2021): over-pulling deforms the threads so bolts won't start; the bolt should thread in by hand. Chase a deformed one with a tap.
+- **#112959 "Interior switch panel"** (2022): make your own from ⅛″ aluminum with exactly the switches you want; label with a label maker.
+- **#90065 "MaxxFan 1-switch wall control"** (2020–21): the 4-button wall control plugs into the fan's data port with a phone cable; on a manual-lid fan its lid buttons do nothing.
+  - **For this build:** a wall control by the bed works for the cap fan's speed even if your lid is manual.
+
+**Floors and insulation**
+- **#106335 "Floor insulation question"** (2022): minicell strips in the valleys plus a full 3/8″ layer over the ribs (kcshoots); **campskunk:** you *will* get water on the floor, and open channels let it drain out.
+- **#65439 "Skipping floor insulation"** (2018): with a heater, the floor matters more for noise than heat; MLV under the factory floor cut road noise a lot. Rugs keep feet warm.
+- **#112398 "Insulation in bags"** (2022): wrapping fibrous insulation loosely in landscape fabric contains dust; sealed bags trap moisture (Midwestdrifter, Inertiaman).
+- **#42195 "Hot windows against the mattress"** (2015): dark passenger-van glass gets very hot in sun; foam board or insulated covers between the mattress and the glass.
+  - **For this build:** your crosswise bed meets the side windows at each end; the window covers (v74) double as that barrier.
+
+**Slider galley, water and propane**
+- **#114207 "Flip-down tray for a sliding-door galley"** (2022): a piano hinge with coated support cables (twisted so they coil out of the way), or locking flip-up hinges; sash lock to hold it up.
+  - **For this build:** a flip-down shelf on the fixed section's end panel would add counter space at the wash-up.
+- **#48918 "Quiet on-demand water pump"** (2016): braided stainless supply hoses coiled into a loop, the pump on industrial rubber, and an accumulator; looped flex lines helped most.
+  - **For this build:** matches v84's flexible hose loop.
+- **#77237 "Propane hose and fitting question"** (2019): RV quick-disconnects go after the regulator; put a shutoff valve just upstream of any quick-disconnect in case it leaks.
+- **#31659 "Removing the slider door panel"** (2014): trim-clip tools pop the slider's inner panel off; plan to insulate it last.
+- **#102363 "Drilling straight through 80/20"** (2021): bolting floor rails straight through the extrusion's centre to the factory anchor points works (kcshoots); use a drill press or a 90° guide.
