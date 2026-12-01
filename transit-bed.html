@@ -151,6 +151,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
           <div class="row"><label for="d-popL">Pop top opening length</label><input id="d-popL" type="number" step="0.5" value="84"></div>
           <div class="row"><label for="d-popW">Pop top opening width</label><input id="d-popW" type="number" step="0.5" value="54"></div>
           <div class="row"><label for="d-popFront">Opening starts behind shell front</label><input id="d-popFront" type="number" step="0.5" value="6"></div>
+          <div class="row"><label for="d-carSeat">Car seat on the bench</label><select id="d-carSeat"><option value="rf" selected>Rear-facing convertible</option><option value="ff">Forward-facing</option><option value="none">None</option></select></div>
           <div class="row"><label for="d-fanAt">Pop-top fan</label><select id="d-fanAt"><option value="front" selected>Front of the cap</option><option value="rear">Rear of the cap</option><option value="none">None</option></select></div>
           <div class="row"><label for="d-popLift">Pop top lift</label><input id="d-popLift" type="number" step="0.5" value="24"></div>
           <div class="row"><label for="d-doorW">Sliding door opening</label><input id="d-doorW" type="number" step="0.1" value="51.2"></div>
@@ -257,7 +258,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 (function(){
 let BB=1.5;/* butcher block thickness, set from the Your dimensions panel */
 const GAP=0.0625, SLOT_W=0.625, SLOT_CTR=1.0, SLIDE_H=1.75, PLY=0.75;
-const P={gap:36,cabH:27,clear:24,depth:16.5,len:48,travel:15.5,liftT:14.25,slatT:13,flipT:15.5,tallW:20,tallH:51,tallEnd:1,rearEnd:1,stackW:24,floorL:143.7,cargoG:12,rwE:12,wwL:35,wwH:11.5,wwD:7.7,wwR:21,doorW:51.2,benchW:40,benchD:28,rearUnit:'drawers',vanRef:'meas',jugType:'gal11',popStyle:'vertical',popSpan:'full',paint:'white',wheel:'cover',bbT:1.5,popL:84,popW:54,popFront:6,popLift:24,fModel:'bf65',fridgeAt:'rear',fanAt:'front',nBay:22.25,nW:17.9,nH:21.1,nD:21.3,bayW:34,fL:31,fW:18.5,fH:18.8,fsH:2.5,slideH:3,slideW:0.75,matt:3,fold:0.75,caseType:'r95',caseL:47.2,caseW:18.9,caseH:11.4};
+const P={carSeat:'rf',gap:36,cabH:27,clear:24,depth:16.5,len:48,travel:15.5,liftT:14.25,slatT:13,flipT:15.5,tallW:20,tallH:51,tallEnd:1,rearEnd:1,stackW:24,floorL:143.7,cargoG:12,rwE:12,wwL:35,wwH:11.5,wwD:7.7,wwR:21,doorW:51.2,benchW:40,benchD:28,rearUnit:'drawers',vanRef:'meas',jugType:'gal11',popStyle:'vertical',popSpan:'full',paint:'white',wheel:'cover',bbT:1.5,popL:84,popW:54,popFront:6,popLift:24,fModel:'bf65',fridgeAt:'rear',fanAt:'front',nBay:22.25,nW:17.9,nH:21.1,nD:21.3,bayW:34,fL:31,fW:18.5,fH:18.8,fsH:2.5,slideH:3,slideW:0.75,matt:3,fold:0.75,caseType:'r95',caseL:47.2,caseW:18.9,caseH:11.4};
 const opts={ghost:false,dopen:false,matt:true,van:true,dims:true,leg:false,xray:false,store:true,tall:true,stack:true,bench:true,stl:true,jug:true,ext:true,pop:true,kit:true,kitOpen:false,elec:true,hw:true,heat:true,popBed:true,night:false,covers:false,fvent:true};
 let p=0, sol='slide-flip', mech=null;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1128,6 +1129,7 @@ const JUGS={gal11:{name:'11 gal water jug',l:20,d:11,h:14,gal:11},dom11:{name:'D
 /* the user's electrical gear (Nov 2026): Renogy Reserve Mini Smart 12 V 314 Ah LiFePO4 (Renogy's page: 15.1 × 8.0 × 9.6 in, 55.1 lb, 220 A BMS,
    1,000 A for 1 s, 140 W self-heating, M8 terminals), Renogy Rover 30 A MPPT, a 2000 W inverter and 200 W of solar on the roof.
    The inverter and controller sizes are typical for their class until the exact models are known. */
+const CARSEAT={rf:{w:18.5,d:28,h:26},ff:{w:18.5,d:21,h:27}};
 const DCDC={amps:50,w:5.1,h:7.3,d:3.0,name:'50 A DC-DC charger (Victron Orion XS 12/12-50 class)'};
 const ELEC={bat:{l:15.1,w:8.0,h:9.6,lb:55.1,ah:314,bms:220,name:'Renogy Reserve Mini Smart 314 Ah'},inv:{l:15.5,w:4.5,h:8.5,lb:13,watts:2000},scc:{w:6,h:8.4,d:2.7,amps:30,name:'Renogy Rover 30 A MPPT'},pv:{watts:200,l:58.7,w:26.8,t:1.4}};
 function fridgeRear(){return P.fridgeAt==='rear'&&isUp()}
@@ -1999,7 +2001,19 @@ function build(){
     box(root,bw,5,bd-6,seatM,xc,14.5,z0+3+(bd-6)/2);
     box(root,bw,24,5,seatM,xc,29,z0+3.5);
     [x0+bw/4,x1-bw/4].forEach(x=>box(root,bw/2-4,7,3,seatM,x,44.5,z0+3.5,false));
-    const sp=label('2-seat bench',2.4,ink);sp.position.set(xc,48,z0+bd/2);root.add(sp)}
+    const sp=label('2-seat bench',2.4,ink);sp.position.set(xc,48,z0+bd/2);root.add(sp);
+    /* the toddler's convertible car seat on the aisle-side seat. Typical convertible-seat sizes: about 18½″ wide; rear-facing it takes
+       about 28″ from the bench back toward the front seats, forward-facing about 21″ (check your seat's manual and the label) */
+    if(P.carSeat!=='none'){const CS=CARSEAT[P.carSeat],cx=x0+bw/4,back=z0+6,sm=new THREE.MeshStandardMaterial({color:0x3d4a5c,roughness:.7}),pad=new THREE.MeshStandardMaterial({color:0x6a7f99,roughness:.85});
+      const g=new THREE.Group();root.add(g);parts.carSeat={front:back+CS.d,cx,kind:P.carSeat};
+      if(P.carSeat==='rf'){/* base on the cushion, shell reclined with the child's back toward the front seats */
+        box(g,CS.w,6,CS.d-4,sm,cx,20,back+(CS.d-4)/2,false);
+        const sh=new THREE.Group();sh.position.set(cx,23,back+10);sh.rotation.x=0.62;g.add(sh);
+        box(sh,CS.w,CS.h,3,sm,0,CS.h/2,0,false);[-1,1].forEach(k=>box(sh,2.2,CS.h*0.8,9,sm,k*(CS.w/2-1.1),CS.h*0.42,-4.5,false));
+        box(sh,CS.w-5,CS.h-6,1,pad,0,CS.h/2,-2,false);box(sh,CS.w-6,1.5,8,pad,0,1.2,-5,false)}
+      else{box(g,CS.w,5,CS.d-2,sm,cx,19.5,back+(CS.d-2)/2,false);box(g,CS.w,CS.h,3,sm,cx,22+CS.h/2,back+1.5,false);
+        [-1,1].forEach(k=>box(g,2.2,CS.h*0.75,CS.d-6,sm,cx+k*(CS.w/2-1.1),22+CS.h*0.38,back+(CS.d-6)/2+2,false));box(g,CS.w-5,CS.h-6,1,pad,cx,22+CS.h/2,back+3.2,false)}
+      const sp2=label(P.carSeat==='rf'?'Car seat (rear-facing)':'Car seat (forward-facing)',1.8,ink);sp2.position.set(cx,52,back+CS.d/2);g.add(sp2)}}
 
   const cfg=typeof S.cfg==='function'?S.cfg(c):S.cfg;
   cabinets(c,cfg);
@@ -2310,6 +2324,8 @@ function report(){
     const over=lay.foldFront-lay.zF;
     if(over>0)r.w.push(['bad',`The fold-down run${opts.tall&&P.tallEnd>0?' plus the tall cabinet':''}${opts.bench?' plus the bench':''} reaches ${fmt(over)} past the back of the front seats. Shorten the cabinets, the tall cabinet or the fridge bay, or trim the cargo space.`]);
     else r.w.push([opts.bench&&-over<20?'note':'ok',`Driver side fits: ${opts.bench?'the bench front edge sits '+fmt(-over)+' behind the front seat backs'+(-over<20?', which is tight legroom for anyone on the bench':''):fmt(-over)+' is left ahead of the run'}.`]);
+    if(opts.bench&&parts.carSeat&&over<=0){const CS=parts.carSeat,gap=lay.zF-CS.front,rf=CS.kind==='rf';
+      r.w.push([gap<1?'bad':gap<3?'note':'ok',`Car seat (drawn ${rf?'rear-facing':'forward-facing'} on the bench's aisle-side seat, at a typical convertible seat's size): it reaches about ${fmt(CS.front-(lay.benchZ0+6))} forward from the bench back, leaving ${gap<0?'none: it hits the front seat back by '+fmt(-gap):fmt(gap)+' to the front seat backs'}. ${rf?"Rear-facing seats take the most room, and the AAP advises keeping toddlers rear-facing as long as the seat's height and weight limits allow, so this is the case to check. Many seat makers forbid the seat touching or bracing against the front seat; read your seat's manual on that. ":''}Your bench is the factory seat with crash-tested anchors, the only safe place for him; never put a car seat on anything built. Install it with the bench's belt or its lower anchors (LATCH) per the seat's and Ford's manuals, and use the top tether if it's forward-facing. Measure your seat at its ${rf?'rear-facing recline':'forward-facing setting'} from the bench back, and check you can reach its buckle with the tall cabinet behind the bench. If it's tight, narrowing or dropping the tall cabinet moves the bench back.`])}
     const blk=lay.slideFront-lay.doorZ0;
     if(blk>0)r.w.push([P.doorW-blk<24?'bad':'note',`The slide-out run${opts.stack&&P.rearEnd>0?' (the fixed front section)':''} covers the rear ${fmt(blk)} of the ${fmt(P.doorW)} sliding door opening, leaving ${fmt(Math.max(0,P.doorW-blk))} clear to step in.`]);
     else r.w.push(['ok',`The sliding door opening is fully clear, with ${fmt(-blk)} to spare.`]);
@@ -2383,7 +2399,7 @@ function readInputs(){
   P.travel=Math.min(P.travel,P.gap-6);$('d-travel').value=P.travel;
   P.liftT=Math.min(P.liftT,P.gap-6);$('d-liftT').value=P.liftT;
   P.fold=$('d-fold').value==='bb'?P.bbT:parseFloat($('d-fold').value);P.tallEnd=parseFloat($('d-tallEnd').value);P.rearEnd=parseFloat($('d-rearEnd').value);P.rearUnit=$('d-rearUnit').value;
-  P.fModel=$('d-fModel').value;P.vanRef=$('d-vanRef').value;P.jugType=$('d-jugType').value;P.popStyle=$('d-popStyle').value;P.popSpan=$('d-popSpan').value;P.paint=$('paint').value;P.wheel=$('wheel').value;P.fridgeAt=$('d-fridgeAt').value;P.caseType=$('d-caseType').value;P.fanAt=$('d-fanAt').value;
+  P.fModel=$('d-fModel').value;P.carSeat=$('d-carSeat').value;P.vanRef=$('d-vanRef').value;P.jugType=$('d-jugType').value;P.popStyle=$('d-popStyle').value;P.popSpan=$('d-popSpan').value;P.paint=$('paint').value;P.wheel=$('wheel').value;P.fridgeAt=$('d-fridgeAt').value;P.caseType=$('d-caseType').value;P.fanAt=$('d-fanAt').value;
   if(fridgeRear()){const need=P.nBay+0.25+(opts.stack&&P.rearEnd<0?rearW():0);if(P.cargoG<need){P.cargoG=need;$('d-cargoG').value=need}}
   const fm=isUp()?'up':'vl60';
   document.querySelectorAll('[data-rear]').forEach(el=>el.hidden=el.dataset.rear!==P.rearUnit||(el.dataset.fm&&el.dataset.fm!==fm));
@@ -2414,7 +2430,7 @@ $('t-night').addEventListener('change',e=>{opts.night=e.target.checked;build();r
 $('t-covers').addEventListener('change',e=>{opts.covers=e.target.checked;build();report()});
 $('t-fvent').addEventListener('change',e=>{opts.fvent=e.target.checked;build();report()});
 $('d-jugType').addEventListener('change',rebuildAll);
-$('d-popStyle').addEventListener('change',rebuildAll);$('d-fanAt').addEventListener('change',rebuildAll);$('d-popSpan').addEventListener('change',rebuildAll);$('paint').addEventListener('change',rebuildAll);$('wheel').addEventListener('change',rebuildAll);
+$('d-popStyle').addEventListener('change',rebuildAll);$('d-fanAt').addEventListener('change',rebuildAll);$('d-carSeat').addEventListener('change',rebuildAll);$('d-popSpan').addEventListener('change',rebuildAll);$('paint').addEventListener('change',rebuildAll);$('wheel').addEventListener('change',rebuildAll);
 $('t-ghost').addEventListener('change',e=>{opts.ghost=e.target.checked;build();report()});
 /* Hide van hides the whole van: the painted exterior, your T150 shell, its interior trim and the pop top; the build stays */
 $('extBtn').addEventListener('click',()=>{$('t-van').click()});
