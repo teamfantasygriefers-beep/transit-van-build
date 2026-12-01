@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 28, 2026-11-30)
-**Read so far: 486 new threads** across make-up scrapes 1–7 and rounds 9–28 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 29, 2026-12-01)
+**Read so far: 504 new threads** across make-up scrapes 1–7 and rounds 9–29 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -72,7 +72,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 26:** condensation drips from the cab headliner and dome light on cold nights with two people breathing and a heater running; insulate above the headliner, seal its edges, and keep air moving (#91875). Lights that flicker when a heater starts point to a shared, undersized wire, not the lights (#107104). Pick lights by task and put switches where you'll be lying or standing (#63619). A Transit 31″ double from a parts seller is about $220–250 and leaves more aisle than the 36″ (#91452).
 - **Round 27:** living in a van in a damp climate needs real air exchange (roughly 10 air changes a day per Midwestdrifter) plus heat; let the heater heat and the fan exchange air rather than relying on one for both (#116429). The inverter's case still needs a ground to the chassis even off-grid, and a Renogy inverter/charger may not do the neutral-ground bond the way Victron does (#133619). A fridge on a cigarette-lighter socket can throw low-voltage faults under compressor start; wire it straight to the fuse block (#97108).
 - **Round 28:** a LiFePO4 bank charging at about 13.6 V is normal; it only reaches 14.4 V near full, so judge charging by amps (#88798). Join two water tanks low with a ½″ balance line and vent each to a high point (#117266). The strongest tie points in a passenger van are the factory seat anchors; through-bolts into box members need an access hole, not a crushed box (#53089). Minicell foam under the floor ply damps road noise (#126741).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 196. The next round goes to forum 5 from page 197, then tag pages.
+- **Round 29:** a long DC-DC input cable can drop enough voltage that the charger thinks the engine is off; size it for drop and use the Engine Run signal (#119856). Wire-size charts mean the round trip (#73243). Snug a pump's mounting nuts only until the rubber starts to squash (#29115); hein rates the larger Jabsco accumulator above the small Shurflo (#86260). If a cable is warm under load, it's too small (#148531).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 204. The next round goes to forum 5 from page 205, then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1882,3 +1883,42 @@ Source: forum 5 sorted by views, pages 189–196. Vehicle-specific Sprinter deta
   - **For this build:** the pop-top bed ladder still matters; a folding stool also helps your wife lift your son up.
 - **#50765 "Foam mattress suggestions"** (2016): 4″ HD36 foam from Foam Factory is firm enough; avoid air mattresses with altitude changes.
 - **#77717 "Honeycomb boards for bed slats"** (2019): hollow-core doors are light and strong for bed boards, but knees can crack them; put a closed-cell foam layer under the mattress.
+
+## Round 29 (2026-12-01, 12:25 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 197–204. Vehicle-specific Sprinter details are marked.
+
+**Water pump and accumulator**
+- **#32749 "Shurflo pump, expansion tank, cycling"** (2014): set an accumulator's air charge with the pump off and a tap open, so the system has no pressure; to set a pressure switch, fit a gauge on the pressure side near the pump outlet, run with taps closed and read where it stops (Dingo). A pump that only runs after a knock usually has a worn microswitch, which can be replaced.
+  - **For this build:** matches the v80 note on the accumulator's pre-charge.
+- **#86260 "Does this water system look right?"** (2020–21): **hein:** the small Shurflo 182-200 accumulator "is not great"; the larger Jabsco does better. Metal fittings threaded into plastic leak, especially where they get hot.
+  - **For this build:** the model now names the larger Jabsco as the step up (v80 note).
+- **#29115 "Noisy water pump"** (2013): tighten the pump's mounting nuts only until they just squash the rubber bushes; tight nuts stop the rubber isolating. Mount it on something rigid, and use flexible hose with a loop on each side (Oldfartt). Trapped air makes pumps much louder.
+  - **For this build:** the pump in the bay sits on its rubber feet on a ¼″ shelf; keep those nuts snug, not tight.
+
+**Electrical**
+- **#58843 "Fuses vs breakers"** (2017): **Graphite Dave:** a Blue Sea fuse block is enough; put each switch where you'll be standing when you use it, not on a central panel. He switched from a pressure pump to a small centrifugal pump turned on by switch, so a leak can't empty the tank while he's away.
+  - **For this build:** the lit pump switch on the hookup panel does the same job; switch the pump off when you leave the van.
+- **#116018 "Solar breaker, battery switch, both?"** (2022): **Nic7320:** a single panel can't push enough current to trip a breaker, so what you need is a way to disconnect it (an inline connector, a switch, or a breaker used as a switch). Automotive blade fuses are only rated to 32 V. **marklg:** Powerpole connectors work if crimped with the right tool.
+  - **For this build:** the modeled 2-pole solar breaker is your disconnect.
+- **#73243 "DC wire sizing: run length"** (2019): wire-size charts mean the round trip, out and back, not one-way distance.
+- **#119856 "Long, heavy wire to the starter battery"** (2023): 4 AWG over 15 ft drops about 0.6 V at 50 A, enough to make a DC-DC charger think the engine is off; put the charger near the house battery and check its input threshold (mikeme). **blutow:** run big cables under the floor through a gland rather than through the cabin; **Dann:** a fuse block on each side of the van saves crossings.
+  - **For this build:** the Transit's CCP2 is on the driver's seat pedestal, and the Orion XS sits in the cubby; size the input cable for voltage drop (2 AWG, as the v73 note says), and set the Orion's engine-on detection or use the Engine Run wire so voltage drop can't switch it off.
+- **#120410 "DC-DC to the main battery terminals?"** (2023): connect to the battery side, not the alternator; the battery smooths ripple and the factory wiring is sized for the alternator's full output (marklg, borabora). Connect on the vehicle side of any battery current sensor.
+  - **For this build:** Sprinter-specific pre-fuse block. On the Transit, use CCP2, which Ford provides for this.
+- **#148531 "LiFePO4 in extreme heat, 12 V AC load"** (Aug 2026): a 12 V air conditioner cut out on low voltage in 115 °F heat; the cause was undersized 10 AWG cable (warm to the touch). Doubling it fixed it. **Midwestdrifter:** if the voltage drops more than 5% from battery to load, the cable is too small; anything hot to the touch is wrong.
+- **#116073 "Quiet inverter"** (2022–23): a humming inverter is usually a cheap transfer relay; most charging can come from USB-C PD and 12 V chargers instead.
+
+**Mounting and 80/20**
+- **#28822 "80/20 rails high on the wall, parallel?"** (2013): van walls lean about 5°; shim between the wall and the rail with wood blocks, which also break the cold path (Graphite Dave). Fix the narrow end first, then measure across and shim the other.
+  - **For this build:** matches the model's EPDM strip and wedge washers behind the wall-side rails.
+- **#82312 "80/20 hook options"** (2020): ¼″ or 5/16″ eyebolts in slide-in or drop-in T-nuts, with nylon washers to protect the profile (GeorgeRa).
+- **#65098 "Floor-mounting objects"** (2018): **sprint2freedom:** aluminum bolted straight to the steel floor goes ice-cold in winter. **Graphite Dave:** an 80/20 frame bolted to the D-ring tie-downs and through the floor in 7 places carries every cabinet. **bobloblaw:** wood battens under heavy spots so the floor doesn't compress.
+- **#109740 "Metric equivalent of L-track"** (2022–23): standard L-track has 20 mm holes on a 25.4 mm pitch; Europe uses 25 mm pitch, and most single-stud fittings fit both.
+
+**Bed, fridge and rodents**
+- **#71434 "Bed height vs windows"** (2018): most people set bed height by what's under it or by seating height; **glasseye** likes his face level with the window bottom for breezes.
+  - **For this build:** your crosswise bed at about 27″ sits below the sills; the window covers matter more than the height.
+- **#61735 "Drawer fridge vs top load"** (2017): a chest fridge holds more and you can stuff it top to bottom; the "cold air falls out of front-loaders" worry is overstated (Graphite Dave).
+- **#113460 "Fridge not staying cold"** (2022): usually not enough battery, an old battery, or a fridge in hot surroundings; check the low-voltage cutoff setting matches the battery's voltage range (Nic7320).
+  - **For this build:** set the BF65's battery protection to its lowest level, since LiFePO4 holds voltage near 13 V until almost empty.
+- **#79281 "Rodent wire damage"** (2019–21): rodents chew for nesting material and salt; capsaicin-coated wiring tape (Honda) deters chewing; peppermint oil didn't work for one owner.
