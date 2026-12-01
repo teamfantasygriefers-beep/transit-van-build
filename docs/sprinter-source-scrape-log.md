@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 31, 2026-12-01)
-**Read so far: 540 new threads** across make-up scrapes 1–7 and rounds 9–31 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 32, 2026-12-01)
+**Read so far: 558 new threads** across make-up scrapes 1–7 and rounds 9–32 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -75,7 +75,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 29:** a long DC-DC input cable can drop enough voltage that the charger thinks the engine is off; size it for drop and use the Engine Run signal (#119856). Wire-size charts mean the round trip (#73243). Snug a pump's mounting nuts only until the rubber starts to squash (#29115); hein rates the larger Jabsco accumulator above the small Shurflo (#86260). If a cable is warm under load, it's too small (#148531).
 - **Round 30:** the Victron Orion XS's terminals take 4 AWG at most, so the model's DC-DC note now says 4 AWG fine-strand with ferrules (or 2 AWG joined to short 4 AWG tails near the charger) (#136753). Use flexible hose, not PEX, right at the water pump (#87978). An insulated curtain only works if it seals all round (#111935). Foam tiles or a foam-backed liner fix a cold floor without tearing it up (#116058).
 - **Round 31:** an inverter turns roughly 10% of its load into heat, so a closed inverter bay needs a fan under heavy loads (#107472). Fuses belong upstream at the bus bar (#104598). Check which battery each 12 V socket runs from on a dual-battery van (#73117). Keep outside lights low and warm for dark-sky neighbors (#117324).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 212. The next round goes to forum 5 from page 213 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Round 32:** use a potable-rated flexible hose at the pump; cheap clear vinyl makes water taste of plastic (#90823). Size a breaker about 25% over the load: 70–80 A at CCP2 for the Orion XS (#97553). Minicell under ¾″ ply makes a silent floor where slat lattices creak (#82499). Check every load's polarity before connecting a LiFePO4 battery (#86427).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 216. The next round goes to forum 5 from page 217 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1999,3 +2000,43 @@ Source: forum 5 sorted by views, pages 209–212. Vehicle-specific Sprinter deta
 - **#107021 "Using an Espar heater 24/7"** (2022): it works, but keep the batteries charged and the fuel up, and run a CO alarm; one owner ran his for 48 hours at a time with one gelled-fuel hiccup near 10 °F.
 - **#37427 "Glass stove cover explodes"** (2015–16): tempered glass stove covers can shatter, sometimes after being closed on a hot burner.
   - **For this build:** never close the Roam case's lid with a burner lit or hot.
+
+## Round 32 (2026-12-01, 2:55 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 213–216. Vehicle-specific Sprinter details are marked.
+
+**Water and plumbing**
+- **#90823 "Clear PVC hose source"** (2020): cheap braided clear vinyl hose (even "potable" ones) made the water taste of vinyl after hours of flushing. **Larry M:** Trident 162 potable PVC tubing has no taste; **hein:** US Plastic's flexible hose, with Kynar (PVDF) fittings that survive freezing; **turbo911:** stainless-braided appliance supply lines.
+  - **For this build:** the v84 flexible hose loop at the pump should be a potable-rated hose like these, not hardware-store vinyl.
+
+**Floors and mounting**
+- **#82499 "Subfloor: insulation compression, rigidity, noise"** (2020): a lattice of pine slats under ½″ ply creaked like an old house floor. **Montucky:** ¾″ Baltic birch, biscuit-joined and glued, over a full sheet of ¼″ minicell with minicell strips in the rib channels, is solid and silent. **gltrimble:** minicell in the grooves flush with the ribs, factory floor back on top, no squeaks.
+- **#67996 "Subfloor out for sound insulation?"** (2018): **hein:** minicell under the floor; spend sound money on Thinsulate in the walls and roof instead. Owners who added mass-loaded vinyl under the factory floor and up the wheel wells found it made a big difference.
+- **#50338 "D-ring and L-track bolt question"** (2016): factory tie-down bolts are high grade; **hein:** use M8 × 1.25 class 10.9 with a steel spacer through a raised floor.
+  - **For this build:** Sprinter thread sizes; check your Transit's tie-down and seat-anchor threads before buying longer bolts (the model's anchor note already calls for class 10.9 on the seat mounts).
+- **#39404 "Strong connections for beds and cabinets"** (2015): **220629:** don't tie a bed rigidly across the van wall to wall; the body flexes and point-loads the sheet metal. Use legs to the floor and let one side float.
+  - **For this build:** your crosswise bed sits on the cabinets, not the walls, so it's fine; keep the wall-rail bolts in slotted holes.
+- **#42271 "Framing a wall to the roof curve"** (2015): set a true vertical reference, then template the curve in cardboard before cutting plywood.
+
+**Electrical**
+- **#97553 "Common ground between starter and house"** (2021): **autostaretx:** size a breaker about 25% above the expected load, and the wire for the breaker; a 60 A DC-DC charger wants a 75–80 A breaker. **Zundfolge:** run the DC-DC's negative the full round trip, or use a chassis point near the house battery.
+  - **For this build:** the Orion XS at 50 A out draws about 55–60 A in, so a 70–80 A breaker at CCP2 on 4 AWG.
+- **#86327 "Wire AWG size adapter"** (2020): when a device's terminal is too small for the cable you want, don't clip strands; land the big cable on a stud or fuse block next to the device and run a short smaller lead (HarryN).
+  - **For this build:** the same answer as the Orion XS's 4 AWG limit in round 30.
+- **#86427 "Troubleshoot LiFePO4 voltage drop"** (2020): a Renogy battery read 0.5 V in protection mode when connected; a load wired backwards (the fan) was the likely trip. Check polarity on every load before connecting the battery; a MaxxAir's black wire was positive in that install.
+  - **For this build:** check the pre-run fan wires' polarity with a meter before connecting them to the fuse block.
+- **#32470 "Fuses, solar related"** (2014): every wire leaving a battery positive gets a fuse close to the battery, including charger leads, because the battery can drive a short from that end.
+- **#47973 "Charging without panels"** (2016): Graphite Dave's vehicle-powered inverter feeding a shore charger, or a DC-DC charger; leaving a 1,000 W inverter on overnight cost 7% of his battery.
+- **#17816 "High-pitched hum under the passenger seat"** (2011): a stuck charging solenoid humming; anything energized and humming deserves tracing.
+- **#44706 "Basic wiring questions"** (2016): the factory aux-battery cutoff relay separates the batteries when the engine is off.
+  - **For this build:** Sprinter-specific; your Transit's CCP2 already handles this.
+
+**Heater and propane**
+- **#127808 "Diesel heater 1″ intake hose"** (2024): the combustion intake doesn't need extending (a long one hurts combustion); keep the exhaust the one that goes away from the van, 2 m at most, with no muffler or intake silencer if you want clean burning (Happy29, Cheyenne).
+  - **For this build:** your outside Hcalory: keep its short intake clear of its own exhaust and point the exhaust downwind.
+- **#81765 "Espar kerosene vs additive"** (2019): run kerosene now and then to clean it, not a diesel additive; expect several start attempts while the line primes.
+- **#84021 "Braided propane hose across the van"** (2020): run hoses where you can inspect and replace them, secured with fir-tree clips, away from the wheel wells where a flapping tire can rip them. **sparkplug:** a tank solenoid with a red reminder LED by the bed.
+
+**Layout and sleeping**
+- **#103165 "Diagonal sleep, bed length"** (2021–22): a 72 × 57″ crosswise bed by building out as little as possible at the sides. **glasseye:** with a crosswise bed someone is trapped against the wall and climbs over the other.
+  - **For this build:** you sleep downstairs alone, so that's not a problem for you.
+- **#124230 "Kitchen base cabinet reinforcement"** (2023): flat-pack particle board doesn't survive vans; **Airtime** mounts a Transit bench against the wall or forward-facing as needed.
