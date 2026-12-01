@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 32, 2026-12-01)
-**Read so far: 558 new threads** across make-up scrapes 1–7 and rounds 9–32 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 33, 2026-12-01)
+**Read so far: 576 new threads** across make-up scrapes 1–7 and rounds 9–33 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -76,7 +76,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 30:** the Victron Orion XS's terminals take 4 AWG at most, so the model's DC-DC note now says 4 AWG fine-strand with ferrules (or 2 AWG joined to short 4 AWG tails near the charger) (#136753). Use flexible hose, not PEX, right at the water pump (#87978). An insulated curtain only works if it seals all round (#111935). Foam tiles or a foam-backed liner fix a cold floor without tearing it up (#116058).
 - **Round 31:** an inverter turns roughly 10% of its load into heat, so a closed inverter bay needs a fan under heavy loads (#107472). Fuses belong upstream at the bus bar (#104598). Check which battery each 12 V socket runs from on a dual-battery van (#73117). Keep outside lights low and warm for dark-sky neighbors (#117324).
 - **Round 32:** use a potable-rated flexible hose at the pump; cheap clear vinyl makes water taste of plastic (#90823). Size a breaker about 25% over the load: 70–80 A at CCP2 for the Orion XS (#97553). Minicell under ¾″ ply makes a silent floor where slat lattices creak (#82499). Check every load's polarity before connecting a LiFePO4 battery (#86427).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 216. The next round goes to forum 5 from page 217 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Round 33:** a cable with a battery at each end needs a fuse at both ends (#141880). Zinc-rich cold galvanizing on drilled hole edges stops rust where paint won't hold (#125915). A self-heating battery's heater bypasses the shunt, so winter state of charge reads high (#107452). Magnetic outside screens on the front door windows pair with a slider screen for bug-free cross-flow (#126606).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 220. The next round goes to forum 5 from page 221 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2040,3 +2041,39 @@ Source: forum 5 sorted by views, pages 213–216. Vehicle-specific Sprinter deta
 - **#103165 "Diagonal sleep, bed length"** (2021–22): a 72 × 57″ crosswise bed by building out as little as possible at the sides. **glasseye:** with a crosswise bed someone is trapped against the wall and climbs over the other.
   - **For this build:** you sleep downstairs alone, so that's not a problem for you.
 - **#124230 "Kitchen base cabinet reinforcement"** (2023): flat-pack particle board doesn't survive vans; **Airtime** mounts a Transit bench against the wall or forward-facing as needed.
+
+## Round 33 (2026-12-01, 3:45 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 217–220. Vehicle-specific Sprinter details are marked.
+
+**DC-DC charger and battery**
+- **#141880 "Where to connect an Orion DC-DC to the starter battery (NCV3)?"** (2025): the Sprinter's under-seat bus is limited to 25 A, so a 50 A Orion goes to the battery or the pre-fuse block. **filmcan99 (+1):** a cable between two batteries needs a fuse at *both* ends, because either battery can drive a short. NOHMA specified an 80 A fuse at the starter end and another 80 A at the Lynx.
+  - **For this build:** Sprinter-specific connection points; on your Transit it's CCP2. The model's DC-DC note now says 70–80 A at CCP2 and another 70–80 A fuse at the house-battery end.
+- **#107452 "Monitoring LiFePO4 without Bluetooth"** (2022): voltage is too flat for state of charge; a shunt monitor counts amp-hours and needs resetting at full. **hein:** a battery's *internal* heater draws its current before the shunt sees it, so the monitor over-reads in the cold. **marklg:** never buy LiFePO4 without a built-in low-temperature charge cutoff.
+  - **For this build:** your self-heating Reserve Mini has the cutoff; in winter, expect the shunt's state of charge to read a little high and let it resync at full.
+- **#46692 "Making 4/0 battery cables"** (2016): a ratcheting PVC pipe cutter cuts big cable cleanly; marine and battery shops will crimp lugs on their bench tools for little cost (autostaretx).
+- **#42990 "Inverter reliability"** (2015): a vehicle-powered inverter big enough to charge a house bank can overload a stock alternator; Graphite Dave capped his at 1,000 W.
+
+**Mounting and rust**
+- **#125915 "Rust prevention best practice"** (2023): **Midwestdrifter:** cold galvanizing compound (zinc-rich) on drilled hole edges stops rust even without a perfect seal, where paint won't hold on a sharp edge; **blutow** sprays it into a cup and brushes it on.
+  - **For this build:** use zinc-rich cold galvanizing on every hole you drill for anchors, rivnuts and the floor vents.
+- **#105167 "Ribs supporting a wall-only bench"** (2021): **blutow:** the load on a fold-down wall bench is mostly pull-out at the top brackets, not weight; PlusNuts or bolts with wide washers into ribs, never sheet-metal screws. **220629:** vehicle brackets are often glued to the skin, so spread loads.
+- **#107954 "Extra rib support for ceiling panels"** (2022): flanged L-track over an aluminum backing angle, set with a PlusNut through both the angle and the rib (Matt Foley); about a bolt per foot.
+- **#93978 "Drilling L-track"** (2021): cobalt or step bits in aluminum; a turned slug with a centre hole makes accurate pilot marks; match the countersink angle if you use L-track fasteners.
+- **#122957 "Bike hooks on the rear door via L-track"** (2023–25): **hein:** rails bedded on VHB and through-bolted with large plates near the door's stiff bends, tied together by a vertical member; the OP gave up and bought a rear-door carrier rather than drill.
+- **#128512 "Fill in bench seat tracks"** (2024–25): fill unused seat-track holes with ply plugs bolted at the factory points, shimmed to the floor; **autostaretx:** never throw seat anchors away.
+  - **For this build:** your factory seat-anchor points carry the cabinet anchors, so keep them.
+- **#77956 "Move a 4-seat bench forward?"** (2019): factory benches are tested only in their factory position and configuration; extra wall straps exist for the 4th seat.
+  - **For this build:** keep your factory 2-seat bench where Ford put it, which is what the model shows.
+
+**Windows, screens and lights**
+- **#126606 "Front door window screens"** (2023–24): Skeeter Beater-style magnetic screens over the outside of the door frame, wearable while driving; Larry M made his own from fiberglass screen with magnets sewn into bias binding.
+  - **For this build:** pair them with the slider screen (v81) for cross-flow with the bugs out.
+- **#109051 "Standard 12 V LED puck light"** (2022): Acegoo-type dimmable pucks with color-temperature remotes are the common choice; check dimmer compatibility before buying a set.
+- **#102774 "12 V USB-C chargers"** (2021): panel-mount industrial 12–24 V USB-C PD chargers (60–75 W) charge laptops without the inverter; many only reach 60 W on 24 V.
+  - **For this build:** a 60 W USB-C PD outlet at the bed lets you skip the inverter for laptops and phones.
+
+**Propane, beds and pop tops**
+- **#83785 "Review my propane installation plan"** (2020): **marky:** Coast Guard–approved stainless-braided nitrile hose from a marine supplier, with bulkhead fittings into the cabin; never copper or stainless tubing, which fatigue-crack. **WarPhil:** regulator on the tank, flare fittings throughout, an isolating valve before each appliance.
+- **#64850 "Leveling bed"** (2018): a rolled moving blanket or foam wedge under one side of the mattress; head high.
+- **#83177 "170 extended body pop top?"** (2020): CCV fits pop tops on long-wheelbase vans; Kajtek1 notes Sprinter roof bows are about 22″ apart.
+  - **For this build:** Sprinter rib spacing; your CCV top on the Transit is already done.
