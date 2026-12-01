@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 45, 2026-12-01)
-**Read so far: 792 new threads** across make-up scrapes 1–7 and rounds 9–45 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 46, 2026-12-01)
+**Read so far: 810 new threads** across make-up scrapes 1–7 and rounds 9–46 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 268. The next round goes to forum 5 from page 269 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 272. The next round goes to forum 5 from page 273 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2495,3 +2495,39 @@ Source: forum 5 sorted by views, pages 265–268. Vehicle-specific Sprinter deta
   - **For this build:** with the crosswise bed, park level side to side, or head toward the high side.
 - **#105742 "Bench that converts to a kid bed"** (2021–22): Scopema/Rock-and-Roll seat beds; Storyteller's Groove Lounge isn't sold separately.
 - **#88115 "Fridge decision"** (2020): check where a fridge's condenser and fan are and keep airflow to it; one owner's condenser fan was pointing the wrong way, and a second fan into the "garage" cooled a warm butcher-block counter.
+
+## Round 46 (2026-12-01, 2:15 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 269–272. Vehicle-specific Sprinter details are marked.
+
+**Pop tops and screens**
+- **#100938 "Don't waste money on a Sportsmobile pop top"** (2021): a new pop top leaked at both front corners in the first rain, with headliner screws into nothing and peeling weatherstrip; owners advise documenting everything and having the installer (or a better shop) adjust the seal compression.
+  - **For this build:** after the first hard rain, check the front corners of your CCV top, where the cap meets the roof flange.
+- **#99004 "Slider door screen"** (2021–23): Bug Wall nets clip to the pinch weld with small automotive upholstery clips rather than crimping the door seal (one owner damaged his seal that way); magnetic split screens and Rolef are the other styles.
+  - **For this build:** matches the v81 screen; if yours clips on, use the clips, not the seal.
+
+**Electrical**
+- **#102875 "House batteries the right way"** (2021–25): don't tap the rear lights for a fan; a Sprinter has a rubber floor boot under the driver's seat for running cables, sealed with a zip tie (Sprinter-specific; find the Transit's equivalent pass-through before drilling); a LiFePO4 house battery needs a DC-DC.
+- **#52442 "Lithium battery box material"** (2016–17): plywood is fine; the risk is a short, since low internal resistance can dump huge current, so secure the battery well and fuse every cable (Midwestdrifter, Surly Biker).
+- **#77321 "A couple electrical questions"** (2019): size the main fuse to the real maximum load (a 3,000 W inverter rarely needs more than 100–120 A at 24 V); bond the inverter case to the chassis ground per the manual.
+- **#96051 "Electrical cabinet layout review"** (2021): add an obvious inverter shut-off; FarOutRide's wiring guide.
+- **#82436 "Power in the sliding door"** (2020): there's no usable feed in the slider; an LED strip under the sill below the door, switched at the B-pillar, lights the ground without glare (gltrimble); a magnetic work light is simpler.
+
+**Water**
+- **#101291 "Drinking water hose"** (2021): white drinking-water-rated hose (Camco TastePURE, Zero-G, Flexzilla); replace cheap factory ends with brass couplers.
+- **#58434 "Drinking water from the tank"** (2017): shock-chlorinate each season, drain after each trip, fill with chlorinated city water.
+  - **For this build:** for the jug, rinse it with a dilute bleach solution every few trips and let it dry open.
+- **#36921 "Shurflo pump recommendation"** (2014): cheap 2 GPM pumps can drop to a trickle; rubber mounts and hose loops cut noise; a strainer on the inlet; variable-speed pumps need less accumulator.
+
+**Walls, beds, mold**
+- **#103941 "Mold question"** (2021–22): a wet cushion grew mold on ply in 24–48 hours; vinegar penetrates wood better than bleach; seal after with Zinsser 123 or Kilz.
+  - **For this build:** stand the mattresses up to air after damp nights, and slat or vent under them.
+- **#68168 "Covering windows on a passenger Sprinter"** (2018): owners left windows in but used quilted Reflectix covers almost permanently, and some wished they had panelled over a few.
+  - **For this build:** your passenger Transit's covers (v74) do this without losing the glass.
+- **#68252 "Wall panel glue failed in the heat"** (2018–20): spray contact cement let go in summer; Dap Weldwood Landau Top & Trim (sprayed) holds.
+- **#64423 "Bed platform and body twist"** (2018): bolt cross members with one bolt per end so the frame can pivot as the body twists; pad metal-to-metal joints against squeaks.
+  - **For this build:** your 80/20 frame with slotted wall holes (v65) allows for that.
+- **#98639 "Drop-down Murphy bed"** (2021–25): piano hinges with good screw holding; Froli spring systems under the mattress.
+- **#122032 "Rear seats won't clip into brackets"** (2023–24): aftermarket eBay seat brackets were drawn too deep a radius and the seat hooks wouldn't lock; buy OEM parts from known sellers.
+- **#107465 "Priming window cutouts"** (2022): deburr and round the cut edge so paint doesn't pull away; cold-galvanizing paint or a DTM epoxy on exterior holes.
+  - **For this build:** prime the floor vent holes (v75) and any new roof holes this way.
+- **#65080 "L-track shelves and water jug"** (2018): L-track studs and cargo fittings secure jugs and bags without new holes.
