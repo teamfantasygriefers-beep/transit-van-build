@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 29, 2026-12-01)
-**Read so far: 504 new threads** across make-up scrapes 1–7 and rounds 9–29 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 30, 2026-12-01)
+**Read so far: 522 new threads** across make-up scrapes 1–7 and rounds 9–30 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -73,7 +73,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 27:** living in a van in a damp climate needs real air exchange (roughly 10 air changes a day per Midwestdrifter) plus heat; let the heater heat and the fan exchange air rather than relying on one for both (#116429). The inverter's case still needs a ground to the chassis even off-grid, and a Renogy inverter/charger may not do the neutral-ground bond the way Victron does (#133619). A fridge on a cigarette-lighter socket can throw low-voltage faults under compressor start; wire it straight to the fuse block (#97108).
 - **Round 28:** a LiFePO4 bank charging at about 13.6 V is normal; it only reaches 14.4 V near full, so judge charging by amps (#88798). Join two water tanks low with a ½″ balance line and vent each to a high point (#117266). The strongest tie points in a passenger van are the factory seat anchors; through-bolts into box members need an access hole, not a crushed box (#53089). Minicell foam under the floor ply damps road noise (#126741).
 - **Round 29:** a long DC-DC input cable can drop enough voltage that the charger thinks the engine is off; size it for drop and use the Engine Run signal (#119856). Wire-size charts mean the round trip (#73243). Snug a pump's mounting nuts only until the rubber starts to squash (#29115); hein rates the larger Jabsco accumulator above the small Shurflo (#86260). If a cable is warm under load, it's too small (#148531).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 204. The next round goes to forum 5 from page 205, then tag pages.
+- **Round 30:** the Victron Orion XS's terminals take 4 AWG at most, so the model's DC-DC note now says 4 AWG fine-strand with ferrules (or 2 AWG joined to short 4 AWG tails near the charger) (#136753). Use flexible hose, not PEX, right at the water pump (#87978). An insulated curtain only works if it seals all round (#111935). Foam tiles or a foam-backed liner fix a cold floor without tearing it up (#116058).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 208. The next round goes to forum 5 from page 209 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1922,3 +1923,44 @@ Source: forum 5 sorted by views, pages 197–204. Vehicle-specific Sprinter deta
 - **#113460 "Fridge not staying cold"** (2022): usually not enough battery, an old battery, or a fridge in hot surroundings; check the low-voltage cutoff setting matches the battery's voltage range (Nic7320).
   - **For this build:** set the BF65's battery protection to its lowest level, since LiFePO4 holds voltage near 13 V until almost empty.
 - **#79281 "Rodent wire damage"** (2019–21): rodents chew for nesting material and salt; capsaicin-coated wiring tape (Honda) deters chewing; peppermint oil didn't work for one owner.
+
+## Round 30 (2026-12-01, 1:15 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 205–208 (the 8-page listing timed out in Chrome, so this round listed 4 pages). Vehicle-specific Sprinter details are marked.
+
+**DC-DC charger (corrects the model)**
+- **#136753 "Victron Orion XS 50 A max wire size"** (2024): the Orion XS's screw terminals take 4 AWG at most, and even stripped 4 AWG tinned cable measured about 7.2 mm against a 6.3 mm terminal; amplifier reducer pins didn't fit the terminal spacing. Owners running bigger cable put a breaker or junction near the charger with short 4 AWG tails. **marklg:** crimp, don't solder.
+  - **For this build:** the model's v73 note said 2 AWG; it now says 4 AWG fine-strand cable with ferrules (about 3% drop over your ~15 ft at the charger's input current, fine when Engine Run switches it on), or 2 AWG joined to short 4 AWG tails near the charger.
+- **#116682 "DC-DC to charge the starter battery?"** (2023): no single DC-DC charger works both ways; **mkeys** uses two Victron units switched by an ignition-on wire. **blutow:** don't draw from your only starting battery except in an emergency.
+  - **For this build:** the Orion XS's firmware can top up the starter battery from the house side; that's enough.
+- **#77952 "B2B and solar, proper combination?"** (2019): a DC-DC charger (or a combined DC-DC + MPPT unit like CTEK's) gives proper charge stages, while a simple combiner leaves lithium undercharged.
+- **#104605 "80% lithium charging on MPPT"** (2021): LiFePO4 voltage is so flat that partial-charge targets by voltage don't work well; **borabora:** don't baby it, these batteries are commodities now. Avoid sitting at the low-voltage cutoff or above 3.5 V per cell for long, and keep them cool (blutow).
+
+**Battery wiring and grounding**
+- **#117220 "Individual battery fusing"** (2023): with several batteries, bring every positive (and every negative) to one bus with equal-length cables, put everything through the shunt, and don't ground a middle battery to the frame (**autostaretx** shows the half-volt offset that causes).
+  - **For this build:** one Reserve Mini, so this only matters if you add a second battery later.
+- **#102887 "Battery cable size and grounding"** (2021): size cables for the inverter's continuous current and voltage drop, not its brief surge; a smaller cable is fine only if its fuse matches the cable (Kajtek1, bigb).
+- **#121501 "12 V ground example"** (2023): a floating house system isn't a shock hazard, but tie the house negative to the same chassis point as the van's system so components share one reference (MyOtherCar); corroded grounds cause odd faults.
+
+**Fridge**
+- **#70040 "Lowest power draw fridge?"** (2018): published amps are the maximum; the average over an hour is what matters (about 0.85 A for a well-insulated fridge). **Midwestdrifter:** 12 V compressors are similarly efficient; insulation thickness and fridge size make the difference.
+
+**Floors, walls and wiring**
+- **#116058 "Post-conversion floor heating"** (2022–23): a cold floor in winter fixed without tearing it up: a BedRug-type foam-backed liner (**aksotar**, 4 years in Alaska) or 3/8″ foam puzzle tiles under rugs (Onhiatus).
+  - **For this build:** with your son crawling and walking, foam tiles in the aisle are an easy winter add.
+- **#61294 "Material between the ribs and the inner wall"** (2017–23): don't bond panels rigidly to ribs with butyl mat; heat expansion warped one owner's skin. Use something flexible (3M 560 body-panel adhesive was suggested).
+- **#134796 "Structural supports for interior panels"** (2024–25): ¼″ birch ply bends to the curves on rivnuts in the ribs, with thin battens over the ribs; ½″ ply strapping at 16″ spacing on PlusNuts is the other route.
+- **#45098 "Routing wires across the van"** (2016): fish wire down inside the wall cavity, or through the D-pillar cover; the C-pillar is blocked at the bottom.
+  - **For this build:** Sprinter-specific pillars; on the Transit, your heater duct already uses the passenger D-pillar, so keep wiring out of that cavity.
+
+**Water, propane and ventilation**
+- **#87978 "Quiet galley pump"** (2020–21): an accumulator, flexible hose (not PEX) right at the pump, and fewer 90° elbows quiet any pump (Jonnyfive); a Whale submersible pump benched at 45 dB.
+  - **For this build:** use a short flexible hose loop between the pump and the PEX in the pump bay.
+- **#93280 "Lost in the propane world"** (2020): RV shops often won't touch a DIY van; **sparkplug** fits a tank solenoid switched from inside and burns the line empty after cooking; rubber hose perishes outside, copper can crack from vibration.
+- **#113833 "Floor vent triggered off the MaxxFan"** (2022): skip a fan in the floor vent; a manual gate or an automated damper is enough. **Onhiatus:** a spring flap damper chatters when driving.
+  - **For this build:** the modeled floor vents have manual gates, which suits this.
+
+**Layout and curtains**
+- **#84710 "Void between bed and rear doors"** (2020): **MsNomer** left an 11″ gap on purpose so they can open the doors in rain and stand there to make the bed; Kajtek1 notes the factory body vents are in the rear low corners, so don't block them.
+  - **For this build:** your fridge bay sits at the rear doors; check where the Transit's body pressure vents are before closing that corner in.
+- **#111935 "Insulated privacy curtain"** (2022): **Graphite Dave:** a curtain to trap heat around the bed only worked a couple of degrees, because air leaked round its edges; it must seal all round. TerraX makes custom insulated cab curtains with a heater pass-through.
+- **#110767 "Cabinetry options"** (2022): 80/20 frames with light panels, or soft hanging bags (Adventure Wagon Mule bags) and gear hammocks that don't rattle or hurt when you hit them.
