@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 47, 2026-12-01)
-**Read so far: 828 new threads** across make-up scrapes 1–7 and rounds 9–47 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 48, 2026-12-01)
+**Read so far: 846 new threads** across make-up scrapes 1–7 and rounds 9–48 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 276. The next round goes to forum 5 from page 277 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 280. The next round goes to forum 5 from page 281 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2566,3 +2566,35 @@ Source: forum 5 sorted by views, pages 273–276. Vehicle-specific Sprinter deta
 - **#70227 "Shurflo pump pulsing"** (2018): pulses every few seconds with no leak mean a sticky check valve or debris (fit an inlet strainer); don't just turn down the pressure switch.
   - **For this build:** your pump bay has the strainer (v51); if it cycles, clean the strainer before adjusting.
 - **#81721 "Swivel seat horror story"** (2019): long back-orders from one maker; check delivery times before planning around a part.
+
+## Round 48 (2026-12-01, 3:55 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 277–280. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#120085 "Warm wires"** (2023): 4/0 cable warm (not hot) at 90–100 A charging is normal; a clamp meter shows the real current and an IR thermometer finds a bad joint by its hot spot (borabora).
+  - **For this build:** matches the v79 joint heat check.
+- **#97703 "B2B charging"** (2021–22): owners who skipped a DC-DC added one after snow covered the panels; with only one choice, several would pick the DC-DC over solar for winter (Franny, Shawn182, aksotar).
+  - **For this build:** your 50 A Orion on CCP2 is the winter workhorse.
+- **#124511 "Used lithium batteries?"** (2023): it's usually the BMS that fails, not the cells; pay half a new current battery's price, not half of what was paid; parallel batteries share current poorly near their combined limit.
+- **#79438 "Solar system shutdown"** (2019): the "inverter" cutoff switch was wired as the battery cutoff, killing the whole system at night; size fuses to the circuit's real maximum, not far above it.
+  - **For this build:** label each switch and test them one by one at night with the panel covered.
+- **#97856 "12 V outlet stopped working"** (2021): check whether the fuse box is fed from a controller's "load" output that got switched off; check socket polarity (tip positive) and loose connections.
+- **#56319 "Powered fan vs passive vent"** (2017): **NCV3 cargo-light circuits are computer-dimmed** and not a clean 12 V feed (Sprinter-specific; don't tap Transit interior lights either; feed the fan from the house fuse block).
+- **#69794 "Rear door LED wiring"** (2018): wire through the factory rubber boot between door and pillar; run conduit with a pull-string before panelling ("wire first, then panel").
+
+**Roof, insulation, water**
+- **#101595 "Seeking roof repair advice"** (2021–24): seal old screw holes with sealing pop rivets plus 3M 5200 (hein) or Dicor self-leveling; welding the roof isn't worth it.
+- **#33085 "Butyl tape and fan plastic"** (2014): many layers of butyl to fill roof ribs let a fan's plastic flange warp; level the ribs with ⅛″ aluminum flat stock and use one layer.
+  - **For this build:** your fan sits in the CCV cap's flat fiberglass, so no ribs to fill; one layer of butyl plus Dicor.
+- **#145772 "R-66 vacuum insulation panels"** (2026): very high R per inch but can't be cut, fragile, and lose vacuum over a decade or two; the metal frame is the real heat leak anyway (blutow).
+- **#140897 "Gray water drain route"** (2025): flexible pipe between hard points so body flex doesn't crack PVC; long traps can empty while driving.
+
+**Beds, seats, layout**
+- **#60258 "Platform bed"** (2017): air mattresses lose pressure overnight in the cold and insulate poorly; 4″ is the minimum foam, 7″ luxury; HD foam with a memory-foam top.
+  - **For this build:** foam rather than air for both beds, especially your son's.
+- **#34176 "Cushion cover material"** (2014): canvas breathes and is nicer to sleep on; vinyl wipes clean but sticks in summer (use an open-mesh bottom).
+- **#95773 "How far into the side door step?"** (2021): owners leave 23–27″ of slider opening clear, and enough clearance that the closing door's trim doesn't rub a cabinet edge.
+  - **For this build:** check the fixed section's end panel clears the slider's inner trim when it closes.
+- **#145538 "Under the passenger seat"** (2026): a builder kept the heater off the Sprinter's passenger side because the fuel line would run beside the vehicle exhaust (Sprinter-specific routing), and for service access.
+- **#133047 "Do you use your awning?"** (2024): split; side walls and guy ropes make it usable in wind; others skip one entirely.
+- **#102014 "Back-of-seat storage"** (2021): seat-back organizers; check they don't stop the seats swivelling.
