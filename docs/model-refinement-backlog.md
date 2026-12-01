@@ -63,8 +63,9 @@ Each scheduled round takes the top unchecked item, builds it, publishes it, chec
 
 - [x] DC-DC on CCP2 (v73, from the user: the van has dual batteries with CCP1 and CCP2): the charger is now a 50 A Orion XS-class fed from CCP2 (up to 175 A, managed by the van so it can't flatten the batteries), enabled by the Engine Run signal; report note on CCP1 vs CCP2, cable (2 AWG for the ~15 ft run), grounding and the alternator margin. Cut list updated.
 
+- [x] Window covers (v74): an "Insulated window covers" toggle draws a quilted cover with edge binding inside every side, sliding-door and rear-door window (8 in the default layout, about 43 sq ft), plus a split insulated curtain behind the front seats. Report note (Thinsulate in fabric, magnets sewn into tabs or Orton's carriage-bolt buttons, 1″ overlap, no sealed air gap, keep the fan cracked for condensation, check the slider's latch and track) and cut-list lines. Round 22: checked with headless renders (Inside and 3/4).
+
 ## To do (top first)
-- [ ] **Window covers:** insulated covers on the passenger van's side, slider and rear-door windows, with a toggle (rounds 12, 15, 18; Orton's button-hung curtains #22370).
 - [ ] **Slider floor vent:** a screened, gated 4″ floor vent in the slider step as the cap fan's inlet (#101212, #55675, #14979), with a check that it clears the step well and the hookup.
 - [ ] **Propane cylinder location:** waiting on the user to choose a hitch or rear-door carrier, or a sealed floor-vented locker. Model it once chosen.
 - [ ] **Pop-top bed size:** waiting on the user's measurements of the upper bed (length, width, where it starts from the rear). Match the model once known.
