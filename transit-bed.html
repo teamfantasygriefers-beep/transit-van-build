@@ -221,6 +221,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
           <label><input type="checkbox" id="t-popBed" checked> Pop-top bed (raise the top to see it)</label>
           <label><input type="checkbox" id="t-night"> Night lighting (LEDs on)</label>
           <label><input type="checkbox" id="t-covers"> Insulated window covers</label>
+          <label><input type="checkbox" id="t-fvent" checked> Floor vents at the slider step</label>
           <label><input type="checkbox" id="t-dims" checked> Dimensions</label>
           <label data-sol="slide-fold slide-lift slide-slats slide-flip"><input type="checkbox" id="t-leg"> Center legs</label>
           <label data-sol="slide-slats slide-flip"><input type="checkbox" id="t-store" checked> Panel storage</label>
@@ -257,7 +258,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 let BB=1.5;/* butcher block thickness, set from the Your dimensions panel */
 const GAP=0.0625, SLOT_W=0.625, SLOT_CTR=1.0, SLIDE_H=1.75, PLY=0.75;
 const P={gap:36,cabH:27,clear:24,depth:16.5,len:48,travel:15.5,liftT:14.25,slatT:13,flipT:15.5,tallW:20,tallH:51,tallEnd:1,rearEnd:1,stackW:24,floorL:143.7,cargoG:12,rwE:12,wwL:35,wwH:11.5,wwD:7.7,wwR:21,doorW:51.2,benchW:40,benchD:28,rearUnit:'drawers',vanRef:'meas',jugType:'gal11',popStyle:'vertical',popSpan:'full',paint:'white',wheel:'cover',bbT:1.5,popL:84,popW:54,popFront:6,popLift:24,fModel:'bf65',fridgeAt:'rear',fanAt:'front',nBay:22.25,nW:17.9,nH:21.1,nD:21.3,bayW:34,fL:31,fW:18.5,fH:18.8,fsH:2.5,slideH:3,slideW:0.75,matt:3,fold:0.75,caseType:'r95',caseL:47.2,caseW:18.9,caseH:11.4};
-const opts={ghost:false,dopen:false,matt:true,van:true,dims:true,leg:false,xray:false,store:true,tall:true,stack:true,bench:true,stl:true,jug:true,ext:true,pop:true,kit:true,kitOpen:false,elec:true,hw:true,heat:true,popBed:true,night:false,covers:false};
+const opts={ghost:false,dopen:false,matt:true,van:true,dims:true,leg:false,xray:false,store:true,tall:true,stack:true,bench:true,stl:true,jug:true,ext:true,pop:true,kit:true,kitOpen:false,elec:true,hw:true,heat:true,popBed:true,night:false,covers:false,fvent:true};
 let p=0, sol='slide-flip', mech=null;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=id=>document.getElementById(id);
@@ -522,6 +523,15 @@ function vanDetail(van,lay,ink,box){
   box(van,2*w-STL.stepW,0.15,STL.step,dark,STL.stepW/2,0.08,z1-STL.step/2,false);
   box(van,2*w,0.15,len-STL.step,dark,0,0.08,z0+(len-STL.step)/2,false);
   box(van,STL.stepW,0.2,STL.step,new THREE.MeshStandardMaterial({color:0x6b7177,metalness:.6,roughness:.4}),-w+STL.stepW/2,-STL.stepD+0.1,z1-STL.step/2,false);
+  /* two screened 4" deck-plate vents with closing gates in the step-well floor, toward the front of the well (clear of the fixed section's
+     foot at the rear end): the cap fan's low inlet (#55675, #101212, #14979, #57661) */
+  if(opts.fvent){const ring=new THREE.MeshStandardMaterial({color:0x2a2d30,roughness:.5,metalness:.3}),scr=new THREE.MeshStandardMaterial({color:0x6d747a,roughness:.7,metalness:.4,transparent:true,opacity:.75});
+    const vx=-w+STL.stepW/2,vy=-STL.stepD+0.36,zs=[z1-7,z1-14];parts.fvents=zs.length;parts.fventPos={x:vx,y:vy,z:z1-10.5};
+    zs.forEach(z=>{const r1=new THREE.Mesh(new THREE.CylinderGeometry(2.75,2.75,0.3,28),ring);r1.position.set(vx,vy,z);van.add(r1);
+      const sc=new THREE.Mesh(new THREE.CylinderGeometry(2.05,2.05,0.32,28),scr);sc.position.set(vx,vy+0.02,z);van.add(sc);
+      for(let k=-2;k<=2;k++)box(van,3.9-Math.abs(k)*0.7,0.05,0.12,ring,vx,vy+0.2,z+k*0.8,false);
+      box(van,0.4,0.6,1.6,ring,vx+2.4,vy+0.4,z+1.6,false)});
+    {const sp=label('Floor vents (fan inlet)',1.8,ink);sp.position.set(vx-4,4,z1-10);van.add(sp)}}
   /* window pattern of the low-roof passenger van, measured from the front (B-pillar):
      sliding-door side: sliding door glass, then fixed glass to the rear window edge (split in two if long)
      driver side: three fixed windows to the rear window edge; D-pillar from there to the rear doors */
@@ -2242,6 +2252,9 @@ function report(){
   if(opts.covers&&parts.covers&&parts.covers.length){const C=parts.covers,sqft=C.reduce((a,c)=>a+c.w*c.h,0)/144;
     r.w.push(['note',`Window covers (drawn): ${C.length} insulated covers, one inside every side, sliding-door and rear-door window, about ${Math.round(sqft)} sq ft in all${parts.cabCurtain?', plus a split curtain behind the front seats at the B-pillar':''}. Your passenger van has a lot of glass, and families on the forum find it livable to 15–20 °F with good covers (#74815); bare glass and door metal are where the heat goes (#13642). A common recipe: Thinsulate (or Warm Window fabric) sewn between a dark outer face and a lighter inner face, bound at the edges, with strong magnets sewn into pockets or tabs so they can't fall off or scratch the paint (#15706, #55498); Graphite Dave hung his on carriage-bolt "buttons" in the trim holes instead (#22370). Make each cover overlap the frame by about an inch, keep them on the inside of the glass with no sealed air gap behind (that traps moisture, #63579), and leave the cap fan cracked at night, because covered glass is where condensation collects. Flip a light face out in summer. On the sliding-door window, check the cover doesn't foul the door's latch and track.`]);
     r.cuts.push(['Insulated window covers (Thinsulate in fabric, magnets in sewn tabs)',C.length,'cut to each window plus 1″ all round'],['Split cab curtain, insulated',parts.cabCurtain?1:0,'behind the front seats']);}
+  if(opts.fvent&&parts.fvents&&stlGeo&&opts.stl){const n=parts.fvents,area=Math.round(n*Math.PI*2*2);
+    r.w.push(['note',`Floor vents (drawn): ${n} screened 4″ deck-plate vents with closing gates in the floor of the sliding-door step well, toward its front end so they clear the fixed section's foot and the Roam case's night spot. They're the low inlet the cap fan needs: an exhaust fan pulling against a closed van moves little air, and a floor vent low by the slider plus the fan high in the cap sets up a steady draft (#77914, #101212). Two 4″ plates give about ${area} sq in of opening against the fan's 196 sq in (14 × 14″), which is enough for the fan on low through the night; open a window as well on hot days or when cooking. Use stainless or aluminum screen fine enough for mosquitoes and tough enough for mice (#55675), and a gate you can close for dusty roads, driving and cold nights. Before cutting, look under the step well: on your Transit check where the exhaust, fuel and brake lines, and the slider's lower track run, and keep the vents well away from the exhaust and from where the outside heater sits. Seal the cut edges with primer and paint, and bed the plates in butyl or polyurethane, not silicone.`]);
+    r.cuts.push(['Screened 4″ deck-plate floor vents with closing gates',n,'4″ hole saw, stainless screen, butyl']);}
   if(parts.lightInfo){const I=parts.lightInfo,ft=I.strip/12,amps=ft*0.18+I.reads.length*0.25+(I.runs.length>2?0:0.6);
     r.w.push(['note',`Lighting (turn on Night lighting to see it): warm-white (2700–3000 K) LED strip in the bottom slot of each counter's aisle-side face rail, carried on ⅛ × ¾″ flat bar slid in from the end (Graphite Dave, #52328), lights the aisle and the floor without glare in your eyes from the bed; ${I.runs.length>2?'two more strips run along both edges of the pop-top opening for the ceiling':'two ceiling pucks light the middle'}. A separately switched reading light at each end of the crosswise bed${I.reads.includes('pop top')?' and a clip-on one at the rear of the pop-top bed':''} lets one person read while the others sleep (#11782). Put the strips on two dimmable zones (counters, ceiling). About ${fmt(ft*12)} of strip in all, roughly ${amps.toFixed(1)} A at full brightness for everything, so your existing 10 A light fuse covers it. Give each dimmer its own ground wire back to the negative bus, or PWM-dimmed LEDs can flicker (#71151). The lights run from the van's starting battery today; move them to the house fuse block when the Renogy goes in, so a night of reading can't leave you unable to start the van (#92853). A dim amber or red light by the slider step helps you check on your son at night without waking him.`]);
     r.cuts.push(['Warm-white 12 V LED strip (2700–3000 K), aluminium channel or flat-bar carrier',1,`about ${Math.ceil(ft)} ft`],['12 V LED reading lights, individually switched',I.reads.length,'accessory'],['12 V PWM dimmers (counter and ceiling zones)',2,'accessory'],['⅛ × ¾″ aluminium flat bar for the strips in the 1515 slot',I.runs.filter(x=>x<80).length,'cut to the strip runs'])}
@@ -2399,6 +2412,7 @@ $('t-pop').addEventListener('change',e=>{opts.pop=e.target.checked;build();repor
 $('t-popBed').addEventListener('change',e=>{opts.popBed=e.target.checked;build();report()});
 $('t-night').addEventListener('change',e=>{opts.night=e.target.checked;build();report()});
 $('t-covers').addEventListener('change',e=>{opts.covers=e.target.checked;build();report()});
+$('t-fvent').addEventListener('change',e=>{opts.fvent=e.target.checked;build();report()});
 $('d-jugType').addEventListener('change',rebuildAll);
 $('d-popStyle').addEventListener('change',rebuildAll);$('d-fanAt').addEventListener('change',rebuildAll);$('d-popSpan').addEventListener('change',rebuildAll);$('paint').addEventListener('change',rebuildAll);$('wheel').addEventListener('change',rebuildAll);
 $('t-ghost').addEventListener('change',e=>{opts.ghost=e.target.checked;build();report()});
