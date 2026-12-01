@@ -71,8 +71,9 @@ Each scheduled round takes the top unchecked item, builds it, publishes it, chec
 
 - [x] Safety kit (v77): a "CO and propane alarms, extinguisher" toggle (on by default) draws a CO alarm on the passenger wall at the downstairs bed, a second CO alarm on the rear end of the pop-top bed (moves with the top), a propane alarm low on the fixed section's aisle face near the stove, and a fire extinguisher in a bracket by the slider. Report note (UL 2034 / UL 1484 RV-listed alarms, LP low and CO at breathing height, the pop top as a separate air space, the heater's intake and the indoor stove as CO sources, battery backup on hardwired units, monthly tests, 1-A:10-B:C extinguisher near an exit, fire blanket, smoke alarm) and cut-list lines. Round 25: checked with a headless render (Sliding door view).
 
+- [x] Windshield cover (v78): with "Insulated window covers" on, a fitted insulated windshield cover sits just inside the glass, overlapping the A-pillars by about 1½″ (XPLR-style, #130960; the cab glass is the biggest heat loss, #31521), with the split cab curtain closing off the front door windows. Report note and cut-list line updated. Round 26: checked with a headless render (front 3/4).
+
 ## To do (top first)
-- [ ] **Windshield and cab cover:** a fitted insulated windshield cover overlapping the A-pillars and the front door windows, drawn with the window covers toggle (round 24 #130960, round 25 #31521: the cab glass is the biggest heat loss). Added round 25 because only user-waiting items were left.
 - [ ] **Joint heat check note:** a report note and cut-list line for checking every 2/0 joint (battery, class T fuse, switch, shunt, inverter) under load after the first trips, with a cheap IR thermometer (round 25 #124007), plus marking the joints in the model. Added round 25.
 - [ ] **Propane cylinder location:** waiting on the user to choose a hitch or rear-door carrier, or a sealed floor-vented locker. Model it once chosen.
 - [ ] **Pop-top bed size:** waiting on the user's measurements of the upper bed (length, width, where it starts from the rear). Match the model once known.
