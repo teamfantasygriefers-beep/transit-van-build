@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 24, 2026-11-30)
-**Read so far: 414 new threads** across make-up scrapes 1–7 and rounds 9–24 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 25, 2026-11-30)
+**Read so far: 432 new threads** across make-up scrapes 1–7 and rounds 9–25 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -68,7 +68,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 22:** a Transit owner with child seats put a Transit double seat in his conversion with the belt retractors on the aisle side so the buckles are easy to reach (#116292); keep your son on the factory bench and check the buckle side is reachable with the car seat in. Reflectix with a sealed air gap behind it traps moisture; don't build one (#63579). Fixed slider glass is preferable to a venting window, since slamming the slider pounds vent mechanisms (#85441).
 - **Round 23:** Renogy-type LiFePO4 batteries with prismatic cells are best mounted upright; never upside down, and check the maker before mounting one on its side (#117411), which matters for the Reserve Mini in the electrical bay. Keep cabin lights off the factory (starting-battery) circuit (#121010). A passenger van with lots of glass and no covers wants a bigger heater; with good covers a 2 kW keeps a 144 warm to about 0 °F (#143498). Two smallish kids can sleep on a removable platform over the cab seats (#77971).
 - **Round 24:** for a child seat, use a factory-engineered seat and belt as one unit (a Transit 31″ or 36″ double on ½″ bolts through the floor rails with ¼″ backing plates under the floor, per gltrimble), not a belt retrofitted into a homemade bench; FMVSS asks 3,000 lbf per lap-belt anchor (#140013). The Orion XS 50 is about 98.5% efficient and barely warms, but give it some airflow (#140183). A MaxxFan must be fully open or fully closed while driving, or its gearbox breaks (#99453).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 164. The next round goes to forum 5 from page 165, then tag pages.
+- **Round 25:** a hot spot at a fuse or lug under load is almost always oxidation or a poor crimp; one owner's "low battery" beeps came from a corroded fuse face (#124007). Use the battery monitor's temperature relay or a thermostat-driven Victron BatteryProtect to stop charging below freezing if a battery has no built-in cutoff (#61672); your self-heating Renogy has its own. A rigid panel on a fiberglass top can make the roof drum at highway speed; foam pads between panel and roof fix it (#113381), worth knowing for the CCV cap.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 172. The next round goes to forum 5 from page 173, then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1726,3 +1727,40 @@ Source: forum 5 sorted by views, pages 157–164. Vehicle-specific Sprinter deta
 - **#137193 "Propane vs. diesel heaters"** (2025): propane furnaces need less service; diesel heaters modulate output and cost less to run. **RVBarry:** never an unvented "Buddy" heater inside.
 - **#59526 "Mounting beds to the void in the rear window area"** (2017–18): **220629:** van walls easily carry loft beds; commercial beds like Adventure Wagon's MOAB hang on one stud per corner.
 - **#84065 "Cabinet latch?"** (2020): cheap latches rattled and let drawers open on turns with kids; Southco M1-64 plastic latches (17 in one van, no trouble) or elbow catches set to need slight pressure fixed it.
+
+## Round 25 (2026-11-30, 9:05 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 165–172. Vehicle-specific Sprinter details are marked.
+
+**Pop top, solar and fan**
+- **#113381 "Buffeting with solar panel"** (2022): a Chevy Express with a fiberglass high top shook at 40–75 mph after a 100 W rigid panel went on. **3Play:** it's likely the fiberglass roof resonating, not the panel; stuff a foot-square block of polyethylene foam between panel and roof, or add stiff foam supports mid-span; VHB-mounted side supports avoid more holes (tinman).
+  - **For this build:** your 200 W panel sits on a fiberglass CCV cap; if you hear drumming at speed, foam pads under the middle of the panel are the first fix.
+- **#73736 "MaxxAir Fan Deluxe + solar + surfboards"** (2019): a roof rack about 4″ above the vents lets boards ride over them; GSWatson prefers side-mounted board racks.
+- **#62759 "Awning-type windows vs sliders"** (2018): awning windows can stay open in rain and give full opening; sliders give half but have no mechanism to fail.
+
+**Electrical**
+- **#124007 "Causes for voltage drop in electrical system"** (2023): a full-timer's inverter low-voltage alarms grew over months; the cause was oxidation between a fuse and its washer, found because that joint got hot. **autostaretx:** measure voltage drop across each joint under load and compute resistance (V/A); **marklg:** an 8-ton crimper with dies chosen by cross-section, and test crimps cut open.
+  - **For this build:** after the first trips, feel or IR-check every 2/0 joint (battery, class T fuse, switch, shunt) under inverter load; warm means redo it.
+- **#61672 "Disconnecting solar when below freezing for LiFePO4"** (2017): an ITC-1000F thermostat driving a contactor, or a Victron BMV's temperature relay, or a BatteryProtect's remote input, stops charging below freezing.
+  - **For this build:** the Renogy Reserve Mini self-heats and pauses charging below 32 °F, so you don't need this.
+- **#128486 "12 V to 12 V starter battery maintainer"** (2024): a Victron Orion-Tr 18 A from house to starter battery with a switch, or a BatteryMINDer on shore power, keeps a starter battery up on long sits.
+  - **For this build:** the Orion XS (v73) can do this by firmware; Sprinter's "battery low" texts are Mercedes-specific.
+- **#69929 "Electrical system stress test"** (2018): a 1,500 W microwave on a 12 V system; **Graphite Dave:** an MPPT turns panel volts × amps into battery amps, so higher-voltage panels gain more.
+- **#20530 "Fridges 101: real-world power usage"** (2012): a compressor fridge's rated amps are while running; its daily use depends on duty cycle, which climbs with cabin temperature. **NBB:** small thermostat fans on the condenser cut consumption.
+  - **For this build:** another vote for the fridge bay fan (v71).
+
+**Insulation and floors**
+- **#31521 "Why don't people insulate the pillars?"** (2014): **hein** dropped a string and pulled rolls of Thinsulate into the pillars and channels. **d_bertko:** the cab glass loses far more; an insulated windshield and front-door cover does the most.
+- **#62121 "Insulating ceiling ribs"** (2017–18): don't spray foam the ribs (the metal bypasses it anyway); pull Thinsulate through for sound, and run wires in a surface raceway you can add to (HarryN, Legrand wiremold).
+- **#64781 "Passenger/crew van floor: add insulation or plywood?"** (2018–21): most keep the factory passenger floor and add minicell in the corrugations or a thin layer under it.
+  - **For this build:** matches keeping your factory floor and its seat-mount holes.
+- **#57804 "Landau vs minicell foam"** (2017–19): both are cross-linked polyethylene; minicell is firmer under heavy cabinets, tanks and batteries.
+
+**Mounting, beds and water**
+- **#72290 "Rear door wire fish"** (2019): getting wire from the rear pillar into the rear door through the rubber boot is fiddly; work from the door side after unclipping the boot's plastic ring.
+  - **For this build:** Sprinter-specific door; the Transit's rear-door boots differ, but the same patience applies if you add a light on the rear doors.
+- **#18151 "Removable rear bed and two-passenger setup"** (2011): "oven rack" side brackets at two levels let a platform sit low as a bench or high as a bed; Graphite Dave's table/bed converts in 10 minutes on T-bolts in a floor 80/20 rail.
+- **#55854 "High bed platform for a passenger van"** (2017): keeping the windows means a platform at about 30″ (below the sills) or spanning the windows with 80/20 or Unistrut.
+- **#92035 "Cabinet build for weight"** (2020): skip backs against walls, use thin skins, avoid ¾″ ply where not structural (Midwestdrifter).
+- **#130701 "Pictures of your water tank enclosure"** (2024–26): **blutow** put a 46 gal tank in his galley base, keeping weight centered rather than over the rear axle; **Twindaddy** found PEX leaked in his setup and moved to residential push connectors with a service loop.
+- **#69221 "Wiring a thermostat to a Planar heater"** (2018–19): Planar's CP-031 control panel works as a thermostat if set to use its own temperature sensor rather than the heater's inlet sensor.
+  - **For this build:** your Hcalory remote is also the thermostat; keep it where you sleep, not by the duct outlet.
