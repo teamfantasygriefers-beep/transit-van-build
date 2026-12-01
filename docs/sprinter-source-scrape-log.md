@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 37, 2026-12-01)
-**Read so far: 648 new threads** across make-up scrapes 1–7 and rounds 9–37 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 38, 2026-12-01)
+**Read so far: 666 new threads** across make-up scrapes 1–7 and rounds 9–38 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -81,7 +81,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 35:** an open slider can roll shut on a 5° slope at a touch, a crush risk with a toddler; strap or stop it (#6815). Battery amp-hours set run time, but its continuous current sets what inverter it can run, and a cold inverter switched on can trip a BMS (#114001). One fuse sized to the wire protects a run; a second adds nothing (#98728). A $20 12 V seat-heater pad works as a bed warmer at about 100 W (#97620).
 - **Round 36:** power a heater from the house battery on 10 AWG, never the starting battery (#127098). A fixed 12 V supply never charges a starting battery; it needs 12.7 V or more (#115906). Cheap MC4 pins pull back and arc; leave slack and use factory crimps (#124032). Expect water on the floor; open channels let it drain (#106335).
 - **Round 37:** use pure copper wire, not copper-clad aluminum, and ring or Anderson terminals rather than spades on a fridge circuit (#107780). On the Transit the body holes already suit PlusNuts; use a drill stop (#108997). Avoid holes in the body skin for outside lights (#114697). Set a shunt's charged voltage just under absorption, or solar fakes "full" (#110971).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 236. The next round goes to forum 5 from page 237 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Round 38:** cheap surface-mount breakers nuisance-trip run hot near their rating; use a fuse or a continuous-duty breaker for continuous loads (#116110). Take the inverter's fuse and cable size from its own manual (#66283). Roof bows only hold the skin; never hang a hammock from them (#90741). Never rely on VHB alone for solar panels (#86202).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 240. The next round goes to forum 5 from page 241 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2220,3 +2221,38 @@ Source: forum 5 sorted by views, pages 233–236. Vehicle-specific Sprinter deta
 - **#86627 "Venting a fresh water tank"** (2020): a vent line that terminates below the tank's top siphons water out after filling; vent from the top and keep the outlet high.
 - **#94458 "UV water purifying"** (2021): UV kills microbes but needs a sediment filter ahead and a flow rate it can handle; it doesn't remove chemicals.
 - **#41150 "Mounting L-track to walls"** (2015): 1/8″ aluminum flat bar or angle behind the track bridges between wall uprights; Unistrut is the cheap alternative.
+
+## Round 38 (2026-12-01, 7:55 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 237–240. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#116110 "Let's see your wiring setup!"** (2022–23): **autostaretx:** a 150 A surface-mount thermal breaker was fine at 75 A continuous but dropped out every couple of minutes at 100 A. **blutow** fits everything over the rear wheel well under the bed, leaving the garage clear.
+  - **For this build:** the model's DC-DC note now prefers a MIDI or ANL fuse at CCP2, or a continuous-duty breaker, since a cheap breaker run near its limit can nuisance-trip.
+- **#66283 "Fuse for the house battery?"** (2018–25): size the inverter fuse and cable from the inverter's manual (one 2,000–3,000 W unit called for 300 A and 1/0 or two 2/0 runs); fuse below the cable's ampacity; marklg sizes for 1% drop and adds a 100 A MRBF per battery.
+  - **For this build:** check your 2,000 W inverter's manual for its fuse and cable; the model's 250 A class T and 2/0 follow the usual numbers for 2 kW.
+- **#93558 "220 A alternator, low DC-DC charge current"** (2020–21): a Sprinter with Mercedes' fuel-economy alternator option backed charging off to 8–10 A; owners without it see 60–85 A.
+  - **For this build:** Sprinter-specific option codes. Ford's smart charging on your Transit is why CCP2 exists; with the Orion on Engine Run you should see its full ~50 A.
+- **#94692 "Using the starting battery for the heater"** (2021): fine for half an hour, but overnight risks a dead van in the cold; **marklg** has drained one system or the other more than once and can charge each from the other.
+- **#131878 "Victron Blue Smart IP22/IP65 charger"** (2024): a compact 15–20 A Victron charger tops up the starting battery on shore power in winter, and doubles as a jump-start backup.
+- **#125543 "Victron Multiplus behavior"** (2023): a Multiplus that wouldn't invert after charging was fixed by a firmware update.
+- **#99583 "Inverter, compressor and battery"** (2021): an 1,800 W load pulls about 200 A from 12 V; a rule of thumb is no more amps than the battery has amp-hours; a stock alternator supplies roughly 50 A of that.
+
+**Mounting and panels**
+- **#112661 "Attaching 80/20 benches and units to the wall"** (2022–23): L-track on the walls with brackets, or 80/20 half-profile along a wall to bolt cabinets to; **Graphite Dave:** for a bed, short walls just inside the wheel wells, cantilevered to the van walls, not spanning wall to wall.
+- **#135180 "80/20 as a slide for a bed"** (2024): 15-series and ¾″ ply worked for one owner's sliding crosswise bed; a sliding frame has to be stiff and square for 80/20 slides to run smoothly.
+  - **For this build:** your slide + flip bed uses real drawer slides on 1515 rails, which is the robust version.
+- **#114536 "Finishing panels without major framing"** (2022): **hein:** residential PVC trim stock as furring on roof bows (flexible, moisture-proof, holds screws), attached with VHB and a few screws.
+- **#90741 "Ceiling tie points for a hammock"** (2020): roof ribs are light and only hold the skin; a hammock can load its points beyond 1,000 lb. Use the wall steel or a frame to the pillars and floor.
+  - **For this build:** don't hang a hammock or a heavy load from the CCV cap or the van's roof bows.
+
+**Solar, water and propane**
+- **#86202 "Help with a solar panel mount"** (2020): **gltrimble:** two people he knew lost VHB-only panels on hot days, one hitting the car behind; bolt them.
+- **#96565 "Mount a Shurflo pump outside?"** (2021–25): one owner's under-van pump has run 10 years rubber-mounted high behind the rear wheel; blutow keeps his inside on the slider step so it can't freeze.
+- **#130779 "Van Owl propane mount"** (2024): rear-carrier propane mounts are common and legal, though trade groups advise against them; **marklg:** only ASME tanks are built for under-mounting, not portable DOT cylinders.
+  - **For this build:** another data point for your propane choice (still waiting on you).
+
+**Floors, fans and beds**
+- **#88622 "Flooring on top of the OEM ply floor"** (2020): many skip floor insulation entirely and use rugs; **OrioN:** filling rib troughs is a waste of time with an inch of foam above.
+- **#81726 "Tiled floor with double-sided tape"** (2019): use removable adhesive for tiles; make a template for sheet goods with a pointed "story stick" (rollerbearing).
+- **#69688 "Front vs rear vent fan"** (2018): a fan right at the front can buffet in the wind; middle or rear is common; two fans (one in, one out) move the most air.
+- **#62550 "Costco seat/bed option"** (2018): an IKEA slatted sofa bed raised on bigger wheels between the wheel wells, held by the factory tie-downs.
