@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 20, 2026-11-29)
-**Read so far: 342 new threads** across make-up scrapes 1–7 and rounds 9–20 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 21, 2026-11-30)
+**Read so far: 360 new threads** across make-up scrapes 1–7 and rounds 9–21 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -64,7 +64,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 18:** for the son's car seat, the only forum answer is the factory forward-facing bench (#22790), which matches the model's legroom check; no one recommends a side- or rear-facing child seat. A Y-valve on a heater's intake lets you mix fresh and recirculated air for drying wet gear in the cold (#52317). Never hold a heavy panel on with VHB alone; bolted feet or a frame with Dicor over the edges is what lasts (#121159). A second fuse block near a cluster of loads cuts wiring (#122616). Thinsulate goes in before wiring, with ½″ clearance and grommets where wires pass metal (#91524).
 - **Round 19:** a CCV installer's side-by-side with Sportsmobile (#77350) gives the CCV upper bed on a low-roof *Sprinter* as 54 × 80″, 66″ from the floor to the bed boards; the Transit's will differ, so measure yours (the model still uses a 53 × 76″ placeholder). Parents on the forum have long put small children in upper bunks or cab hammocks, always with a barrier on the open side (#16698). A 12 V heated mattress pad on its lowest setting kept Graphite Dave warm at 39 °F and used less battery than heating the van, because the fridge ran less (#20383). Individually switched warm-white reading lights at each bed (#11782). The MaxxFan Deluxe lid can rattle at speed; felt pads under the lid, or driving with it open, fix it (#63994).
 - **Round 20:** on an 80/20 bed frame, use gusseted (4-hole) corner brackets where people climb in, because plain L-brackets loosen there over time (#110902). Leaving an inverter on overnight with no load cost Graphite Dave 7% of a 255 Ah battery; switch it off when not in use (#37613). Bare metal on the rear doors and window frames leaks heat; curtains and window covers make a big difference (#13642). Insulation everywhere beats extra-thick insulation in a few places, and shiny barriers do little without an air gap (#120415). Passenger-van owners with small kids like all the glass and found it fine to 15–20 °F with covers (#74815).
-- **Unread leads:** forum 5 by views is read through page 148. Write-Ups (forum 119) are read through page 32 for the relevant titles; about 200 build threads there are unread. The next round goes to Write-Ups from page 33, then forum 5 from page 149.
+- **Round 21:** for shore power, a small standalone LiFePO4 charger is enough (a 10 A AC charger puts back about 100 Ah an hour at 12 V, per SSTraveler); old RV converters won't fully charge lithium (#137893, #108386). Strap a fridge down at four corners with turnbuckles to eyebolts through the frame (#56574). Through-bolts get fender washers or backing plates under the floor, and stainless resists road salt (#69459, #97754). Factory dome lights are switched on the ground side, so add-on lights wired to them need that in mind (#57842).
+- **Unread leads:** forum 5 by views is read through page 148. Write-Ups (forum 119) are read through page 40 for the relevant titles; about 180 build threads there are unread. The next round goes to Write-Ups from page 41, then forum 5 from page 149.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1561,3 +1562,47 @@ Source: Write-Ups (forum 119) sorted by views, pages 25–32 (160 build threads 
   - **For this build:** most of your roof is the CCV cap, but any Thinsulate above the remaining factory headliner should be glued up, not resting on the panel.
 - **#120415 "Insulation for heat"** (2023): **Midwestdrifter:** insulation reduces heat gain; aim for insulation everywhere rather than thick insulation in some places (R1 to R2 on floor and windows beats R4 to R6 in walls). **marklg:** shiny "insulation" does little without a big air gap; in the desert, park in the shade.
 - **#13465 "Cheap venting rear windows"** (2010): teardrop-trailer windows cut into the rear doors. **Old Crows:** don't leave them open while driving; exhaust gets drawn in.
+
+## Round 21 (2026-11-30, 5:45 PM PT; scheduled for 12:01 AM, delayed): 18 threads
+Source: Write-Ups (forum 119) sorted by views, pages 33–40 (160 build threads not yet cited). Picked for the electrical item (charging), window covers, fridge restraint, through-bolting, lighting and passenger vans. Vehicle-specific Sprinter details are marked.
+
+**Charging and the battery**
+- **#108386 "Lithium battery charger"** (2022), a 100 Ah LFP with a Renogy 40 A DC-DC charger and solar, no inverter, wanting shore charging:
+  - **borabora:** a 15 A shore outlet could feed far more than a 100 Ah battery needs; 15–30 A of DC charge fills it overnight. Victron makes suitable chargers.
+  - **TrackSprinter:** an inverter/charger is the most flexible; his charges 200 Ah at 70 A in about two hours. Size the AC wiring for the worst case.
+  - **HarryN:** an Iota DLS-45 with the IQ4 module is bulletproof.
+- **#137893 "Did my new LiFePO4 kill my converter?"** (2025): an 18-year-old RV converter stopped charging after a switch from AGM to LFP. **OrioN:** old converters don't recognize LFP's higher resting voltage and sit in float, too low to charge it. **SSTraveler:** a small Victron AC charger is the fix; a 10 A (AC) model gives roughly 100 A of 12 V charging. **borabora:** check that solar and alternator charging are set for lithium too; voltage is a poor state-of-charge gauge for LFP.
+  - **For this build:** set the Rover to lithium (already in the model's notes), and if you add shore power, buy an LFP-capable charger rather than a generic converter. The DC-DC charger (this round's model item) is the main way to charge from the van.
+- **#104780 "Battery tray upgrade from factory auxiliary battery"** (2021–23): an under-hood dual 6 V tray replacing the factory aux battery; removing the washer reservoir and relocating the ECU.
+  - **For this build:** Sprinter-specific. On a 2022 Transit, check Ford's Body Builders Layout Book for the customer connection points and whether your van has a factory second battery before planning DC-DC wiring.
+
+**Fridge and through-bolting**
+- **#56574 "Engel chest fridge anchor turnbuckles"** (2017): four 5/16″ stainless eyebolts through the 80/20 frame and the floor (fender washers, nylon lock nuts) anchor the frame and give tie points; four 3/8″ turnbuckles with shackles hook the fridge's handles. Engel owners report very little heat from the fridge.
+  - **For this build:** the BF65 stands in its bay, but the same eyebolt-and-strap idea makes a solid hold-down for the fridge, the jug and the battery.
+- **#69459 "Through-bolt backing plates"** (2018): wheelchair-securement backing plates (Q'Straint, Sure-Lok) are made for this; stainless fasteners and fender washers hold up far better in road salt than plated graded ones. Galvanized strut offcuts from tower contractors make cheap backing.
+- **#97754 "Securing a box over rear wheel wells"** (2021): bolts through the floor with big fender washers underneath hold best (the floor flexes before the bolt fails); self-tappers spread over many points with CA on the threads survive off-road use.
+- **#98019 "Questions about 80/20 and ventilation"** (2021): someone planned to glue a 10-series floor frame onto MLV and foam; replies push toward mechanical anchoring, and **RVBarry** calls the plan's elaborate insulation "possibly overkill".
+
+**Window covers and curtains (next backlog items)**
+- **#55498 "Window covering tutorial"** (2017): dark felt street side, Warm Windows insulating fabric, a raw-silk room side, quilt binding, and rare-earth magnets in sewn tabs.
+- **#94180 "Sprinter privacy curtains DIY"** (2021): a cab curtain copied from Canyon Adventure Vans' design for under $90: fabric with ¾–1″ foam backer rod and a dowel, split near the driver's seat so it rolls up out of the way.
+  - **For this build:** magnets in sewn tabs (not loose) on the side windows, and a split cab curtain behind the front seats for privacy and warmth.
+
+**Lighting**
+- **#17267 "Orton DIY: ceiling lights"** (2011): West Marine LED fixtures with switches on each fixture, the front one with 4 red LEDs for night use; 16/2 cords to a screw bus on 12/2 from the panel, inside a high Panduit wireway.
+  - **For this build:** a red or amber night setting, as the model's lighting note suggests for checking on your son.
+- **#57842 "Add-ons to factory dome lights"** (2017): LED bolts in the headliner wired back to the factory dome light; the factory lights are always-positive and switched on the ground side, so add-ons wired to them must be too.
+  - **For this build:** the principle (check how the factory circuit is switched) applies; the Transit's wiring differs, so check before tapping a dome light.
+
+**Passenger vans and ventilation**
+- **#100226 "Weekender passenger van conversion"** (2021): a 15-passenger 170 with 1″ 80/20 kitchen, beds and fridge unit, anchored with custom aluminum angle to the seat rails, D-rings and floor bolts; he redirected the factory rear heater's vent around a cabinet with a 3D-printed shroud, and a floor fan moves a lot of air quietly.
+- **#94053 "Non-slip cover for passenger-van floor with seat tracks"** (2021): the factory floor is slick; vinyl runners with crosswise grooves or entry mats give grip and keep the seat tracks usable.
+  - **For this build:** a cut-to-fit mat in the aisle keeps the factory floor (and its mounts) intact.
+- **#29829 "Exhaust fan mod"** (2013): a 10″ radiator fan on a 7 A PWM controller behind exterior louvers, whisper-quiet at low speed in Death Valley.
+- **#95913 "Removing MaxxAir Deluxe to fit a carport"** (2021): the low-profile MaxxFan is about 2.85″ tall but has fewer speeds, no thermostat and no rain cover; an underbody fan (Pika) pushing air in through the floor is another option.
+
+**Water and standards**
+- **#36182 "How I winterize my fresh water system"** (2014): a 3-way valve before the pump selects the main tank, an antifreeze tank, or a portable jug.
+  - **For this build:** with the jug system, winterizing is just running the pump dry with the jug out and blowing out the hose, as the notes already say.
+- **#53433 "Freeze protection thermostat"** (2017–19): about the house left behind, not the van: a mechanical backup thermostat so a dead battery in a programmable one can't freeze the pipes.
+- **#57713 "RVIA/ANSI/NFPA RV construction standards"** (2017): NFPA 1192 drafts can be read free with an account.
