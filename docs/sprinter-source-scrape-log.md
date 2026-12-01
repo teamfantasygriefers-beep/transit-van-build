@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 43, 2026-12-01)
-**Read so far: 756 new threads** across make-up scrapes 1–7 and rounds 9–43 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 44, 2026-12-01)
+**Read so far: 774 new threads** across make-up scrapes 1–7 and rounds 9–44 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 260. The next round goes to forum 5 from page 261 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 264. The next round goes to forum 5 from page 265 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2431,3 +2431,35 @@ Source: forum 5 sorted by views, pages 257–260. Vehicle-specific Sprinter deta
 - **#72010 "Is rust-proofing worth it?"** (2018): inside rust is rare; coat any bare metal from drilling and cutting (Midwestdrifter).
 - **#101140 "Fridge defrosting"** (2021): defrost at ½″ frost; bungee the door, catch melt in the tray, a fan speeds it up.
 - **#99383 "Wallowing"** (2021, Class B on a 3500): sway bar first; the thread drifts to surge protectors (Progressive hard-wired on isolator mounts, so no hum at night).
+
+## Round 44 (2026-12-01, 12:45 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 261–264. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#91509 "Smoked out, melty wires"** (2020): a used conversion's house wiring, run through un-grommeted holes in the driver's seat base, rubbed through and melted the factory harness; the van wouldn't start and the dealer quoted a whole harness. **marklg** had a 120 V short to chassis take 10 years to rub through.
+  - **For this build:** every hole your cables pass through (seat pedestal at CCP2, cabinet frames, the D-pillar) needs a grommet or edge trim, and cables clamped so they can't chafe.
+- **#114939 "Cheap alternator charging"** (2022): a lighter socket can't pass more than about 15 A; joining a flat house battery straight to the starter battery makes a huge current surge; a DC-DC limits it. The **EK1 D+ terminal under the seat is Sprinter-specific**; on your Transit the CCP2 + Engine Run signal does this job.
+- **#42610 "Battery capacity deception"** (2015): an Espar draws far more for its first 90–120 s (glow pin) than its rated running current, so long thin feed wires drop voltage at start-up and trip its low-voltage cut-off; LED lights flicker on the same circuit (Rensho, avanti).
+  - **For this build:** another reason the heater gets its own 10 AWG run (v94), and the start-up surge counts in the fuse block total (v96).
+- **#72653 "Hydraulic crimper"** (2019): cut the first crimp open to check; Temco's 1/0 and 2/0 dies ran large; sand lug and post faces to fresh metal and seal with lacquer (hein); lug hole close to the stud size.
+- **#61353 "Wiring LED lights: what connector?"** (2017): no junction boxes needed at 12 V if connections are insulated and protected from chafe; never mix 12 V and 120 V in one box; 18–20 AWG for small LEDs; alternate male/female spades so polarity can't swap; most builds have too many lights (Graphite Dave).
+- **#94501 "Show off your electrical panels"** (2021): DIN rail for tidy layouts; hein's distributed system with sub-panels; access matters for upgrades.
+
+**Solar and roof**
+- **#117436 "Narrow solar panels"** (2023): 30–50 W panels fit either side of a roof fan; a panel over a fan's shade costs output (9-busbar cells shade better). **Graphite Dave** replaced his MaxxAir with a pancake fan and a panel over it.
+- **#103308 "DIY solar brackets"** (2021): 1″ aluminum square tube on the roof rails, or ⅛ × 4″ flat bar bent in a vise; leave air under the panel for cooling. **Roof rails and DIYvan sliders are Sprinter-specific;** on your van the panel is on the CCV cap.
+- **#65620 "Roof solar install advice"** (2018): Sikaflex 252 bond is only as good as the paint under it; flat-roof brackets need a thick bead on a curved roof; a nail in a hole marks it through the sealant.
+- **#46197 "Tiny rust specks on roof"** (2016): hot swarf from cutting rusts overnight; cover the area, vacuum while cutting, nibblers over a jigsaw, drive the van to blow it off.
+
+**Cabinets, floors, walls**
+- **#140296 "Rivnut question"** (2025): ¼-20 PlusNuts (crossnuts) hold better and spin less than plain rivnuts; FarOutRide's insert guide; stainless on stainless galls, so use anti-seize and no impact driver.
+  - **For this build:** applies to any wall-rail bolts into the Transit's sheet metal.
+- **#7751 "Cabinet install, anchors"** (2009): a yacht cabinetmaker and an upfitter fix front corners to the floor and rear sides to the wall, because the body flexes over bumps.
+- **#27849 "Wall reinforcement"** (2013): rather than reinforcing a wall for bed rails, put posts under the rails about a quarter of the way in from each end so the floor takes the load (d_bertko).
+  - **For this build:** your 80/20 posts already do this.
+- **#95264 "Flooring question"** (2021–25): don't glue layers, since the van twists and glue lines fail; bolt at the factory points; "no hard surfaces touching" stops squeaks (hein).
+- **#125745 "Sliding cabinet doors"** (2023–24): 80/20 makes sliding doors easy; many prefer open fronts with baskets (no rattles, nothing falls out, lighter).
+- **#71075 "Slider door insulation"** (2018): Thinsulate, since extra weight on the slider can stop it closing as designed.
+  - **For this build:** same on the Transit's slider.
+- **#81220 "Insulating body cavities"** (2019): pull Thinsulate strips through ribs with a string or fish tape; don't fill rockers with foam, which traps water and rusts.
+- **#136522 "How to empty water tanks"** (2024–25): dump stations or full-hookup sites; a composting toilet avoids a black tank. Not relevant to your jug setup.
