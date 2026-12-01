@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 40, 2026-12-01)
-**Read so far: 702 new threads** across make-up scrapes 1–7 and rounds 9–40 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 41, 2026-12-01)
+**Read so far: 720 new threads** across make-up scrapes 1–7 and rounds 9–41 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -84,7 +84,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 38:** cheap surface-mount breakers nuisance-trip run hot near their rating; use a fuse or a continuous-duty breaker for continuous loads (#116110). Take the inverter's fuse and cable size from its own manual (#66283). Roof bows only hold the skin; never hang a hammock from them (#90741). Never rely on VHB alone for solar panels (#86202).
 - **Round 39:** an upper bunk needs at least room to roll over, and about a metre lets you sit up (#123638). Put a DC-DC charger near the house battery so the long run is on the input (#128927). On a curved fiberglass top, use short corner brackets that each sit on a flat spot (#91537). Don't remove factory under-floor struts (#33136).
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 248. The next round goes to forum 5 from page 249 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 252. The next round goes to forum 5 from page 253 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2329,3 +2330,38 @@ Source: forum 5 sorted by views, pages 245–248. Vehicle-specific Sprinter deta
 - **#19385 "Cabinet fastening questions"** (2012): build cabinets to hold together in a crash, not just their backs to the wall; adhesive plus screws; through-bolted L-track.
 - **#128716 "Common L-track floor locations"** (2024): one owner's longitudinal floor tracks are 7.5″ from the sill, 41.5″ apart.
 - **#19455 "Filling empty seat mounts"** (2012): leave the receivers as tie-down points, or fill with ply shaped to them.
+
+## Round 41 (2026-12-01, 10:15 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 249–252. Vehicle-specific Sprinter details are marked.
+
+**Pop top and condensation**
+- **#63288 "To pop the top or not?"** (2018): the case for a pop top is a bed that's always made and out of the way, plus standing room in a low roof; the Sportsmobile bed is narrow-ish and short for tall sleepers.
+  - **For this build:** matches your CCV setup, with the upstairs bed ready for your wife and son.
+- **#129053 "Condensation dripping from the headliner"** (2024): **blutow:** open vents reduce condensation; exhaust at the ceiling where the warm, wet air collects, even at 10–20% fan speed overnight (Lagom). **Midwestdrifter:** heat plus some ventilation lowers relative humidity; surfaces below the dew point still sweat unless insulated.
+  - **For this build:** the cap fan on low exhaust overnight with the slider floor vents open is the setup the model shows.
+
+**Heat**
+- **#107295 "360 W electric radiant floor heat: warms feet only"** (2022): a 360 W mat under vinyl kept feet comfortable but barely warmed the van; run from the inverter while driving it pre-warms the floor (hein). **gltrimble:** a 350 W space heater on shore power keeps a well-insulated van at 50–60 °F in sub-20 °F weather.
+  - **For this build:** not worth it off battery; your outside heater does the real work. Foam tiles (round 30) are the cheap warm-floor fix.
+- **#70829 "Espar sucking in, not blowing out"** (2018–21): the heater's intake and outlet were swapped because an end cap was loose in the box; check the arrow on the casing before ducting.
+  - **For this build:** worth checking on the Hcalory's duct connection at the D-pillar port.
+
+**Water and electrical**
+- **#123814 "Water pump won't shut off"** (2023–24): a Shurflo 4048 runs on if the system can't reach 55 psi (a leak, an inline filter, or a pressure switch needing adjustment); in this case the pump was faulty. Even a pinhole leak makes it cycle.
+  - **For this build:** if the hookup pump won't stop with the wand closed, check fittings first, then the pressure switch screw.
+- **#59447 "Converter vs inverter/charger combo"** (2017): a 1 kW inverter draws about 90 A from 12 V; combo units handle switching and charging; separate units allow universal-voltage chargers.
+- **#104344 "Wiring advice sought"** (2021–22): to switch between two charge sources into one controller, use a double-pole switch; better still, purpose-built gear (a DC-DC charger) instead of rewired laptop chargers (elemental).
+- **#137442 "Mixing solar panels"** (2025): panels in series must share current ratings, in parallel voltage ratings; mismatched panels often need their own controller; shading 3–5% of a panel can kill most of its output.
+- **#138262 "Solar tilting idea"** (2025): tilting toward the sun gives about 50% more in winter (calbiker, 19 years); a microswitch alarm stops you driving with a panel or vent up (AllanB).
+  - **For this build:** the same microswitch idea could warn if the pop top isn't down when the engine starts.
+
+**Mounting, 80/20 and hardware**
+- **#137077 "80/20 fractional vs metric"** (2024): TNutz is cheaper with decent quality; 80/20 uses stronger 6061 alloy and more inch profiles; Misumi sells metric cut to length; blutow used steel tube for much of his structure.
+- **#124773 "L-track installed vertically"** (2023–24): thinner track (Adventure Wagon's, Vanessential's) bends to the wall's curve; US Cargo Control track is too stiff for that but great on the ceiling.
+- **#50766 "D-ring anchors in the ceiling"** (2016): climbing bolt hangers or eyebolts in rivnuts in the roof ribs, for light loads only; the ribs depend on the skin for strength (220629).
+- **#74079 "Latching cabinet hardware"** (2019): Southco M1 latches, or Southco C3 grabber catches; magnets let drawers open on braking; a pull-ring pin through cabinet and drawer is cheap and secure.
+- **#97096 "Seat swivel drawbacks"** (2021): swivels raise the seat about 1½″ (tight under the steering wheel for tall drivers); the seat must be adjusted before it rotates; service access to a heater in the base gets harder.
+- **#40708 "Hard-to-reach spots to insulate"** (2015): put Thinsulate on the back of trim pieces; pull strips into pillars with a string; a length of Romex pushes insulation into door cavities.
+- **#43524 "Fill between floor ribs?"** (2015): foam strips in the deep channels are cheap and add a little; with ½″ ply over foam, filling isn't needed for support.
+- **#95555 "Foam insulation for the floor"** (2021): graphite polystyrene (GPS) runs 10–33 psi; pick the higher-rated board where rib tops concentrate the load (RVBarry).
+- **#57814 "Interior window coverings"** (2017–18): magnetic insulated covers (Ripplewear, Strawfoot); radiant-barrier fabric for summer.
