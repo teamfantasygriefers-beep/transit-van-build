@@ -2287,6 +2287,9 @@ function report(){
     r.rows.push(['Drawer stack',`${fmt(sw)} W × ${fmt(c.D)} D × ${fmt(c.H)} H`],['Left run, total length',fmt(c.L+sw)]);
     r.cuts.push(['Drawer stack top, 1½″ butcher block',1,`${fmt(c.D)} × ${fmt(sw)}`],['Drawer stack 1515 posts',4,fmt(c.H-BB)],
       ['Drawer stack 1515 rails',7,`${fmt(c.D-3)} / ${fmt(sw-3)}`],['Drawer fronts, ¾″ ply',3,`${fmt(sw-0.5)} × ${fmt(dh-0.25)}`],['Drawer slides, pairs',3,fmt(c.D-2)+' or shorter']);}
+  if(fridgeInTall()||fridgeRear()){const F=upF(),lfp=!!opts.elec;
+    r.w.push(['note',`Fridge power: give the ${F.name} its own fused 12 V circuit from the cubby fuse block (12 AWG, a 15 A fuse or what ${F.brand}'s manual says), or an Anderson plug on that circuit, not a cigarette-lighter socket, which can sag enough under compressor start to trip its low-voltage cutoff (#97108).${lfp?` With the LiFePO4 house battery, set the fridge's battery protection to its lowest level: lithium holds about 13 V until it's nearly empty, then drops fast, so a higher cutoff only switches the fridge off early and the battery's own BMS protects it at the bottom (#113460).`:''} Published amps are the maximum with the compressor running; plan on the average, roughly 1 A over a day in a warm van, more with the bay fan off or the van hot (#70040).`]);
+    r.cuts.push(['Fridge circuit: 12 AWG pair, 15 A fuse, Anderson plug (optional)',1,'cubby fuse block to the fridge']);}
   if(P.fridgeAt==='rear'&&!isUp())r.w.push(['note',`The rear bay is drawn for upright fridges. For the VL60 chest fridge, use "Slide-side end unit: Fridge bay" instead.`]);
   if(fridgeRear()){const F=upF(),R=rearBay(c),nb=P.nBay,nW=P.nW,nH=P.nH,nD=P.nD,head=c.H-BB-nH,air=nb-nD-0.1,base=P.rwE,shift=P.cargoG-base;
     if(head<0.25)r.w.push(['bad',`The ${F.name} is ${fmt(nH)} tall, which doesn't fit under the ${fmt(c.H-BB)} underside of the bay top. Raise the cabinets or choose a shorter fridge.`]);

@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 30, 2026-12-01)
-**Read so far: 522 new threads** across make-up scrapes 1–7 and rounds 9–30 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 31, 2026-12-01)
+**Read so far: 540 new threads** across make-up scrapes 1–7 and rounds 9–31 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -74,7 +74,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 28:** a LiFePO4 bank charging at about 13.6 V is normal; it only reaches 14.4 V near full, so judge charging by amps (#88798). Join two water tanks low with a ½″ balance line and vent each to a high point (#117266). The strongest tie points in a passenger van are the factory seat anchors; through-bolts into box members need an access hole, not a crushed box (#53089). Minicell foam under the floor ply damps road noise (#126741).
 - **Round 29:** a long DC-DC input cable can drop enough voltage that the charger thinks the engine is off; size it for drop and use the Engine Run signal (#119856). Wire-size charts mean the round trip (#73243). Snug a pump's mounting nuts only until the rubber starts to squash (#29115); hein rates the larger Jabsco accumulator above the small Shurflo (#86260). If a cable is warm under load, it's too small (#148531).
 - **Round 30:** the Victron Orion XS's terminals take 4 AWG at most, so the model's DC-DC note now says 4 AWG fine-strand with ferrules (or 2 AWG joined to short 4 AWG tails near the charger) (#136753). Use flexible hose, not PEX, right at the water pump (#87978). An insulated curtain only works if it seals all round (#111935). Foam tiles or a foam-backed liner fix a cold floor without tearing it up (#116058).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 208. The next round goes to forum 5 from page 209 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Round 31:** an inverter turns roughly 10% of its load into heat, so a closed inverter bay needs a fan under heavy loads (#107472). Fuses belong upstream at the bus bar (#104598). Check which battery each 12 V socket runs from on a dual-battery van (#73117). Keep outside lights low and warm for dark-sky neighbors (#117324).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 212. The next round goes to forum 5 from page 213 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1964,3 +1965,37 @@ Source: forum 5 sorted by views, pages 205–208 (the 8-page listing timed out i
   - **For this build:** your fridge bay sits at the rear doors; check where the Transit's body pressure vents are before closing that corner in.
 - **#111935 "Insulated privacy curtain"** (2022): **Graphite Dave:** a curtain to trap heat around the bed only worked a couple of degrees, because air leaked round its edges; it must seal all round. TerraX makes custom insulated cab curtains with a heater pass-through.
 - **#110767 "Cabinetry options"** (2022): 80/20 frames with light panels, or soft hanging bags (Adventure Wagon Mule bags) and gear hammocks that don't rattle or hurt when you hit them.
+
+## Round 31 (2026-12-01, 2:10 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 209–212. Vehicle-specific Sprinter details are marked.
+
+**Inverter, charging and wiring**
+- **#107472 "Inverter/charger heat venting"** (2022): **borabora:** an inverter turns roughly 10% of its load into heat, which is a lot for a closed 6 cu ft cabinet; vent it actively. **Graphite Dave's** 600 W inverter in a part-open enclosure tripped on heat in 100 °F weather until he enlarged the openings and added a fan. **Motormad** uses thermostat-controlled PC fans powered only when the device runs (including under his Orion DC-DCs).
+  - **For this build:** your 2,000 W inverter sits in the electrical bay behind a vented panel; under a big load (a hair dryer, an induction plate) that's ~200 W of heat. Added a backlog item for a small thermostat fan in the bay.
+- **#85697 "Marine vs automotive wire and terminals"** (2020): a crimp is only as good as the tool; soldering adds nothing to a good crimp and can crack under vibration (Midwestdrifter). **Graphite Dave:** stranded SO cord and cheap crimps with heat shrink, no failures in 10 years across his Sprinter and Transit.
+- **#104598 "Another wiring diagram review"** (2021–22): fuses belong at the bus bar, upstream, where they protect the whole wire run (blutow); a Victron Lynx Distributor combines positive and negative bus and fuses. Give a separate charger its own feed to the bus, not through the AC panel.
+- **#92805 "Inverter/charger vs inverter + charger + ATS"** (2020–21): an inverter/charger adds automatic switching, better charge profiles and battery-temperature sensing; a separate inverter and charger avoids a single point of failure. Victron's Phoenix inverters suit a weekender that never plugs in.
+- **#74308 "Wall outlet from an inverter"** (2019): don't strip an extension cord into the wall; use the inverter's hardwire terminals or its AC input/output with the internal transfer switch, and a GFCI outlet.
+- **#85009 "Solar to the starting battery"** (2020): options are a Blue Sea ML-ACR, a voltage-sensing relay, or (Graphite Dave) keeping the two systems fully separate.
+  - **For this build:** the Orion XS can top up the starter battery from the house side; no relay needed.
+- **#73117 "Always-on 12 V plug"** (2019): in that Sprinter the dash socket ran from the starting battery, not the aux one (autostaretx); one passenger van had both rear and seat sockets on the aux battery.
+  - **For this build:** Sprinter-specific wiring. With your dual-battery Transit, check which battery each 12 V socket uses before running a cooler or charger overnight from one.
+- **#85749 "House battery choices"** (2020): Lifeline AGMs are premium if you stay with lead; heated LiFePO4 (or batteries wrapped in heating pads and minicell) handle the cold.
+
+**Lighting and outdoor**
+- **#117324 "Clever 12 V lighting"** (2023): deck lights by each door, a light bar under the slider, red lights to keep night vision, and 3-way switches (one by the slider, one at the dash). **GaryJ (+10):** bright outside lights and colored light bars ruin dark-sky camping for neighbors; keep outside lights low and warm.
+  - **For this build:** a 3-way switch for the counter lights at the slider and at the bed fits your layout; keep any outside light small and warm.
+- **#76004, #41167, #41849 "Road Shower" / outdoor solar showers** (2015–24): rack-mounted solar showers (Road Shower) get very hot and need pressurizing; a solar bag hung from L-track on the last roof rib, or from a bar across the open rear doors, works; a tarp round the rear doors gives privacy.
+  - **For this build:** your wash-up wand covers rinsing; a solar bag hung inside the open rear doors adds a warm shower without plumbing. The CCV cap isn't a place for a heavy shower tube.
+
+**80/20 and cabinets**
+- **#73714 "1-inch 80/20 construction"** (2019): 10-series is plenty for cabinets (kcshoots framed everything in 1″ bolted to the factory tie-downs); use 15-series where it's structural like a bed. **Graphite Dave:** panels go in more easily on 15-series, and carriage bolts work in angle connectors if one hole is offset.
+- **#73438 "Southco cabinet hardware"** (2019): Southco M1 latches and E6 friction hinges work; in Graphite Dave's *Transit* the latches rattled until he swapped the metal strike for ⅜″ rubber.
+  - **For this build:** worth knowing on your Transit too; pad the strikes if they rattle.
+- **#98063 "80/20 service times"** (2021): custom-cut 80/20 orders ran 11–14 weeks then; raw extrusion took 3–4 weeks; TNutz cuts were cleaner.
+- **#119716 "Van cabinet joinery"** (2023–25): **barndoor** (30-year cabinetmaker): glue joints must close tight; real Baltic birch is heavy (½″ ≈ ¾″ of other ply); avoid look-alike imported ply with thin core veneers; formaldehyde-free ply and sealed edges for air quality.
+
+**Heater and stove**
+- **#107021 "Using an Espar heater 24/7"** (2022): it works, but keep the batteries charged and the fuel up, and run a CO alarm; one owner ran his for 48 hours at a time with one gelled-fuel hiccup near 10 °F.
+- **#37427 "Glass stove cover explodes"** (2015–16): tempered glass stove covers can shatter, sometimes after being closed on a hot burner.
+  - **For this build:** never close the Roam case's lid with a burner lit or hot.
