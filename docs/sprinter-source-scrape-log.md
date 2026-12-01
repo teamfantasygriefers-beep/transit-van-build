@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 23, 2026-11-30)
-**Read so far: 396 new threads** across make-up scrapes 1–7 and rounds 9–23 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 24, 2026-11-30)
+**Read so far: 414 new threads** across make-up scrapes 1–7 and rounds 9–24 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -67,7 +67,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 21:** for shore power, a small standalone LiFePO4 charger is enough (a 10 A AC charger puts back about 100 Ah an hour at 12 V, per SSTraveler); old RV converters won't fully charge lithium (#137893, #108386). Strap a fridge down at four corners with turnbuckles to eyebolts through the frame (#56574). Through-bolts get fender washers or backing plates under the floor, and stainless resists road salt (#69459, #97754). Factory dome lights are switched on the ground side, so add-on lights wired to them need that in mind (#57842).
 - **Round 22:** a Transit owner with child seats put a Transit double seat in his conversion with the belt retractors on the aisle side so the buckles are easy to reach (#116292); keep your son on the factory bench and check the buckle side is reachable with the car seat in. Reflectix with a sealed air gap behind it traps moisture; don't build one (#63579). Fixed slider glass is preferable to a venting window, since slamming the slider pounds vent mechanisms (#85441).
 - **Round 23:** Renogy-type LiFePO4 batteries with prismatic cells are best mounted upright; never upside down, and check the maker before mounting one on its side (#117411), which matters for the Reserve Mini in the electrical bay. Keep cabin lights off the factory (starting-battery) circuit (#121010). A passenger van with lots of glass and no covers wants a bigger heater; with good covers a 2 kW keeps a 144 warm to about 0 °F (#143498). Two smallish kids can sleep on a removable platform over the cab seats (#77971).
-- **Unread leads:** Write-Ups (forum 119) are finished: the list ends at page 51 and every relevant title is read. Forum 5 by views is read through page 156. The next round goes to forum 5 from page 157, then tag pages ("heater", "electrical", "insulation", "pop top", "ventilation", "kids").
+- **Round 24:** for a child seat, use a factory-engineered seat and belt as one unit (a Transit 31″ or 36″ double on ½″ bolts through the floor rails with ¼″ backing plates under the floor, per gltrimble), not a belt retrofitted into a homemade bench; FMVSS asks 3,000 lbf per lap-belt anchor (#140013). The Orion XS 50 is about 98.5% efficient and barely warms, but give it some airflow (#140183). A MaxxFan must be fully open or fully closed while driving, or its gearbox breaks (#99453).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 164. The next round goes to forum 5 from page 165, then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1685,3 +1686,43 @@ Source: the last Write-Ups pages (forum 119, pages 49–51, where the list ends)
 - **#105983 "Number of PlusNuts per bed rail"** (2022–23): owners use about 10 × ¼-20 PlusNuts per rail with extra at the ends, or 3 × M6 rivnuts at each of 4 mount points; **autostaretx:** think about point loads like knees climbing in.
 - **#149561 "Tactic Engineering magnetic mounts"** (Nov 2026): 123 lb-pull magnets hold traction boards and a 2 gal water can (about 19 lb) on the rear panels with no paint damage after 3 years.
 - **#71907 "Digital temperature controller in a compressor fridge"** (2018): a link to a build page; nothing to add.
+
+## Round 24 (2026-11-30, 8:15 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 157–164. Vehicle-specific Sprinter details are marked.
+
+**Kids and seating**
+- **#140013 "Retrofitting a seat belt into a bench seat for child seats"** (2025), new parents with a homemade wooden dinette bench:
+  - **autostaretx** gives the federal numbers: 3,000 lbf at each lap-belt anchor, 1,500 lbf at a shoulder-belt anchor, and 5,000 lbf for the whole belt assembly in a sled test.
+  - **gltrimble:** a 31″ Transit double seat (36″ also made) on ½″ bolts through the Transit floor rails with ¼″ backing plates under the floor; it tilts forward on its factory latch.
+  - **sprint2freedom:** treat the seat and belt as one engineered, tested unit, not a belt added to a home-built bench.
+  - **For this build:** applies directly. Your son's car seat stays on the factory bench, which is that tested unit; don't put a car seat on anything you've built. The model's next item draws it there.
+- **#127523 "Anyone else like lower bed heights?"** (2023–24): a 5′3″ owner dislikes climbing into a high bed; marklg's couch-bed at 20″ suits a 5′ partner.
+  - **For this build:** your crosswise bed at about 27″ is easy to sit on and climb into; it's the pop-top bed that's the climb.
+- **#45685 "Custom foam mattress recommendations"** (2016): IKEA's cheapest 4″ foam cut to size with an electric knife is comfortable; memory foam sleeps warm.
+
+**Electrical**
+- **#140183 "New Victron Orion XS 1400 DC-DC charger"** (2025): still 50 A on 12 V, adds 24 V support and cooling fins; a firmware update lets it trickle-charge the starter battery from the house side. **Happy29:** 98.5% efficient, barely warm at full output, but give it airflow (he runs a low-rpm fan only when the engine is running).
+  - **For this build:** the modeled 50 A Orion XS sits in the open cubby beside the fridge, which has airflow; a Bluetooth starter-battery top-up is a nice extra for long sits.
+- **#105574 "DC-DC charger vs. dual battery isolator"** (2021–22): a DC-DC charger acts like a fixed load (40 A in his case) and stops when the house battery is full; set its start/stop voltages between the van's engine-off and engine-running voltages.
+- **#115850 "B2B charger for starter battery"** (2022–23): a small Victron Orion-Tr 18 A can keep the starter battery up from the house bank.
+- **#54546 "Custom electrical bus bars"** (2017): 1 × 3/16″ C110 copper bar replaces short heavy cables; match the cross-section, bend in an S if the studs are at different heights, insulate it.
+- **#4801 "Safe battery location inside van?"** (2008): sealed batteries in a box behind a seat, screwed or bracketed to the floor; the seat back helps stop them in a crash.
+
+**Ventilation and the fan**
+- **#99453 "MaxxAir fan modification advice"** (2021): **Graphite Dave**, quoting MaxxAir's manual: the MaxxFan must be fully open or fully closed while driving; his gearbox broke driving with the lid part-open.
+- **#74528 "MaxxAir fan rattles"** (2019): a newer fan's lid rattled when closed; **Graphite Dave:** MaxxAir supplied a plastic roller and a rubber U-strip for the lid's edge to stop rattles.
+  - **For this build:** when you install the cap fan, close it fully before driving, and keep the anti-rattle strip on the lid.
+
+**Window covers, curtains and insulation**
+- **#130960 "Video disproving window covers?"** (2024): **Midwestdrifter:** foil-faced covers make a dramatic difference in direct sun; in winter, face the foil in, or use black out. **gltrimble:** the windshield is the weak spot; XPLR's four-season windshield cover overlaps the A-pillars and seals round the mirror.
+  - **For this build:** matches the window-cover note (v74); add a fitted windshield cover for the cab.
+- **#52311 "Insulated curtain material"** (2016): **sprinterPaul** (who later started XPLR) used Diamond ripstop with 150 g Thinsulate and 100 N35 12 × 3 mm magnets for about $18; moving blankets on screws are the quick fix.
+- **#86645 "Lazy headliner insulation"** (2020–23): Thinsulate slid above the cab headliner without removing it; watch the side airbags. **yetiuk:** a heavy curtain between cab and rear made an immediate difference.
+- **#77035 "Preventing floor squeak"** (2019): marine-grade flexible adhesive between wood, foam and metal; **hein:** a thin layer of Thinsulate TAI1547 between hard layers stops squeaks.
+
+**Propane, heaters and beds**
+- **#98994 "Using an Igloo cooler to store a propane tank?"** (2021): **marklg:** no; a propane locker needs to be airtight to the cabin with two vents to outside, and he'd rather keep propane outside, especially overnight (NFPA 1192).
+  - **For this build:** still waiting on your propane choice; a cooler isn't a locker.
+- **#137193 "Propane vs. diesel heaters"** (2025): propane furnaces need less service; diesel heaters modulate output and cost less to run. **RVBarry:** never an unvented "Buddy" heater inside.
+- **#59526 "Mounting beds to the void in the rear window area"** (2017–18): **220629:** van walls easily carry loft beds; commercial beds like Adventure Wagon's MOAB hang on one stud per corner.
+- **#84065 "Cabinet latch?"** (2020): cheap latches rattled and let drawers open on turns with kids; Southco M1-64 plastic latches (17 in one van, no trouble) or elbow catches set to need slight pressure fixed it.
