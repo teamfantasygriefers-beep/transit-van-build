@@ -61,6 +61,8 @@ Each scheduled round takes the top unchecked item, builds it, publishes it, chec
 
 - [x] DC-DC charger (v72): a 30 A DC-DC charger (Victron Orion-Tr Smart or Renogy DCC class) on the cubby's wall-side panel beside the charge controller, with an enable switch. Report note: about 90 Ah back in 3 hours of driving, roughly 35 A drawn from the van side, 4 AWG input for a 15 ft run (6 AWG if shorter), a fuse at each battery end, the enable wire on an ignition-on signal through a switch; the Sprinter threads' D+ points don't apply, so check Ford's Body Builders Layout Book for the 2022 Transit's customer connection points and alternator margin before choosing 30 A or 50 A. Cut-list lines. Round 21: checked with a headless render through serve.py.
 
+- [x] DC-DC on CCP2 (v73, from the user: the van has dual batteries with CCP1 and CCP2): the charger is now a 50 A Orion XS-class fed from CCP2 (up to 175 A, managed by the van so it can't flatten the batteries), enabled by the Engine Run signal; report note on CCP1 vs CCP2, cable (2 AWG for the ~15 ft run), grounding and the alternator margin. Cut list updated.
+
 ## To do (top first)
 - [ ] **Window covers:** insulated covers on the passenger van's side, slider and rear-door windows, with a toggle (rounds 12, 15, 18; Orton's button-hung curtains #22370).
 - [ ] **Slider floor vent:** a screened, gated 4″ floor vent in the slider step as the cap fan's inlet (#101212, #55675, #14979), with a check that it clears the step well and the hookup.
