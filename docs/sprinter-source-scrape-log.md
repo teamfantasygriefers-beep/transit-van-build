@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 42, 2026-12-01)
-**Read so far: 738 new threads** across make-up scrapes 1–7 and rounds 9–42 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 43, 2026-12-01)
+**Read so far: 756 new threads** across make-up scrapes 1–7 and rounds 9–43 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 256. The next round goes to forum 5 from page 257 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 260. The next round goes to forum 5 from page 261 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2400,3 +2400,34 @@ Source: forum 5 sorted by views, pages 253–256. Vehicle-specific Sprinter deta
 - **#127557 "Magnum vs Victron Multiplus"** (2023–24): an air conditioner that resets an inverter usually needs a soft-start (Micro-Air EasyStart), and the cables may be undersized; 4/0 suits a 2–3 kW unit.
 - **#37115 "Fuse panel for a DIY'er"** (2014): don't overload a fuse block's feed cable just because it has many slots; size the feed and its fuse for the total.
 - **#31242 "Dash removal to insulate?"** (2014): not worth it; slide sound deadener under the factory firewall blanket from inside.
+
+## Round 43 (2026-12-01, 12:00 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 257–260. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#146737 "Amateur relay wiring question"** (2026): dash toggle switches can switch house-powered loads through a relay, so only thin trigger wire runs to the dash; pin 85 is conventionally ground and 86 the switch side. **VanDerBlasts** fed his switch from the under-seat source with ignition so lights can't drain the starter battery.
+  - **For this build:** the same pattern (ignition-fed trigger, relay near the load) is how the pop-top-up buzzer in v95 is wired. On the Transit, take ignition-switched 12 V from a CCP or an upfitter switch, not the Sprinter seat-base posts.
+- **#91486 "DC-DC charger to starter battery"** (2020–21): the DC-DC goes straight to the battery terminals (fused); relays are only for people without a DC-DC; 60 A units run on stock alternators with no reports of damage (RVBarry).
+  - **For this build:** yours comes off CCP2, already covered.
+- **#77047 "Espar voltage drop"** (2019): a heater shutting off on "low voltage" was a chronically undercharged 265 Ah AGM reading 10.6–11.5 V at night; wire length is rarely the issue, bad connections and a dying battery are (220629, Midwestdrifter).
+  - **For this build:** matches the v94 heater power note; lithium avoids most of this.
+- **#96566 "Are shore power and inverter amps additive?"** (2021): a Victron MultiPlus's PowerAssist adds inverter power on top of a limited shore or generator input; set the input current limit to the pedestal.
+- **#61117 "Electrical diagram review"** (2017): series panels add voltage, not current; one aux ground to chassis inside the van; size cables for under 1% drop over the round trip (calbiker).
+- **#59054 "Blank breaker panels"** (2017): Blue Sea A-series breakers fit a round hole in any small box; size each breaker to its wire, not a stock 15 A.
+- **#95786 "12 V light switches"** (2021): SuperBrightLEDs dimmers; **odingrey** used Outwater dimmers because the **Colorado Camper Van pop top** uses them, so they match.
+  - **For this build:** worth asking CCV which dimmer they fit so the downstairs switches match.
+- **#97787 "AGM battery upgrade"** (2021): AGM vs flooded vs golf-cart batteries; lithium gives usable capacity well past 50%.
+- **#67474 "Solar panels and micro-cracks"** (2018): a large panel can crack from flexing mid-span on a roof; use the panel's own mounting holes on the long sides, about a quarter of the length in from each end, so the unsupported span is short; a brand replaced cracked panels without question.
+
+**Heat, insulation, cooling**
+- **#73456 "Warm or cold heater intake?"** (2019): pulling return air from the living area is a little more efficient; pulling from under the bed keeps that space dry (sprint2freedom: unheated "garage" space grows mould); a long intake duct starves a D2 (Midwestdrifter).
+  - **For this build:** your heater is outside; its return air choice is the intake grille position, already drawn.
+- **#135712 "Thinsulate orientation"** (2024): the black scrim side goes toward the metal; Low-E behind ceiling panels helps more than on walls (hein, DIYvan).
+- **#45949 "Quiet Ride insulation kit"** (2016): ask for R-value first; Thinsulate beat that kit.
+- **#103312 "SmartFloor: insulate the valleys?"** (2021): the aluminum floor's valleys are only ⅜″, so fill them with closed-cell foam that can't soak up a leak; the ridges still bridge heat (Sprinter-specific product).
+- **#113276 "DC roof air"** (2022–23): a passenger van with windows has 3–4× the midday heat load of an insulated cargo van; ceramic window film and shade help most; an AC fan without the compressor warms you (marklg).
+  - **For this build:** your passenger Transit has a lot of glass; window covers matter more than for cargo vans.
+- **#63638 "New fan leaks"** (2018): water pooling behind a new roof fan; dampness was condensation through the fan as much as a leak; dye-test first (GeorgeRa's butyl + Dicor sequence).
+- **#72010 "Is rust-proofing worth it?"** (2018): inside rust is rare; coat any bare metal from drilling and cutting (Midwestdrifter).
+- **#101140 "Fridge defrosting"** (2021): defrost at ½″ frost; bungee the door, catch melt in the tray, a fan speeds it up.
+- **#99383 "Wallowing"** (2021, Class B on a 3500): sway bar first; the thread drifts to surge protectors (Progressive hard-wired on isolator mounts, so no hum at night).
