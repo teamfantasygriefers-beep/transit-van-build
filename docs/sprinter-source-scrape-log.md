@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 27, 2026-11-30)
-**Read so far: 468 new threads** across make-up scrapes 1–7 and rounds 9–27 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 28, 2026-11-30)
+**Read so far: 486 new threads** across make-up scrapes 1–7 and rounds 9–28 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -71,7 +71,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 25:** a hot spot at a fuse or lug under load is almost always oxidation or a poor crimp; one owner's "low battery" beeps came from a corroded fuse face (#124007). Use the battery monitor's temperature relay or a thermostat-driven Victron BatteryProtect to stop charging below freezing if a battery has no built-in cutoff (#61672); your self-heating Renogy has its own. A rigid panel on a fiberglass top can make the roof drum at highway speed; foam pads between panel and roof fix it (#113381), worth knowing for the CCV cap.
 - **Round 26:** condensation drips from the cab headliner and dome light on cold nights with two people breathing and a heater running; insulate above the headliner, seal its edges, and keep air moving (#91875). Lights that flicker when a heater starts point to a shared, undersized wire, not the lights (#107104). Pick lights by task and put switches where you'll be lying or standing (#63619). A Transit 31″ double from a parts seller is about $220–250 and leaves more aisle than the 36″ (#91452).
 - **Round 27:** living in a van in a damp climate needs real air exchange (roughly 10 air changes a day per Midwestdrifter) plus heat; let the heater heat and the fan exchange air rather than relying on one for both (#116429). The inverter's case still needs a ground to the chassis even off-grid, and a Renogy inverter/charger may not do the neutral-ground bond the way Victron does (#133619). A fridge on a cigarette-lighter socket can throw low-voltage faults under compressor start; wire it straight to the fuse block (#97108).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 188. The next round goes to forum 5 from page 189, then tag pages.
+- **Round 28:** a LiFePO4 bank charging at about 13.6 V is normal; it only reaches 14.4 V near full, so judge charging by amps (#88798). Join two water tanks low with a ½″ balance line and vent each to a high point (#117266). The strongest tie points in a passenger van are the factory seat anchors; through-bolts into box members need an access hole, not a crushed box (#53089). Minicell foam under the floor ply damps road noise (#126741).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 196. The next round goes to forum 5 from page 197, then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1841,3 +1842,43 @@ Source: forum 5 sorted by views, pages 181–188. Vehicle-specific Sprinter deta
 - **#109395 "7.9 gal propane tank under a 2020 Sprinter"** (2022): a Manchester 6814 on rivnuts under the floor; **OrioN** worries about fatigue around rivnuts as the tank sways; **lady3jane:** through-bolt with washers and lock nuts.
   - **For this build:** Sprinter-specific underbody; for an under-mount on the Transit, through-bolt and have a propane shop inspect it (propane choice still yours).
 - **#113725 "Breather for water tanks"** (2022): fresh-tank vents run up high and terminate inside or behind a door; **Graphite Dave** uses a pneumatic muffler on the vent tube.
+
+## Round 28 (2026-11-30, 11:35 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 189–196. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#88798 "DC to DC charger, can't get 14.4 V"** (2020): LiFePO4 charges at the battery's own voltage, about 13.5–13.7 V, during bulk; it only climbs to 14.4 V near full, briefly (99sport, OrioN). Some chargers don't float lithium at all (borabora).
+  - **For this build:** 13.6 V on the Orion while driving is normal, not a fault. Judge charging by amps on the battery monitor.
+- **#70561 "Auxiliary battery wire size"** (2018): size the chassis-to-house cable for the fuse, and for the starting current if you'll ever combine batteries to start. **Midwestdrifter:** 2/0 to 4/0 on a 200 A ANL, with about 0.2 V drop at 50 A. Marine tinned cable (Ancor) costs about the same as welding cable and has a tougher jacket.
+  - **For this build:** a DC-DC charger never sees starting current, so the model's 2–4 AWG on CCP2 stands. Size to the CCP2 fuse.
+- **#72591 "Negative wiring with a Sterling B2B and a BMS"** (2019): where more than one battery shares a common negative, only one negative goes to the shunt/common point. Battery monitors give an estimate, not a fact (HarryN).
+- **#92968 "Victron DC-DC in a Quantum Sprinter"** (2020): the DC-DC's input goes to the wire from the chassis battery (bypassing the old isolator solenoid); output to the house bank; the input negative can be chassis ground.
+  - **For this build:** Sprinter-specific isolator. On the Transit, the Orion's input is CCP2, not a solenoid.
+
+**Water**
+- **#117266 "Two water tanks?"** (2023): join two tanks low with a ½″ balance line; it carries more than enough flow (kcshoots). Vent every tank to a high point. **HuckFinnAdventures:** two 20 gal over the wheel wells draining to a 10 gal underslung tank, all ¾″ PEX, valved so one inside tank can run alone in the cold.
+- **#47345 "Tank capacities and usable volume"** (2016): usable volume is less than the label, because the outlet pulls air before the tank is empty. Budget about 2 gal per person per shower; 30 gal lasts 2 people about 5 days.
+  - **For this build:** with three people (one a toddler), plan on using about ⅞ of the tank's label size.
+- **#134502 "Grey tank discharge hose"** (2024): a standard 3″ RV bayonet connection works at any dump site (marklg). **Shawn182** gave up on the RV gate valve and just uses an electric ball valve with a ¾″ NPT to hose-thread adapter.
+- **#72847 "Fresh water tank maintenance"** (2019): drain only to avoid freezing; sanitize with a kit or bleach each spring; change the inline filter a couple of times a season.
+
+**Weight and mounting**
+- **#50264 "4 batteries over one wheel well, plus water"** (2016): about 350 lb more on one side; spread the heavy items side to side. Never put flooded batteries inside (they gas).
+  - **For this build:** the electrical bay and the water both sit on one side; check the corner weights when the van is loaded.
+- **#61303 "Cabinet attachments"** (2017): **RonR** (Sprinter-turned-Transit owner) bolts 1″ × ⅛″ aluminum angle to the walls and ceiling and screws cabinets to it every 6″; at the floor the angle bolts through the floor into the high points. **camillo:** cabinets on flat bar to L-track on rivnuts every 4″.
+- **#90061 "Rivnuts through the floor over the frame rails"** (2020–21): owners drilled through the two layers (floor plus rail top) with no trouble; going through two layers makes drilling and setting harder. **Eric Experience:** M8 about 200 mm apart roughly keeps floor strength.
+  - **For this build:** Sprinter-specific floor. On the Transit, check what's under each hole before drilling (fuel lines, wiring, the tank) and avoid the rails if a factory anchor point is close.
+- **#53089 "Bolting through floor box members"** (2017): there are nuts welded inside the frame at the original seat locations (Hendo67); use them or a plate across them. For a through-bolt into a box member, cut an access hole in the bottom rather than crushing the box.
+  - **For this build:** Sprinter-specific, but the Transit passenger van also has threaded seat anchor points; they're the strongest tie points you have.
+- **#125893 "Fixing plywood to 80/20, panel retainers"** (2023): **Graphite Dave** sets ¼″ ply ⅛″ back from the face of the 15-series, on DIY angle brackets with a tapped hole and two button-head screws per panel. Others use S-shaped retainers or flat joining plates.
+
+**Floor and insulation**
+- **#126741 "Opinions on floor insulation"** (2023–24): a soft closed-cell foam (minicell) under the plywood damps road noise (hein); rigid connections make the floor drum. You need solid blocking where cabinets and seats bolt down.
+- **#128027 "Thermal bridge"** (2024): bare ribs show as cold lines, but thermal bridging is small next to the windows; covers and a cab divider matter more.
+  - **For this build:** your window covers (v74) and cab curtain do more than extra rib insulation.
+
+**Bed**
+- **#130381 "Stairs to a platform bed"** (2024–25): a folding step stool beats most built-in ladders; others use a slide-out step under the bed.
+  - **For this build:** the pop-top bed ladder still matters; a folding stool also helps your wife lift your son up.
+- **#50765 "Foam mattress suggestions"** (2016): 4″ HD36 foam from Foam Factory is firm enough; avoid air mattresses with altitude changes.
+- **#77717 "Honeycomb boards for bed slats"** (2019): hollow-core doors are light and strong for bed boards, but knees can crack them; put a closed-cell foam layer under the mattress.
