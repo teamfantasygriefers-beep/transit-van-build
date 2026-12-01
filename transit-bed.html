@@ -922,7 +922,13 @@ function popTop(van,lay,ink,box,T){
     box(g,bw,0.6,0.6,T(0x2a2f33,1),0,top+nh-1,bz1+0.2,false);
     for(let i=0;i<=6;i++)box(g,0.25,nh,0.3,T(0x2a2f33,1),-bw/2+i*bw/6,top+nh/2-1,bz1+0.2,false);
     {const sp=label('Pop-top bed + mesh barrier',2.2,ink);sp.position.set(0,top+nh+3,bz1);g.add(sp)}
-    parts.popBed.info={bw,bl,drop:py-P.cabH,floor:py,top,z1:bz1};g.visible=pt>0.6;
+    /* headroom over the upper bed's front edge with the top raised: mattress top to the cap's underside (#123638) */
+    const capU=rt+lift+0.2,clr=capU-top;
+    if(opts.dims){const lm=new THREE.LineBasicMaterial({color:new THREE.Color(ink),transparent:true,opacity:.8,depthTest:false});
+      const hx=-bw/2+10;g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(hx,top,bz1-2),new THREE.Vector3(hx,capU,bz1-2)]),lm));
+      [top,capU].forEach(y=>g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(hx-1.5,y,bz1-2),new THREE.Vector3(hx+1.5,y,bz1-2)]),lm)));
+      const sp=label('Sit-up room '+fmt(clr),1.8,ink);sp.position.set(hx+6,(top+capU)/2,bz1-2);g.add(sp)}
+    parts.popBed.info={bw,bl,drop:py-P.cabH,floor:py,top,z1:bz1,clr,lift};g.visible=pt>0.6;
     /* folding two-step stool, set open in the aisle just under the upper bed's front edge when the top is up (stowed flat in
        the rear cargo space otherwise): helps lift your son up and doubles as an outside seat (#130381) */
     const sg=new THREE.Group();van.add(sg);parts.stool={g:sg,z:bz1-8,h:16};const stM=T(0xb9c0c6,1,{roughness:.6}),legM=T(0x5b6168,1,{metalness:.5,roughness:.4}),sz=bz1-8;
@@ -2405,6 +2411,7 @@ function report(){
   if(parts.popBed&&opts.pop){const B=parts.popBed.info;
     r.w.push(['note',`Pop-top bed (your setup): your wife and son sleep upstairs, so the model draws an upper bed over the rear of the opening: placeholder panels ${fmt(B.bw)} × ${fmt(B.bl)} at roof level with a 3″ mattress, shown once the top is raised. Send the real size and I'll match it.`]);
     r.w.push(['bad',`Edge guard: the bed's open front edge has nothing to stop your son rolling off, and it's about ${fmt(B.drop)} down to the counter (about ${fmt(B.floor)} to the floor). The model draws a suggested full-width mesh barrier there, ${POPBED.net}″ tall, lashed to the pop-top frame. CPSC's bunk bed rules ask for guardrails on both sides reaching at least 5″ above the mattress and no openings over 3½″, and its 1985 bunk bed warning advises a crib rather than a bed for children under two. For an 18-month-old a taller net with no gap under it does more than a 5″ rail.`]);
+    if(B.clr!=null)r.w.push([B.clr<20?'bad':B.clr<30?'note':'ok',`Headroom upstairs: with the top raised ${fmt(B.lift)}, the model has about ${fmt(B.clr)} from the top of the mattress to the underside of the cap at the bed's front edge (the dimension drawn with the top up). ${B.clr<20?'That is tight even to roll over; ':B.clr<30?"That's room to lie and roll over but not to sit up; ":"That's room to sit up; "}forum owners find you need at least shoulder-width plus a little to roll over, and about a metre (39″) to sit up comfortably (#123638), which matters for your wife sitting up to tend to your son at night. The lift and the bed are placeholders: measure from the bed boards to the cap's inside with your top up, set "Pop top lift" to match, and a thinner mattress buys back headroom if it's short.`]);
     r.w.push(['note',`Sides and gaps: the canvas walls aren't a barrier and they bow out, so check the gap between the mattress and the walls and frame all round, and close anything over 3½″ with a bolster or a mattress cut to fit (CPSC). Keep the clear window panels zipped over the screens where he sleeps.`]);
     r.w.push(['note',`Lift switch: the top's electric lift (on its 30 A fuse) shouldn't be able to move with anyone up there. Put the switch where your son can't reach it, or behind a cover or a key, and don't count on the motor stopping for an arm or leg.`]);
     r.w.push(['note',`Warmth and air upstairs: the canvas is the van's weakest wall, so the earlier advice to sleep with the top down below about 40 °F doesn't fit your family. The heater's ${opts.heat?'outlet at the top of the D-pillar blows':'warm air rises'} toward the upper bed, and its rated 8 kW has the reserve a 2 kW heater lacked with a top up (forum #93383). Use CCV's insulated liners, keep the windows zipped, and put a second CO alarm up in the top near where they sleep, since outside air, and any exhaust drifting from the heater, comes in through the canvas windows.`]);

@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 39, 2026-12-01)
-**Read so far: 684 new threads** across make-up scrapes 1–7 and rounds 9–39 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 40, 2026-12-01)
+**Read so far: 702 new threads** across make-up scrapes 1–7 and rounds 9–40 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -83,7 +83,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 37:** use pure copper wire, not copper-clad aluminum, and ring or Anderson terminals rather than spades on a fridge circuit (#107780). On the Transit the body holes already suit PlusNuts; use a drill stop (#108997). Avoid holes in the body skin for outside lights (#114697). Set a shunt's charged voltage just under absorption, or solar fakes "full" (#110971).
 - **Round 38:** cheap surface-mount breakers nuisance-trip run hot near their rating; use a fuse or a continuous-duty breaker for continuous loads (#116110). Take the inverter's fuse and cable size from its own manual (#66283). Roof bows only hold the skin; never hang a hammock from them (#90741). Never rely on VHB alone for solar panels (#86202).
 - **Round 39:** an upper bunk needs at least room to roll over, and about a metre lets you sit up (#123638). Put a DC-DC charger near the house battery so the long run is on the input (#128927). On a curved fiberglass top, use short corner brackets that each sit on a flat spot (#91537). Don't remove factory under-floor struts (#33136).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 244. The next round goes to forum 5 from page 245 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 248. The next round goes to forum 5 from page 249 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2292,3 +2293,39 @@ Source: forum 5 sorted by views, pages 241–244. Vehicle-specific Sprinter deta
 **Heat and air**
 - **#58905 "Heating type and moisture"** (2017): breathing and any unvented propane add the moisture; vented heaters that bring in outside air dry the van; ventilation is the cure.
 - **#88894 "MaxxAir fan with a cheaper second fan"** (2020): one MaxxAir on exhaust plus a passive inlet works; a 35 cfm fan is far too small to matter; a floor inlet gives a chimney effect.
+
+## Round 40 (2026-12-01, 9:30 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 245–248. Vehicle-specific Sprinter details are marked.
+
+**Batteries and electrical**
+- **#127425 "Two of three lithium batteries dead after 'battery voltage ripple'"** (2023): at 30% charge, a 3,000 W Multiplus boiling water plus an Espar starting tripped two Renogy batteries' BMS; lights flickered first. **elemental:** systems get wonky in the lower half of charge with big loads; wiring size, connections and battery balance all matter.
+  - **For this build:** with one 314 Ah battery and a 220 A BMS, keep big inverter loads (a kettle, a hair dryer) for when the battery is well charged, and don't start them as the heater fires.
+- **#121577 "Renogy charger: cell over-voltage warning"** (2023): a solar controller's lithium preset had a 15.5 V charge limit; 14.0–14.4 V absorption fixed it (marklg: 3.6 V a cell, 14.4 V tops).
+  - **For this build:** set the Rover 30 A to Renogy's own Reserve Mini values, not a generic preset.
+- **#91262 "Jumping the Sprinter from the house bank"** (2020): possible with heavy cables, but a lithium jump pack is far handier (Mr. Bills); or run a starter-battery charger from the inverter for half an hour (borabora).
+  - **For this build:** the Orion XS can push current back to the starting battery, but a jump pack in the van is the quick fix. Added to the backlog for the safety kit.
+- **#79655 "Ground and negative battery connection"** (2019–24): **avanti:** a properly engineered chassis ground point carries more current than any practical wire; **john61ct** prefers full wired returns for high-current loads. Either way, bond the inverter case.
+- **#110358 "12 V thermostat-controlled fan"** (2022): Arctic temperature-controlled PC fans ramp with a probe, run from the D+ line for a DC-DC charger; AC Infinity cabinet fans.
+  - **For this build:** an Arctic-type temperature-controlled fan suits the electrical bay fan (v85).
+
+**Heaters**
+- **#127320 "Noise from diesel heaters"** (2023): four noise sources: intake, exhaust, dosing pump and blower; rubber under the pump mount cuts the clicking; a conical paper-type intake filter is quieter than the stock intake muffler (TrackSprinter).
+  - **For this build:** set the Hcalory's pump side on rubber and try a better intake filter if it's loud by the slider. Added to the backlog.
+- **#72284 "Planar heaters, reviews?"** (2019): Planar (Autoterm) heaters work well and draw under 3 A on low; use a mode that cycles off so pets aren't overheated.
+
+**Bears, water and propane**
+- **#140702 "Refrigerator in bear country"** (2025): **AK_Sprinter** (many seasons in bear country): keep a clean camp, nothing smelly left out, van closed and locked; a fridge inside a hard-sided van is low on the worry list. Rules vary by park; some require hard-sided vehicles.
+  - **For this build:** your pop top is soft-sided when up; check each park's rules, and keep food in the closed van with the top down where they require it.
+- **#44875 "Water when boondocking"** (2016): dump-station water is labeled non-potable for a reason; carbon filters don't remove metals; keep separate potable and non-potable jugs (Midwestdrifter).
+- **#124899 "Routing propane lines"** (2023): run high-pressure lines outside under the van where they can be inspected; **gltrimble** replaced three braided high-pressure hoses in 5 years as the rubber inside hardened; OrioN's lasted 15 years.
+
+**Interior and insulation**
+- **#93397 "Thinsulate SM600L doubled up?"** (2020–22): owners doubled Thinsulate in doors, the slider, wall cavities and the cab roof, and stuffed B-pillars; it lofts back after settling.
+- **#122570 "¼″ ply ceiling under the headliner"** (2023–25): ¼″ ply is too thick for factory headliner clips; longer clips from clipsandfasteners.com, or strap tabs.
+- **#127821 "Wall panel to factory headliner transition"** (2024–25): the headliner clips allow only about ¼″ between panel and sidewall; notch panels around the clips and stop the foam where the headliner starts (asimba2).
+- **#98896 "Hehr bunk window install"** (2021–22): set bunk windows parallel to the slider track, not the sloping upper body line.
+  - **For this build:** Sprinter body lines; the CCV cap's windows cover this.
+- **#63397 "Paint protection for the roof"** (2018): white elastomeric RV roof coating under a rack held up 2+ years and helped seal a fan mount.
+- **#19385 "Cabinet fastening questions"** (2012): build cabinets to hold together in a crash, not just their backs to the wall; adhesive plus screws; through-bolted L-track.
+- **#128716 "Common L-track floor locations"** (2024): one owner's longitudinal floor tracks are 7.5″ from the sill, 41.5″ apart.
+- **#19455 "Filling empty seat mounts"** (2012): leave the receivers as tie-down points, or fill with ply shaped to them.
