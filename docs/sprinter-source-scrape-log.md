@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 25, 2026-11-30)
-**Read so far: 432 new threads** across make-up scrapes 1–7 and rounds 9–25 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 26, 2026-11-30)
+**Read so far: 450 new threads** across make-up scrapes 1–7 and rounds 9–26 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -69,7 +69,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 23:** Renogy-type LiFePO4 batteries with prismatic cells are best mounted upright; never upside down, and check the maker before mounting one on its side (#117411), which matters for the Reserve Mini in the electrical bay. Keep cabin lights off the factory (starting-battery) circuit (#121010). A passenger van with lots of glass and no covers wants a bigger heater; with good covers a 2 kW keeps a 144 warm to about 0 °F (#143498). Two smallish kids can sleep on a removable platform over the cab seats (#77971).
 - **Round 24:** for a child seat, use a factory-engineered seat and belt as one unit (a Transit 31″ or 36″ double on ½″ bolts through the floor rails with ¼″ backing plates under the floor, per gltrimble), not a belt retrofitted into a homemade bench; FMVSS asks 3,000 lbf per lap-belt anchor (#140013). The Orion XS 50 is about 98.5% efficient and barely warms, but give it some airflow (#140183). A MaxxFan must be fully open or fully closed while driving, or its gearbox breaks (#99453).
 - **Round 25:** a hot spot at a fuse or lug under load is almost always oxidation or a poor crimp; one owner's "low battery" beeps came from a corroded fuse face (#124007). Use the battery monitor's temperature relay or a thermostat-driven Victron BatteryProtect to stop charging below freezing if a battery has no built-in cutoff (#61672); your self-heating Renogy has its own. A rigid panel on a fiberglass top can make the roof drum at highway speed; foam pads between panel and roof fix it (#113381), worth knowing for the CCV cap.
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 172. The next round goes to forum 5 from page 173, then tag pages.
+- **Round 26:** condensation drips from the cab headliner and dome light on cold nights with two people breathing and a heater running; insulate above the headliner, seal its edges, and keep air moving (#91875). Lights that flicker when a heater starts point to a shared, undersized wire, not the lights (#107104). Pick lights by task and put switches where you'll be lying or standing (#63619). A Transit 31″ double from a parts seller is about $220–250 and leaves more aisle than the 36″ (#91452).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 180. The next round goes to forum 5 from page 181, then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1764,3 +1765,41 @@ Source: forum 5 sorted by views, pages 165–172. Vehicle-specific Sprinter deta
 - **#130701 "Pictures of your water tank enclosure"** (2024–26): **blutow** put a 46 gal tank in his galley base, keeping weight centered rather than over the rear axle; **Twindaddy** found PEX leaked in his setup and moved to residential push connectors with a service loop.
 - **#69221 "Wiring a thermostat to a Planar heater"** (2018–19): Planar's CP-031 control panel works as a thermostat if set to use its own temperature sensor rather than the heater's inlet sensor.
   - **For this build:** your Hcalory remote is also the thermostat; keep it where you sleep, not by the duct outlet.
+
+## Round 26 (2026-11-30, 9:55 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 173–180. Vehicle-specific Sprinter details are marked.
+
+**Condensation, insulation and covers**
+- **#91875 "Water condensation drips, how to prevent?"** (2020): at −2 °C outside and 23 °C inside with a D2 running all night and two sleepers, water dripped from the cab dome light. **sprint2freedom:** Thinsulate above the headliner, a Low-E sheet tucked so drips drain down the A-pillars, conformal coating on the overhead console's (and a MaxxFan's) circuit boards, and limit air exchange behind the headliner. **borabora:** every bit of moisture you add has to leave the van, so ventilate.
+  - **For this build:** three sleepers in the van and the heater blowing in; run the cap fan on low at night and seal the cab headliner's edges if it drips. Coat the MaxxFan board when you install it.
+- **#119496 "What's wrong with foam board insulation?"** (2023): XPS on floors and Thinsulate on walls; PE packing foam is only about R3–4; **scurvydog** stuck Thinsulate up with 3M double-sided film tape rather than spray glue.
+- **#136778 "DIY pop-up roof tent from a fiberglass van roof?"** (2024): **Midwestdrifter:** a DIY pop top is very hard (hinge geometry, a stiff perimeter that seals against water and dust); a Vanagon top grafted onto a Sprinter is the known DIY case.
+  - **For this build:** a reason to keep CCV's seals and struts maintained rather than modify the top.
+- **#42050 "Filling in seat floor brackets on a passenger 144"** (2015): plywood strips or a flat floor over the seat-track slots stop tripping.
+  - **For this build:** Sprinter-specific tracks; your Transit's seat-mount points stay in use for the anchors.
+
+**Lighting and the fan**
+- **#63619 "How many ceiling lights?"** (2018): **Graphite Dave** had too many pucks in his Sprinter; in the Transit he put lights only where needed (rear doors, counter, shower, strips under cabinets) and switches where he'd be standing or lying. **sprint2freedom:** about three switch zones; **glasseye:** task lights over flood lights.
+  - **For this build:** matches the model's zones (counter strips, ceiling strips, reading lights).
+- **#107104 "Flickering ceiling lights"** (2022): LED lights flickered when the heater started; the cause is voltage drop on shared wiring. **marklg:** wire the heater straight to the battery with big enough cable; ferrites help only with noise.
+- **#112722 "MaxxAir fan stopped working above 30%"** (2022–24): after 2 years the fan shut off above 30% with 14 flashes; cleaning carbon from the motor's commutator fixed it (about 2.5 A at 100%).
+- **#85828 "Odd MaxxAir Deluxe airflow"** (2020): with the interior garnish fitted under a low ceiling, intake air spreads along the ceiling instead of down; on a cap fan, exhaust mode is what you'll use most.
+- **#48223 "Wiring up the fan"** (2016): temporary fan power from a dome-light circuit can blow its fuse; run it from a proper fused circuit.
+  - **For this build:** your pre-run fan wire and its own fuse are the right way.
+
+**Electrical**
+- **#101063 "Lithium battery charge in cold?"** (2021): pad heaters on thermostats or batteries with internal heaters (Lithionics); you can discharge below freezing, just not charge.
+  - **For this build:** the self-heating Renogy covers it.
+- **#106569 "House battery or a portable power station?"** (2022): a built-in system with a DC-DC charger (or an Orion-Tr feeding a Bluetti) both work; size by measured use.
+- **#84496 "More power or a better fridge?"** (2020): **marklg:** measure amp-hours over a day with the battery monitor before buying more; an efficient fridge can beat more solar.
+- **#116372 "Wiring a battery bank safely"** (2023): parallel batteries need equal-length cross connections; one class T fuse protects the run to the switch; be skeptical of YouTube wiring diagrams.
+- **#97389 "Rack / solar panel fairing"** (2021–22): a fairing ahead of a roof panel reduces wind noise and lift; **autostaretx** uses a cross-bar as a wind break.
+
+**Water, heaters and seating**
+- **#125470 "Shurflo accumulator tank"** (2023): an accumulator teed in anywhere on the pressure side ended years of pump chatter; **AllanB:** it slows cycling rather than stopping it.
+  - **For this build:** the optional accumulator in the pump bay (v51) is worth fitting.
+- **#78619 "Hacks for LCI 5 gallon water jerry cans"** (2019): food-grade O-rings in the caps stop seeping on slopes and rough roads.
+  - **For this build:** worth checking on your 11 gal jug's cap and the dip-tube fitting.
+- **#93850 "Diesel heater location?"** (2021): behind the driver's seat is a common installer spot, close to the tank with short lines; **sparkplug:** 2 kW is plenty in a well-insulated van.
+  - **For this build:** not needed with your outside heater.
+- **#91452 "Finding a 2-person bench seat"** (2020–21): FMVSS-certified seat kits exist (JMG Systems); Transit doubles sell for about $220–250, and the 31″ leaves more aisle than the 36″.
