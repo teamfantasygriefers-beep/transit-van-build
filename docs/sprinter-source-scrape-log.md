@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 22, 2026-11-30)
-**Read so far: 378 new threads** across make-up scrapes 1–7 and rounds 9–22 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 23, 2026-11-30)
+**Read so far: 396 new threads** across make-up scrapes 1–7 and rounds 9–23 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -66,7 +66,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 20:** on an 80/20 bed frame, use gusseted (4-hole) corner brackets where people climb in, because plain L-brackets loosen there over time (#110902). Leaving an inverter on overnight with no load cost Graphite Dave 7% of a 255 Ah battery; switch it off when not in use (#37613). Bare metal on the rear doors and window frames leaks heat; curtains and window covers make a big difference (#13642). Insulation everywhere beats extra-thick insulation in a few places, and shiny barriers do little without an air gap (#120415). Passenger-van owners with small kids like all the glass and found it fine to 15–20 °F with covers (#74815).
 - **Round 21:** for shore power, a small standalone LiFePO4 charger is enough (a 10 A AC charger puts back about 100 Ah an hour at 12 V, per SSTraveler); old RV converters won't fully charge lithium (#137893, #108386). Strap a fridge down at four corners with turnbuckles to eyebolts through the frame (#56574). Through-bolts get fender washers or backing plates under the floor, and stainless resists road salt (#69459, #97754). Factory dome lights are switched on the ground side, so add-on lights wired to them need that in mind (#57842).
 - **Round 22:** a Transit owner with child seats put a Transit double seat in his conversion with the belt retractors on the aisle side so the buckles are easy to reach (#116292); keep your son on the factory bench and check the buckle side is reachable with the car seat in. Reflectix with a sealed air gap behind it traps moisture; don't build one (#63579). Fixed slider glass is preferable to a venting window, since slamming the slider pounds vent mechanisms (#85441).
-- **Unread leads:** forum 5 by views is read through page 148. Write-Ups (forum 119) are read through page 48 for the relevant titles; about 160 build threads there are unread. The next round goes to Write-Ups from page 49, then forum 5 from page 149.
+- **Round 23:** Renogy-type LiFePO4 batteries with prismatic cells are best mounted upright; never upside down, and check the maker before mounting one on its side (#117411), which matters for the Reserve Mini in the electrical bay. Keep cabin lights off the factory (starting-battery) circuit (#121010). A passenger van with lots of glass and no covers wants a bigger heater; with good covers a 2 kW keeps a 144 warm to about 0 °F (#143498). Two smallish kids can sleep on a removable platform over the cab seats (#77971).
+- **Unread leads:** Write-Ups (forum 119) are finished: the list ends at page 51 and every relevant title is read. Forum 5 by views is read through page 156. The next round goes to forum 5 from page 157, then tag pages ("heater", "electrical", "insulation", "pop top", "ventilation", "kids").
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1647,3 +1648,40 @@ Source: Write-Ups (forum 119) sorted by views, pages 41–48 (160 build threads 
   - **For this build:** Sprinter-specific shapes; your jug system doesn't need one.
 - **#149510 "Mopeka tank monitors"** (Nov 2026): Mopeka's ultrasonic sensors were less accurate on water tanks than Wema/KUS; they come from propane gauging. **marklg:** foil-backed insulation near SeeLevel sensors throws them off.
   - **For this build:** a Mopeka sensor stuck under your 20 lb propane cylinder is what it's made for: a phone gauge of how much is left for the Roam stove.
+
+## Round 23 (2026-11-30, 7:20 PM PT): 18 threads
+Source: the last Write-Ups pages (forum 119, pages 49–51, where the list ends) and forum 5 by views, pages 149–156. Vehicle-specific Sprinter details are marked.
+
+**Battery, charging and electrical**
+- **#117411 "Installing Renogy LiFePO4 battery vertically"** (2023): **autostaretx:** the old rule is any position but upside down. **blutow and elemental:** most of these batteries use prismatic cells with vents on top, and cell makers restrict orientation, so prefer upright and check with the battery maker. **borabora:** Renogy doesn't build its own cells, so press them for the cell maker's guidance; Battle Born's "any orientation" applies to its cylindrical cells only.
+  - **For this build:** the model already flags that Renogy doesn't say which face is up on the Reserve Mini. Stand it upright (terminals up) unless Renogy's manual says otherwise.
+- **#70051 "Best battery charger for occasional shore power"** (2018–19): a 30–40 A bench charger with a lithium mode is the simple answer if you rarely plug in; skip a big inverter/charger.
+- **#87990 "Add 2nd alternator"** (2020): **gltrimble:** a Nations 280 A second alternator pushes 80–100 A into 420 Ah of lithium.
+  - **For this build:** Sprinter-specific bracket and kit; your Transit's CCP2 plus a 50 A DC-DC (model v73) covers it, and Ford offers its own dual-alternator option if you ever want more.
+- **#121010 "Tapping into factory ceiling LED lighting"** (2023–24): the factory headliner lights run off the starting battery and come on with the doors; keep camp lighting on the house battery. **hippy:** extend the factory lights to useful spots and keep them for "lights on when I unlock".
+  - **For this build:** matches the lighting note: move your lights to the house fuse block once the Renogy is in.
+- **#41414 "12 V LED recessed lighting help"** (2015): warm 2.5 W LED pucks from Sailor Sam's; push-lens LEDs that switch at the fixture save wiring.
+- **#111315 "Battery bank cooling fan with thermostat"** (2022): **blutow:** LFP batteries make little heat; an inverter/charger running hard makes more; venting a bay to outside just pulls hot air in elsewhere.
+  - **For this build:** the fridge bay fan (v71) is the one that matters; the battery bay's vent slots are enough.
+
+**Heat, insulation and windows**
+- **#143498 "Sizing diesel air heater"** (2025): a 144 passenger van with windows all round and no covers. **Wrinkledpants:** their D2 nears 20,000 hours full-time in Tahoe; with XPLR 4-season covers they hold temperature to 0 to −10 °F, without covers it runs medium to high in the teens. **borabora:** two 2 kW heaters give redundancy in real cold.
+  - **For this build:** your outside 8 kW-rated heater has plenty of reserve; window covers (model v74) are what make the glass livable.
+- **#44922 "Insulating rear wheel wells"** (2016): **hein:** bedliner spray on the outside of the wells, Thinsulate wrapped inside.
+- **#135002 "Family adventure van build"** (2024): butyl and Thinsulate behind the window trim rings.
+- **#77514 "Squeak prevention for wood on van walls"** (2019): 2 mm foam underlayment glued with 3M 90 wherever wood or metal can move; neoprene foam tape; or bond with Sikaflex or VHB.
+
+**Ventilation**
+- **#96528 "Fan that sits flush with the roof"** (2021): low vents and fans (Ventline 3¼″, Flettner slimline, G&C LeMans) for under solar panels.
+- **#63548 "Forward-mounted MaxxAir fan"** (2018–23): **hein:** fans at the most forward roof position aren't noticeably noisier from wind, and an insulated vent cover cuts the noise further.
+  - **For this build:** your fan goes in the CCV cap's front, which the model already shows; the cap isn't a Sprinter roof, so the rib positions don't apply.
+- **#149696 "Aftermarket replacement PCBs for MaxxFan"** (Nov 2026): a 10-year-old MaxxFan board died from moisture; Maxxair's replacement board is priced near a new fan; an open-source replacement controller ("Minuet") is in the works.
+
+**Seating, kids and mounting**
+- **#77971 "Bunk bed over cab/crew seat"** (2019): a removable plywood platform across the front seats (on magnet-held 2×4 legs) for small kids, about 63″ between the door armrests in an Express.
+  - **For this build:** another option for your son later, but the pop-top bed is the plan for now.
+- **#143352 "Limitless or Alpine Van Works double bench swivel?"** (2025–Nov 2026): swivel bench bases flex some under a tall seat back; Alpine's $2,000 base is sturdier.
+  - **For this build:** keep the factory bench fixed; a swivel would complicate the car seat.
+- **#105983 "Number of PlusNuts per bed rail"** (2022–23): owners use about 10 × ¼-20 PlusNuts per rail with extra at the ends, or 3 × M6 rivnuts at each of 4 mount points; **autostaretx:** think about point loads like knees climbing in.
+- **#149561 "Tactic Engineering magnetic mounts"** (Nov 2026): 123 lb-pull magnets hold traction boards and a 2 gal water can (about 19 lb) on the rear panels with no paint damage after 3 years.
+- **#71907 "Digital temperature controller in a compressor fridge"** (2018): a link to a build page; nothing to add.
