@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 41, 2026-12-01)
-**Read so far: 720 new threads** across make-up scrapes 1–7 and rounds 9–41 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 42, 2026-12-01)
+**Read so far: 738 new threads** across make-up scrapes 1–7 and rounds 9–42 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -85,7 +85,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 39:** an upper bunk needs at least room to roll over, and about a metre lets you sit up (#123638). Put a DC-DC charger near the house battery so the long run is on the input (#128927). On a curved fiberglass top, use short corner brackets that each sit on a flat spot (#91537). Don't remove factory under-floor struts (#33136).
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 252. The next round goes to forum 5 from page 253 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 256. The next round goes to forum 5 from page 257 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2365,3 +2366,37 @@ Source: forum 5 sorted by views, pages 249–252. Vehicle-specific Sprinter deta
 - **#43524 "Fill between floor ribs?"** (2015): foam strips in the deep channels are cheap and add a little; with ½″ ply over foam, filling isn't needed for support.
 - **#95555 "Foam insulation for the floor"** (2021): graphite polystyrene (GPS) runs 10–33 psi; pick the higher-rated board where rib tops concentrate the load (RVBarry).
 - **#57814 "Interior window coverings"** (2017–18): magnetic insulated covers (Ripplewear, Strawfoot); radiant-barrier fabric for summer.
+
+## Round 42 (2026-12-01, 11:05 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 253–256. Vehicle-specific Sprinter details are marked.
+
+**Safety**
+- **#147775 "Bet it wasn't a battery fire"** (June 2026): an RV explosion started a 30-acre wildfire in Arizona. **filmcan99** (wildfire work): propane tanks in fires usually vent violently through their relief valve rather than explode; **ironhydroxide:** they can still BLEVE if heat weakens the tank faster than the valve vents. **MyOtherCar** lists the NFPA 1192 tank features: UL 132 relief valve, excess-flow vapor valve, 80% stop-fill, two-stage regulator.
+  - **For this build:** another reason to keep the cylinder outside or in a properly vented locker (still your choice).
+- **#69077 "Panel-mount outlet safety"** (2018): 120 V can kill hand-to-hand where a 12 V fault just pops a fuse; GFCI-protect inverter outlets, support every splice, and use a box where there's anything combustible behind.
+  - **For this build:** any 120 V outlet off the 2,000 W inverter goes on GFCI with proper boxes.
+- **#60484 "Battery voltage climbing?!"** (2017): a battery monitor showing 16 V and a gurgling AGM with no charger on; AGMs inside want a vented box; a monitor's relay driving a latching relay can disconnect on high or low voltage.
+- **#101639 "Chassis grounding for shore power"** (2021–24): bond only the green ground wire to the body; never bond neutral anywhere but the source; test campground pedestals with a plug-in tester (autostaretx).
+
+**Heaters**
+- **#115052 "Espar D2 blower stalled"** (2022): a blower stiffened in the cold, then the heater coked up; cleaning, resetting the blower-wheel gap and chasing overheat codes followed. Debris in the intake was a suspect.
+- **#79484 "Air heater options and maintenance"** (2019): yearly maintenance on an Espar is mostly a $7 glow-pin screen (a slotted 12 mm deep socket helps); site the heater where you can reach it.
+  - **For this build:** your outside Hcalory is easy to reach; keep its intake clear of leaves and bugs.
+
+**Water**
+- **#132603 "City water option"** (2024–25): a city-water inlet with a check valve lets you run off a hose at full hookups and back-flush sediment out of a tank; one owner never used his in 3 years.
+  - **For this build:** with a jug, not relevant; the wash-up pump covers you.
+
+**Beds, cabinets and finishes**
+- **#142077 "Lippert / Project 2000 bed lift"** (2025): electric lift beds on webbing straps let a bed stay made and rise out of the way; designing around one takes much more work than a fixed bed; Alibaba copies exist.
+- **#106208 "Wall-mounted linear actuators for a bed lift"** (2022): van walls aren't vertical, so square the structure to the floor and mount actuators to a frame, not straight to the curved wall; 80/20 slots with HDPE slides act as guides.
+- **#126664 "Retractable bed"** (2023–25): a bed's sweep space can't hold storage, which pushed cabinets forward and made one van feel claustrophobic.
+  - **For this build:** your slide + flip bed sweeps only the aisle, which is part of why it works.
+- **#53973 "Cabinet hinges and struts"** (2017): **VeloVan** (Blum employee, cabinetmaking teacher): Blum Aventos HK-XS lift arms with soft-close hinges for overhead doors; plan cabinets around frameless hinges (Midwestdrifter).
+- **#106537 "Paperstone countertop?"** (2022): Paperstone/Richlite is very tough and workable like hardwood but heavy; Corian is another option.
+- **#98611 "Cheap plywood for walls and ceilings"** (2021): Lowe's RevolutionPly is light and cheap but its veneer tears out; score cuts and don't power-sand.
+- **#34824 "Gap between panel and window"** (2014): template the window return in poster board, cut it from door skin, and glue it, then cover.
+- **#27160 "Weatherproof flooring"** (2013): horse-stall mats float on a layer of old carpet underlay for sound; a removable washable liner over them for wet gear; welded hospital-style vinyl runs up the walls.
+- **#127557 "Magnum vs Victron Multiplus"** (2023–24): an air conditioner that resets an inverter usually needs a soft-start (Micro-Air EasyStart), and the cables may be undersized; 4/0 suits a 2–3 kW unit.
+- **#37115 "Fuse panel for a DIY'er"** (2014): don't overload a fuse block's feed cable just because it has many slots; size the feed and its fuse for the total.
+- **#31242 "Dash removal to insulate?"** (2014): not worth it; slide sound deadener under the factory firewall blanket from inside.
