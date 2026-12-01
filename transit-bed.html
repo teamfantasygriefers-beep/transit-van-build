@@ -1305,11 +1305,17 @@ function lighting(c,ink){
       for(let i=0;i<3;i++)pt(x,roofY-3,zr+(i+0.5)*(zf-zr)/3,0.9,90)});}
   else[(lay.zD+lay.zF)/2-20,(lay.zD+lay.zF)/2+25].forEach(z=>{const ms=new THREE.Mesh(new THREE.CylinderGeometry(2.6,2.6,0.5,24),led);ms.position.set(0,roofY-0.5,z);g.add(ms);pt(0,roofY-3,z,1.2,90)});
   /* reading lights at each wall end of the crosswise bed, switched separately (#11782) */
-  const reads=[];
+  const reads=[],usb=[];
   [-1,1].forEach(sg=>{const x=sg*wallX,y=H+11,z=0;box(g,0.8,2.2,2.2,bodyM,x,y,z,false);
     const sh=new THREE.Mesh(new THREE.CylinderGeometry(0.9,1.3,1.6,16),bodyM);sh.position.set(x-sg*1.4,y-0.3,z);sh.rotation.z=sg*0.9;g.add(sh);
     const lens=new THREE.Mesh(new THREE.CircleGeometry(1.1,16),led);lens.position.set(x-sg*1.95,y-0.9,z);lens.rotation.set(-Math.PI/2,0,sg*0.9);g.add(lens);
-    pt(x-sg*3,y-2,z,LIGHT.read*2.4,40);reads.push(sg<0?'passenger':'driver')});
+    pt(x-sg*3,y-2,z,LIGHT.read*2.4,40);reads.push(sg<0?'passenger':'driver');
+    /* a panel-mount 60 W USB-C PD outlet (with a USB-A port) under each reading light, so phones and laptops charge from 12 V
+       without the inverter (#102774, #93106) */
+    const ux=x-sg*0.25,uy=H+5.5,uz=z+3.2;box(g,0.5,2.4,1.6,bodyM,ux,uy,uz,false);
+    [0.45,-0.45].forEach((dy,i)=>box(g,0.12,0.28,i?0.62:0.5,new THREE.MeshStandardMaterial({color:i?0x2f6fb0:0x0b0c0d,roughness:.4}),ux-sg*0.27,uy+dy,uz,false));
+    usb.push({x:ux,y:uy,z:uz})});
+  parts.usb=usb;
   /* clip-on reading light at the rear end of the pop-top bed */
   if(parts.popBed&&parts.popBed.info){const B=parts.popBed.info,z0=B.z1-B.bl,x=B.bw/2-4,y=B.top+6,z=z0+1;
     box(parts.popBed,2,2,1,bodyM,x,y,z,false);const lens=new THREE.Mesh(new THREE.CircleGeometry(0.8,16),led);lens.position.set(x,y,z+0.55);parts.popBed.add(lens);
@@ -2363,6 +2369,7 @@ function report(){
     r.cuts.push(['Slider insect screen, magnetic centre seam',1,`about ${fmt(S.w+1)} × ${fmt(S.h+1)}`],...(parts.frontScreens?[['Magnetic front door window screens (pair)',1,'fit the Transit front doors']]:[]));}
   if(parts.lightInfo){const I=parts.lightInfo,ft=I.strip/12,amps=ft*0.18+I.reads.length*0.25+(I.runs.length>2?0:0.6);
     r.w.push(['note',`Lighting (turn on Night lighting to see it): warm-white (2700–3000 K) LED strip in the bottom slot of each counter's aisle-side face rail, carried on ⅛ × ¾″ flat bar slid in from the end (Graphite Dave, #52328), lights the aisle and the floor without glare in your eyes from the bed; ${I.runs.length>2?'two more strips run along both edges of the pop-top opening for the ceiling':'two ceiling pucks light the middle'}. A separately switched reading light at each end of the crosswise bed${I.reads.includes('pop top')?' and a clip-on one at the rear of the pop-top bed':''} lets one person read while the others sleep (#11782). Put the strips on two dimmable zones (counters, ceiling). About ${fmt(ft*12)} of strip in all, roughly ${amps.toFixed(1)} A at full brightness for everything, so your existing 10 A light fuse covers it. Give each dimmer its own ground wire back to the negative bus, or PWM-dimmed LEDs can flicker (#71151). The lights run from the van's starting battery today; move them to the house fuse block when the Renogy goes in, so a night of reading can't leave you unable to start the van (#92853). A dim amber or red light by the slider step helps you check on your son at night without waking him.`]);
+    if(parts.usb&&parts.usb.length)r.w.push(['note',`USB-C at the bed (drawn): a panel-mount 12 V USB-C PD outlet (60 W, with a USB-A port) under each reading light, on its own 10 A fuse from the house fuse block. Phones, tablets and most laptops charge straight from 12 V this way, so the 2,000 W inverter can stay off overnight; left on with no load, an inverter can use several percent of the battery by morning (#37613). Buy a 12–24 V industrial or marine unit rated for 60 W at 12 V (some only reach 60 W on 24 V input), and check its screw terminals take your wire (#102774); swappable 12 V sockets with good USB-C plugs are the upgradeable alternative (#93106).`]),r.cuts.push(['12 V USB-C PD outlet, 60 W, panel mount',parts.usb.length,'one under each reading light'],['Fuse and 14 AWG pair for the USB outlets',1,'10 A, from the house fuse block']);
     r.cuts.push(['Warm-white 12 V LED strip (2700–3000 K), aluminium channel or flat-bar carrier',1,`about ${Math.ceil(ft)} ft`],['12 V LED reading lights, individually switched',I.reads.length,'accessory'],['12 V PWM dimmers (counter and ceiling zones)',2,'accessory'],['⅛ × ¾″ aluminium flat bar for the strips in the 1515 slot',I.runs.filter(x=>x<80).length,'cut to the strip runs'])}
   if(opts.heat&&parts.heat){const HB=HEATER,fb=opts.elec&&parts.scc==='cubby';
     r.w.push(['ok',`Heater (your setup): the ${HB.name} sits on the ground outside when you're parked. Its ${fmt(HB.duct)} (90 mm) duct goes in at the bottom of the passenger-side D-pillar and runs up inside the pillar, behind the van's inner sheet metal, to an outlet at the top, so it doesn't touch the fridge bay or the cubby beside it (the model draws the hidden run see-through). Nothing burns inside, no fuel is stored inside and there are no holes in the floor, which sidesteps most of the install problems on the forum (base gaskets, exhaust joints, fuel lines). It's drawn about ${HB.l} × ${HB.w} × ${HB.h}″ with its ${HB.tankL} L tank; Hcalory doesn't publish the size, so measure yours if it matters.`]);

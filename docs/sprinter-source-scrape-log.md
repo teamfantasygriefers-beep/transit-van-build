@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 34, 2026-12-01)
-**Read so far: 594 new threads** across make-up scrapes 1–7 and rounds 9–34 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 35, 2026-12-01)
+**Read so far: 612 new threads** across make-up scrapes 1–7 and rounds 9–35 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -78,7 +78,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 32:** use a potable-rated flexible hose at the pump; cheap clear vinyl makes water taste of plastic (#90823). Size a breaker about 25% over the load: 70–80 A at CCP2 for the Orion XS (#97553). Minicell under ¾″ ply makes a silent floor where slat lattices creak (#82499). Check every load's polarity before connecting a LiFePO4 battery (#86427).
 - **Round 33:** a cable with a battery at each end needs a fuse at both ends (#141880). Zinc-rich cold galvanizing on drilled hole edges stops rust where paint won't hold (#125915). A self-heating battery's heater bypasses the shunt, so winter state of charge reads high (#107452). Magnetic outside screens on the front door windows pair with a slider screen for bug-free cross-flow (#126606).
 - **Round 34:** ferrules may not fit the Orion's terminals; ring-cut and twist fine-strand cable instead (#127102). Bonded aluminum pads (Click Bond epoxy) hold a solar panel on a fiberglass top without holes (#115844). The van's metal is the only vapor barrier; never add another (#62107). A rear-door vent pulls in dust and fumes while driving (#47508).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 224. The next round goes to forum 5 from page 225 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Round 35:** an open slider can roll shut on a 5° slope at a touch, a crush risk with a toddler; strap or stop it (#6815). Battery amp-hours set run time, but its continuous current sets what inverter it can run, and a cold inverter switched on can trip a BMS (#114001). One fuse sized to the wire protects a run; a second adds nothing (#98728). A $20 12 V seat-heater pad works as a bed warmer at about 100 W (#97620).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 228. The next round goes to forum 5 from page 229 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2115,3 +2116,37 @@ Source: forum 5 sorted by views, pages 221–224. Vehicle-specific Sprinter deta
   - **For this build:** check the headroom over the pop-top bed with the top up when you measure it.
 - **#52937 "4-person sleeping with half-height bunks"** (2017): a UK family van with stacked half-height berths for two small children.
 - **#82369 "Espar D2 blower motor at 3,551 hours"** (2020): brushed blower motors last about 2,000–3,500 hours (fault 31); the newer S2 has a brushless motor rated about 5,000.
+
+## Round 35 (2026-12-01, 5:25 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 225–228. Vehicle-specific Sprinter details are marked.
+
+**Sliding door and kids**
+- **#6815 "Keeping the slider open with a stop"** (2009): the open slider holds on mild slopes, but **BaywoodBill:** on even a 5° incline it can close with the gentlest touch; the OP worried about crushing a small child or dog. **OrioN** fitted the factory two-stage hold-open; others clip a strap to hold it.
+  - **For this build:** Sprinter-specific hardware, but the risk applies to any slider with a toddler about. Check how firmly your Transit's slider holds open on a slope, and add a strap or stop. Added to the backlog.
+
+**Electrical**
+- **#112105 "Renogy DC-DC draining the battery?"** (2022–24): a warning to leave the engine running turned out to be a loose battery terminal. **marklg:** a DC-DC with an enable signal shouldn't draw when the engine is off; some owners add a switch anyway. A DC clamp meter finds these faults fast (autostaretx, blutow).
+- **#114001 "Voltage drop when turning on the inverter"** (2022): the cause was a loose chassis ground, not the battery. **blutow:** amp-hours set how long a battery lasts; its continuous current rating sets the inverter it can run. Switching power onto a "cold" inverter can look like a short to a BMS.
+  - **For this build:** leave the inverter's DC switch on and use its own on/off, or use a pre-charge, so the Reserve Mini's BMS doesn't trip.
+- **#98728 "Electrical system fine tune"** (2021–24): **Midwestdrifter:** one fuse sized for the wire protects the whole run; a second fuse of the same rating downstream adds nothing but a failure point. Battle Born batteries are now old tech next to cheaper heated LiFePO4 with built-in monitoring.
+- **#76636 "Alternatives to Victron battery monitors"** (2019): cheap shunt monitors can miss charge current if wired or powered wrongly; check that they count both directions.
+- **#64125 "Charging house batteries off the alternator"** (2018): an alternator's rating isn't what it delivers; a DC-DC charger sets the current.
+- **#43224 "3rd draft electrical diagram"** (2015): size the charge path generously, and a DC-DC laptop supply beats an inverter for laptops (calbiker).
+- **#140403 "Van conversion electrical system"** (2025): an inverter feeding a plug-in charger from the van's battery made the fridge misbehave from fluctuating voltage; a proper DC-DC charger avoids that.
+- **#46407 "Charging off shore power"** (2016): a fan at 2 A for 10 hours plus lights is about 25 Ah a day.
+- **#97620 "Queen-size 12 V heated mattress pad"** (2021): **Graphite Dave:** two $95 ElectroWarmth pads failed; a $20 12 V rear-seat heating pad works for one person; one owner measured about 100 W steady (≈8 A, so ~60 Ah a night if left on).
+  - **For this build:** a 12 V pad on low for your bed is affordable on the 314 Ah battery; for your son upstairs, check the maker's guidance on children first.
+
+**Water and fridge**
+- **#124485 "Plastic tank vs brass fitting"** (2023): **Midwestdrifter:** brass into a plastic tank is fine cold and low-pressure with gel sealant, not too much tape, and no overtightening; support long fittings so they don't lever the boss. **sprint2freedom** switched to a plastic adapter after the threads started to deform.
+  - **For this build:** applies to the jug's dip-tube cap; don't overtighten brass into the jug.
+- **#30805 "Closeable fridge venting"** (2014): a compressor fridge needs no outside vent (d_bertko); a closable floor vent plus a roof fan works for the van (Graphite Dave).
+
+**Body, noise and trim**
+- **#98989 "Factory roof rail"** (2021): factory rails seal with their own compression strip; don't add sealant (OrioN); add jam nuts inside if the nuts sit crooked.
+- **#98100 "Sound damping on the floor"** (2021): **glasseye:** the floor matters more than anything else for noise; **CJPJ:** most sound comes through small gaps in the insulation.
+- **#48929 "Interior window trim"** (2016–21): expanded PVC (Celtec) heat-forms into window trim rings and resists UV (hein).
+- **#32567 "Slider-side galley drawbacks"** (2014): it works well; round the forward counter corner for traffic flow, and keep upper cabinets out of the doorway.
+  - **For this build:** your slide-out counter is on the slider side; the model's counter corners are square, worth easing at the doorway end.
+- **#103915 "Three-way propane splitter"** (2021): **3Play:** propane locker vented at top and bottom, with the outside vent baffled so driving pulls air out rather than ramming it in; propane sinks, so put an LP alarm low.
+- **#37891 "Shorten exhaust"** (2015): an exhaust turned down about 2 ft past the muffler (allowed by the upfitter guide); a chrome tip rusted fast.
