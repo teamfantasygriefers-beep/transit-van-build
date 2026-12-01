@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 26, 2026-11-30)
-**Read so far: 450 new threads** across make-up scrapes 1–7 and rounds 9–26 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 27, 2026-11-30)
+**Read so far: 468 new threads** across make-up scrapes 1–7 and rounds 9–27 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -70,7 +70,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 24:** for a child seat, use a factory-engineered seat and belt as one unit (a Transit 31″ or 36″ double on ½″ bolts through the floor rails with ¼″ backing plates under the floor, per gltrimble), not a belt retrofitted into a homemade bench; FMVSS asks 3,000 lbf per lap-belt anchor (#140013). The Orion XS 50 is about 98.5% efficient and barely warms, but give it some airflow (#140183). A MaxxFan must be fully open or fully closed while driving, or its gearbox breaks (#99453).
 - **Round 25:** a hot spot at a fuse or lug under load is almost always oxidation or a poor crimp; one owner's "low battery" beeps came from a corroded fuse face (#124007). Use the battery monitor's temperature relay or a thermostat-driven Victron BatteryProtect to stop charging below freezing if a battery has no built-in cutoff (#61672); your self-heating Renogy has its own. A rigid panel on a fiberglass top can make the roof drum at highway speed; foam pads between panel and roof fix it (#113381), worth knowing for the CCV cap.
 - **Round 26:** condensation drips from the cab headliner and dome light on cold nights with two people breathing and a heater running; insulate above the headliner, seal its edges, and keep air moving (#91875). Lights that flicker when a heater starts point to a shared, undersized wire, not the lights (#107104). Pick lights by task and put switches where you'll be lying or standing (#63619). A Transit 31″ double from a parts seller is about $220–250 and leaves more aisle than the 36″ (#91452).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 180. The next round goes to forum 5 from page 181, then tag pages.
+- **Round 27:** living in a van in a damp climate needs real air exchange (roughly 10 air changes a day per Midwestdrifter) plus heat; let the heater heat and the fan exchange air rather than relying on one for both (#116429). The inverter's case still needs a ground to the chassis even off-grid, and a Renogy inverter/charger may not do the neutral-ground bond the way Victron does (#133619). A fridge on a cigarette-lighter socket can throw low-voltage faults under compressor start; wire it straight to the fuse block (#97108).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 188. The next round goes to forum 5 from page 189, then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -1803,3 +1804,40 @@ Source: forum 5 sorted by views, pages 173–180. Vehicle-specific Sprinter deta
 - **#93850 "Diesel heater location?"** (2021): behind the driver's seat is a common installer spot, close to the tank with short lines; **sparkplug:** 2 kW is plenty in a well-insulated van.
   - **For this build:** not needed with your outside heater.
 - **#91452 "Finding a 2-person bench seat"** (2020–21): FMVSS-certified seat kits exist (JMG Systems); Transit doubles sell for about $220–250, and the 31″ leaves more aisle than the 36″.
+
+## Round 27 (2026-11-30, 10:45 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 181–188. Vehicle-specific Sprinter details are marked.
+
+**Moisture and mold**
+- **#116429 "Mold woes"** (2023): mold after two months living in the PNW. **Midwestdrifter:** living in a van needs air exchange plus heat, about 10 air changes a day, to keep the dew point below the coldest surfaces. **blutow:** let the heater heat and an exhaust fan with a cracked window exchange air, so each can be set on its own. **kcshoots:** no wood but the counter in his van, because mold feeds on it.
+  - **For this build:** your heater blows in dry outside air, which helps; still run the cap fan on low and crack a window. Seal the butcher block well.
+- **#48882 "Mold under flooring, insulation advice"** (2016): **Graphite Dave:** a dehumidifier pulled ½″ of water overnight using about 7% of his battery; he put minicell and MLV on the corrugated floor. **d_bertko:** kept the factory floor and uses commercial welcome mats to catch wet and sand.
+- **#97965 "Breathable wall options"** (2021): adding fibrous insulation can make the outer skin colder and wetter; just use materials that don't mold, and ventilate.
+- **#66866 "Thinsulate vs. Thermawrap, test results"** (2018): soaked samples: Thinsulate absorbed about half as much water as Thermawrap and dried much faster; Thinsulate also absorbed more high-frequency sound; Thermawrap burned with a visible flame.
+- **#96050 "Musings on installing Thinsulate"** (2021): several owners installed Thinsulate with no glue, tucked into the ribs and held with tape until panels went on, so it can come out later.
+
+**Ventilation and fan**
+- **#99860 "Additional vent to improve roof fan"** (2021): a MaxxAir on exhaust felt weak until it had an inlet; **OrioN** fits a Ventline vent in the slider kick panel; another owner hid an inlet behind the rear license plate, through the door cavity, to adjustable inside vents.
+  - **For this build:** the modeled slider floor vents (v75) are this inlet.
+- **#84400 "Roof vent front or rear for a 144"** (2020): **hein:** rear is the most popular, over the bed as a skylight, with front windows cracked for cross-flow.
+  - **For this build:** your fan goes in the front of the CCV cap, set by the panel position; the floor vents give the cross-flow instead.
+- **#37454 "Eternabond for vent installation?"** (2015): Eternabond tape over the flange seals well and is easy to slit if the vent ever comes out.
+- **#56626 "Slider door insect screen"** (2017): a magnetic-center screen hung from the slider's track bolts or held by the door's weather-stripping, magnets down the sides.
+  - **For this build:** a slider screen lets you leave the door open on summer evenings with your son inside.
+
+**Electrical**
+- **#133619 "Grounding Renogy inverter/charger"** (2024–25): **Nic7320:** bond the inverter/charger case to the chassis whether or not you're plugged in; remove the neutral-ground bonding screw in any AC sub-panel; Victron inverter/chargers switch the neutral-ground bond with a relay, others may need a transfer switch. Renogy's docs don't show a ground point.
+  - **For this build:** the model's note already says bond the 2,000 W inverter's case; if it's a Renogy, ask them where.
+- **#97108 "Dometic chest fridge low battery voltage"** (2021): a fridge on a cigarette-lighter socket showed low-voltage faults; **cc_windsurfer:** wire it directly to a fuse block with 12 AWG.
+  - **For this build:** the BF65 gets its own fused 12 V circuit (or an Anderson plug) from the cubby fuse block.
+- **#67954 "Lithium charging, Outback published info"** (2018): shallower cycles last much longer; absorb about 13.9–14.2 V for short periods for LFP.
+- **#99340 "Turn the inverter on/off automatically"** (2021): a relay driven by an engine-run signal across the inverter's remote switch contacts.
+
+**Mounting, beds and propane**
+- **#63360 "Removable bed in a '17 passenger van"** (2018–23): keep the side walls clear if you ever want to refit the rear benches; one owner secures an 80/20 frame to the removed D-ring points.
+  - **For this build:** Sprinter-specific bench mounts, but the principle (don't block what you may want back) fits your passenger van.
+- **#72399 "Covers for seat base holes"** (2019–2025): plywood fillers in the seat-anchor channels under a floor covering, or doormats; keep the anchors, they're valuable tie points.
+- **#36038 "Rock 'n roll bed with factory mounts?"** (2014–18): crash-rated rock-and-roll beds are hard to source in the US; GeorgeRa built his own.
+- **#109395 "7.9 gal propane tank under a 2020 Sprinter"** (2022): a Manchester 6814 on rivnuts under the floor; **OrioN** worries about fatigue around rivnuts as the tank sways; **lady3jane:** through-bolt with washers and lock nuts.
+  - **For this build:** Sprinter-specific underbody; for an under-mount on the Transit, through-bolt and have a propane shop inspect it (propane choice still yours).
+- **#113725 "Breather for water tanks"** (2022): fresh-tank vents run up high and terminate inside or behind a door; **Graphite Dave** uses a pneumatic muffler on the vent tube.
