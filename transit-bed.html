@@ -223,6 +223,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
           <label><input type="checkbox" id="t-night"> Night lighting (LEDs on)</label>
           <label><input type="checkbox" id="t-covers"> Insulated window covers</label>
           <label><input type="checkbox" id="t-fvent" checked> Floor vents at the slider step</label>
+          <label><input type="checkbox" id="t-alarms" checked> CO and propane alarms, extinguisher</label>
           <label><input type="checkbox" id="t-dims" checked> Dimensions</label>
           <label data-sol="slide-fold slide-lift slide-slats slide-flip"><input type="checkbox" id="t-leg"> Center legs</label>
           <label data-sol="slide-slats slide-flip"><input type="checkbox" id="t-store" checked> Panel storage</label>
@@ -259,7 +260,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 let BB=1.5;/* butcher block thickness, set from the Your dimensions panel */
 const GAP=0.0625, SLOT_W=0.625, SLOT_CTR=1.0, SLIDE_H=1.75, PLY=0.75;
 const P={carSeat:'rf',gap:36,cabH:27,clear:24,depth:16.5,len:48,travel:15.5,liftT:14.25,slatT:13,flipT:15.5,tallW:20,tallH:51,tallEnd:1,rearEnd:1,stackW:24,floorL:143.7,cargoG:12,rwE:12,wwL:35,wwH:11.5,wwD:7.7,wwR:21,doorW:51.2,benchW:40,benchD:28,rearUnit:'drawers',vanRef:'meas',jugType:'gal11',popStyle:'vertical',popSpan:'full',paint:'white',wheel:'cover',bbT:1.5,popL:84,popW:54,popFront:6,popLift:24,fModel:'bf65',fridgeAt:'rear',fanAt:'front',nBay:22.25,nW:17.9,nH:21.1,nD:21.3,bayW:34,fL:31,fW:18.5,fH:18.8,fsH:2.5,slideH:3,slideW:0.75,matt:3,fold:0.75,caseType:'r95',caseL:47.2,caseW:18.9,caseH:11.4};
-const opts={ghost:false,dopen:false,matt:true,van:true,dims:true,leg:false,xray:false,store:true,tall:true,stack:true,bench:true,stl:true,jug:true,ext:true,pop:true,kit:true,kitOpen:false,elec:true,hw:true,heat:true,popBed:true,night:false,covers:false,fvent:true};
+const opts={ghost:false,dopen:false,matt:true,van:true,dims:true,leg:false,xray:false,store:true,tall:true,stack:true,bench:true,stl:true,jug:true,ext:true,pop:true,kit:true,kitOpen:false,elec:true,hw:true,heat:true,popBed:true,night:false,covers:false,fvent:true,alarms:true};
 let p=0, sol='slide-flip', mech=null;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=id=>document.getElementById(id);
@@ -1260,6 +1261,28 @@ function lighting(c,ink){
   parts.lightInfo={runs,reads,strip:runs.reduce((a,b)=>a+b,0)};
   hemi.intensity=on?0.16:0.85;d1.intensity=on?0.05:0.75;d2.intensity=on?0.03:0.35;if(on)scene.background=new THREE.Color(0x1a1f24)}
 
+/* safety kit: a CO alarm at the downstairs bed, a second one up by the pop-top bed, a propane (LP) alarm low by the slider
+   (propane is heavier than air) and a fire extinguisher by the sliding door */
+function safety(c,ink){
+  const {Gp,H,W,box}=c,lay=layout(c),useStl=!!(stlGeo&&opts.stl),wallX=(useStl?STL.w/2:W/2+3)-0.6;
+  const g=new THREE.Group();c.root.add(g);parts.safety={items:[]};
+  const wh=new THREE.MeshStandardMaterial({color:0xf1f1ee,roughness:.6}),led=new THREE.MeshStandardMaterial({color:0x2ecc71,emissive:0x1e8c4c,roughness:.4});
+  const alarm=(par,x,y,z,nx,nz,lbl)=>{const d=new THREE.Mesh(new THREE.CylinderGeometry(2.4,2.4,1.1,24),wh);
+    if(nx)d.rotation.z=Math.PI/2;else d.rotation.x=Math.PI/2;d.position.set(x,y,z);par.add(d);
+    const l=new THREE.Mesh(new THREE.SphereGeometry(0.22,8,8),led);l.position.set(x+(nx||0)*0.6,y+1.2,z+(nz||0)*0.6);par.add(l);
+    const sp=label(lbl,1.5,ink);sp.position.set(x+(nx||0)*3,y+4,z+(nz||0)*3);par.add(sp);parts.safety.items.push(lbl)};
+  /* CO at the downstairs bed: passenger wall, about head height when lying on the bed, beside the reading light */
+  alarm(g,-wallX+0.6,H+14,-12,1,0,'CO alarm');
+  /* CO up in the pop top, on the rear end of the upper bed (moves with the top) */
+  if(parts.popBed&&parts.popBed.info){const B=parts.popBed.info,z0=B.z1-B.bl;alarm(parts.popBed,-B.bw/2+6,B.top+9,z0+1.2,0,1,'CO alarm (upstairs)')}
+  /* LP alarm low on the fixed section's aisle face, near where the Roam stove and cylinder are used */
+  const zf=lay.slideFront-8;alarm(g,-Gp/2+0.6,5,zf,1,0,'Propane alarm (low)');
+  /* fire extinguisher in a bracket by the sliding door */
+  {const red=new THREE.MeshStandardMaterial({color:0xc0392b,roughness:.4,metalness:.2}),blk=new THREE.MeshStandardMaterial({color:0x1d2023,roughness:.6});
+    const x=-Gp/2+1.8,z=lay.slideFront-16,y0=8;const cyl=new THREE.Mesh(new THREE.CylinderGeometry(1.5,1.5,13,20),red);cyl.position.set(x,y0+6.5,z);g.add(cyl);
+    const hd=new THREE.Mesh(new THREE.CylinderGeometry(0.7,0.9,2.2,12),blk);hd.position.set(x,y0+14,z);g.add(hd);box(g,0.3,1,4,blk,-Gp/2+0.15,y0+8,z,false);box(g,0.3,1,4,blk,-Gp/2+0.15,y0+3,z,false);
+    const sp=label('Extinguisher',1.5,ink);sp.position.set(x+2,y0+18,z);g.add(sp);parts.safety.items.push('Extinguisher')}}
+
 function extHeater(c,ink){
   const {W,H,C,box}=c,lay=layout(c),useStl=!!(stlGeo&&opts.stl),G=-28.8,ox=(useStl?STL.w/2:W/2)+1.8;
   const roofY=useStl?STL.roof:H+C,belt=useStl?STL.belt:roofY,lean=useStl?STL.roofInset:0;
@@ -2024,6 +2047,7 @@ function build(){
   if(opts.kit)kitCase(c,ink);
   if(opts.heat)extHeater(c,ink);
   lighting(c,ink);
+  if(opts.alarms)safety(c,ink);
   /* tally the 80/20 drawn in the build (not the van): 1.5 × 1.5 sections are 1515, 1.5 × 3 are 1530 */
   {let a=0,b=0;const skip=new Set();parts.van.traverse(o=>skip.add(o));
     root.traverse(o=>{if(!o.isMesh||skip.has(o)||!o.geometry||!o.geometry.parameters)return;const p=o.geometry.parameters;if(p.depth===undefined||p.width===undefined)return;
@@ -2263,6 +2287,9 @@ function report(){
       ['Class T fuse 250 A + holder, battery switch, shunt',1,'accessory'],['2/0 AWG cable, red + black, with lugs',1,'about 6 ft'],['Vented bay panel, ¾″ ply, on screws',1,`${fmt(c.L/2-1.75)} × ${fmt(c.H-BB-4.5)}`],
       ['12 V fuse block, 2-pole DC solar breaker',1,'accessory'],['DC-DC charger 50 A (Victron Orion XS 12/12-50 class), fed from CCP2',1,'accessory'],['DC-DC input cable 2–4 AWG red + black, breaker at CCP2, fuse at the house battery, engine-run enable wire',1,'about 15 ft, driver seat pedestal to the cubby'],['Inverter cooling fan (optional)',1,'80–120 mm, 12 V']);
   }
+  if(opts.alarms&&parts.safety){const S=parts.safety.items,up=S.includes('CO alarm (upstairs)');
+    r.w.push(['note',`Safety kit (drawn): a CO alarm on the passenger wall at the downstairs bed, at about head height lying down${up?', a second CO alarm on the rear end of the pop-top bed, where your wife and son sleep':''}, a propane (LP) alarm low on the fixed section's aisle face near where the Roam stove and cylinder are used, and a fire extinguisher in a bracket by the sliding door. Use RV-listed alarms (CO to UL 2034, LP to UL 1484); mount each where its maker says, the LP one near the floor because propane sinks, and CO at breathing height near where people sleep. With the heater outside blowing in air it draws from around itself, and the stove used inside, CO is the risk that matters most, and the pop top is a separate air space, so the upstairs alarm isn't optional (the Hcalory remote's CO alarm only covers wherever the remote sits). Battery or 12 V hardwired both work; a hardwired one on the house battery must have a battery backup or a low-voltage chirp. Test them monthly and replace by their end-of-life date. Carry a 1-A:10-B:C or larger extinguisher within reach of the slider (an exit), plus a fire blanket by the stove, and add a smoke alarm on the ceiling or in the top.`]);
+    r.cuts.push(['CO alarm, RV-listed (UL 2034)',up?2:1,'battery or 12 V'],['Propane (LP) alarm, RV-listed (UL 1484), low-mount',1,'12 V'],['Fire extinguisher 1-A:10-B:C or larger, with vehicle bracket',1,''],['Smoke alarm and fire blanket',1,'each']);}
   if(opts.covers&&parts.covers&&parts.covers.length){const C=parts.covers,sqft=C.reduce((a,c)=>a+c.w*c.h,0)/144;
     r.w.push(['note',`Window covers (drawn): ${C.length} insulated covers, one inside every side, sliding-door and rear-door window, about ${Math.round(sqft)} sq ft in all${parts.cabCurtain?', plus a split curtain behind the front seats at the B-pillar':''}. Your passenger van has a lot of glass, and families on the forum find it livable to 15–20 °F with good covers (#74815); bare glass and door metal are where the heat goes (#13642). A common recipe: Thinsulate (or Warm Window fabric) sewn between a dark outer face and a lighter inner face, bound at the edges, with strong magnets sewn into pockets or tabs so they can't fall off or scratch the paint (#15706, #55498); Graphite Dave hung his on carriage-bolt "buttons" in the trim holes instead (#22370). Make each cover overlap the frame by about an inch, keep them on the inside of the glass with no sealed air gap behind (that traps moisture, #63579), and leave the cap fan cracked at night, because covered glass is where condensation collects. Flip a light face out in summer. On the sliding-door window, check the cover doesn't foul the door's latch and track.`]);
     r.cuts.push(['Insulated window covers (Thinsulate in fabric, magnets in sewn tabs)',C.length,'cut to each window plus 1″ all round'],['Split cab curtain, insulated',parts.cabCurtain?1:0,'behind the front seats']);}
@@ -2429,6 +2456,7 @@ $('t-popBed').addEventListener('change',e=>{opts.popBed=e.target.checked;build()
 $('t-night').addEventListener('change',e=>{opts.night=e.target.checked;build();report()});
 $('t-covers').addEventListener('change',e=>{opts.covers=e.target.checked;build();report()});
 $('t-fvent').addEventListener('change',e=>{opts.fvent=e.target.checked;build();report()});
+$('t-alarms').addEventListener('change',e=>{opts.alarms=e.target.checked;build();report()});
 $('d-jugType').addEventListener('change',rebuildAll);
 $('d-popStyle').addEventListener('change',rebuildAll);$('d-fanAt').addEventListener('change',rebuildAll);$('d-carSeat').addEventListener('change',rebuildAll);$('d-popSpan').addEventListener('change',rebuildAll);$('paint').addEventListener('change',rebuildAll);$('wheel').addEventListener('change',rebuildAll);
 $('t-ghost').addEventListener('change',e=>{opts.ghost=e.target.checked;build();report()});
