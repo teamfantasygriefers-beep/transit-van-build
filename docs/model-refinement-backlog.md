@@ -67,6 +67,8 @@ Each scheduled round takes the top unchecked item, builds it, publishes it, chec
 
 ## To do (top first)
 - [ ] **Slider floor vent:** a screened, gated 4″ floor vent in the slider step as the cap fan's inlet (#101212, #55675, #14979), with a check that it clears the step well and the hookup.
+- [ ] **Car seat on the bench:** draw a toddler car seat (rear-facing and forward-facing presets, typical convertible-seat sizes) on the factory bench, with a check of the gap to the front seat backs and of reaching the buckle beside the tall cabinet (round 22, #116292; the bed doc's 14 5/16″ concern).
+- [ ] **Safety alarms:** draw a CO alarm low-to-mid wall near the bed, a second one up in the pop top by the upper bed, an LP alarm near the floor by the slider, and an extinguisher by the rear doors, with a report note on placement.
 - [ ] **Propane cylinder location:** waiting on the user to choose a hitch or rear-door carrier, or a sealed floor-vented locker. Model it once chosen.
 - [ ] **Pop-top bed size:** waiting on the user's measurements of the upper bed (length, width, where it starts from the rear). Match the model once known.
 - [ ] **Floor anchor positions:** waiting on the user's measurements (distance from the rear doors and from the wall for each factory seat-mount point under the cabinets). Move the anchors once known.
