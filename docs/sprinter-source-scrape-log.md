@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 44, 2026-12-01)
-**Read so far: 774 new threads** across make-up scrapes 1–7 and rounds 9–44 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 45, 2026-12-01)
+**Read so far: 792 new threads** across make-up scrapes 1–7 and rounds 9–45 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 264. The next round goes to forum 5 from page 265 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 268. The next round goes to forum 5 from page 269 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2463,3 +2463,35 @@ Source: forum 5 sorted by views, pages 261–264. Vehicle-specific Sprinter deta
   - **For this build:** same on the Transit's slider.
 - **#81220 "Insulating body cavities"** (2019): pull Thinsulate strips through ribs with a string or fish tape; don't fill rockers with foam, which traps water and rusts.
 - **#136522 "How to empty water tanks"** (2024–25): dump stations or full-hookup sites; a composting toilet avoids a black tank. Not relevant to your jug setup.
+
+## Round 45 (2026-12-01, 1:30 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 265–268. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#93898 "Charging LiFePO4 to 100%"** (2021): there's little capacity above 3.5 V a cell (14.0 V), so charging to 13.8–14.2 V is gentler and nearly penalty-free; float at about 13.3–13.5 V or not at all; store idle packs at 80% or less (borabora, Midwestdrifter, OrioN).
+  - **For this build:** set the Rover and the Orion to about 14.2 V absorb and 13.5 V float (or the Renogy battery's own figures).
+- **#136313 "Sudden low-voltage disconnect"** (2024): a system cutting out at about 60% charge was an aging battery's BMS; Midwestdrifter's resting-voltage guide for LiFePO4: 13.3 V ≈ 80–90%, 13.0 V ≈ 30%, under 12.8 V a disconnect is close.
+- **#120459 "Jumping the starter battery from lithium"** (2023–24): a start can pull 400–600 A, which trips many built-in BMSs; safer is a small reverse DC-DC or a trickle (diode plus resistor) to keep the starter battery topped up.
+  - **For this build:** your jump pack (v93) covers a flat starter battery; don't jumper the Renogy to it.
+- **#95981 "Inverter fixed to the vehicle battery"** (2021): a 300 W inverter draws about 28 A; feed it from an ignition-switched source so its idle draw can't flatten the starter battery; a 12 V laptop charger skips the inverter.
+- **#96186 "Fuse for an aux battery tap"** (2021): **99sport:** add up the 12 V loads, multiply by 1.25 for the main fuse, then size wire to that fuse. The aux tap under the seat is Sprinter-specific.
+  - **For this build:** matches the v96 feed check (64 A × 1.25 = 80 A).
+- **#136629 "Using the hole in the side of the seat base"** (2024): Sprinter owners pass cables and mount switches through an opening in the seat base; cheap panel plugs on 14 AWG get hot over 15 A (marklg). **Seat-base openings differ on the Transit;** check your pedestal for a factory knock-out near CCP2 before drilling, and grommet whatever hole the cable uses.
+- **#16688 "Back door wire looms"** (2011): self-draining split PET loom spans door hinges where rubber boots are too short.
+
+**Heat**
+- **#71185 "Diesel air heater sizing"** (2018): a D2 holds about a 40 °F difference in a well-insulated 158″ van with covered windows; uncovered glass or fast warm-up wants about 4 kW (Midwestdrifter); two heaters give redundancy.
+- **#59855 "Mr. Heater Buddy"** (2017): handy portable heat but adds moisture and needs a window open; a 12 V heating pad (about 20 W) under the sleeping bag buys about 15 °F.
+- **#93844 "Safe interior heater"** (2021): electric heaters draw too much for batteries; Graphite Dave's trick is a 750 W heater off the engine-run inverter plus a 12 V seat pad.
+
+**Floors, seats, layout**
+- **#111506 "Factory D-ring tie-downs"** (2022): owners bolt 80/20 framing straight into the D-ring holes (M8 × 1.25 on the Sprinter); put a short bolt back in any unused hole so it's sealed from outside. **Thread size is Sprinter-specific;** check the Transit's tie-down bolts before buying.
+- **#124556 "Composite subfloor"** (2023): don't glue the floor down so it can breathe and drain; Graphite Dave (a Transit owner) anchors his 80/20 to the tie-down holes plus 4 through-bolts.
+- **#72452 "Spinning floor bolts"** (2019): factory seat bolts go into nuts welded inside the frame members; a spinning one means the nut broke free, and it may need an access hole or the fuel tank dropped.
+  - **For this build:** torque your M12 anchors with care; a spun cage nut is a big job.
+- **#60975 "Ford Transit double seat in a Sprinter"** (2017): a Transit 36″ double fitted Sprinter brackets after spreading its legs from 16¼ to 17½″ (Sprinter-side info).
+- **#122831 "Slider galley depth"** (2023–24): 21–24″ is typical; 15″ works where seats need the room; keep the galley narrower near the door so long items still load.
+- **#123742 "Bed direction poll"** (2023): crosswise beds slope with road crown; lengthwise lets you choose head-uphill.
+  - **For this build:** with the crosswise bed, park level side to side, or head toward the high side.
+- **#105742 "Bench that converts to a kid bed"** (2021–22): Scopema/Rock-and-Roll seat beds; Storyteller's Groove Lounge isn't sold separately.
+- **#88115 "Fridge decision"** (2020): check where a fridge's condenser and fan are and keep airflow to it; one owner's condenser fan was pointing the wrong way, and a second fan into the "garage" cooled a warm butcher-block counter.
