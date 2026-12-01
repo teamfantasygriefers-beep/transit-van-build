@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 38, 2026-12-01)
-**Read so far: 666 new threads** across make-up scrapes 1–7 and rounds 9–38 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 39, 2026-12-01)
+**Read so far: 684 new threads** across make-up scrapes 1–7 and rounds 9–39 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -82,7 +82,8 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 36:** power a heater from the house battery on 10 AWG, never the starting battery (#127098). A fixed 12 V supply never charges a starting battery; it needs 12.7 V or more (#115906). Cheap MC4 pins pull back and arc; leave slack and use factory crimps (#124032). Expect water on the floor; open channels let it drain (#106335).
 - **Round 37:** use pure copper wire, not copper-clad aluminum, and ring or Anderson terminals rather than spades on a fridge circuit (#107780). On the Transit the body holes already suit PlusNuts; use a drill stop (#108997). Avoid holes in the body skin for outside lights (#114697). Set a shunt's charged voltage just under absorption, or solar fakes "full" (#110971).
 - **Round 38:** cheap surface-mount breakers nuisance-trip run hot near their rating; use a fuse or a continuous-duty breaker for continuous loads (#116110). Take the inverter's fuse and cable size from its own manual (#66283). Roof bows only hold the skin; never hang a hammock from them (#90741). Never rely on VHB alone for solar panels (#86202).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 240. The next round goes to forum 5 from page 241 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Round 39:** an upper bunk needs at least room to roll over, and about a metre lets you sit up (#123638). Put a DC-DC charger near the house battery so the long run is on the input (#128927). On a curved fiberglass top, use short corner brackets that each sit on a flat spot (#91537). Don't remove factory under-floor struts (#33136).
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 244. The next round goes to forum 5 from page 245 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2256,3 +2257,38 @@ Source: forum 5 sorted by views, pages 237–240. Vehicle-specific Sprinter deta
 - **#81726 "Tiled floor with double-sided tape"** (2019): use removable adhesive for tiles; make a template for sheet goods with a pointed "story stick" (rollerbearing).
 - **#69688 "Front vs rear vent fan"** (2018): a fan right at the front can buffet in the wind; middle or rear is common; two fans (one in, one out) move the most air.
 - **#62550 "Costco seat/bed option"** (2018): an IKEA slatted sofa bed raised on bigger wheels between the wheel wells, held by the factory tie-downs.
+
+## Round 39 (2026-12-01, 8:40 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 241–244. Vehicle-specific Sprinter details are marked.
+
+**Pop-top bed and kids**
+- **#123638 "Minimum head height for an upper bunk"** (2023): you need at least enough room to roll over (shoulder or hip width plus some); enough to sit up is far better; **mean_in_green:** about a metre is fine, a little less is workable. **marklg** dislikes cabover sleepers ("like a cave").
+  - **For this build:** when you measure the pop-top bed, also measure from the mattress top to the cap at the bed's front edge with the top up; your wife needs room to sit up to tend to your son. Added to the backlog.
+
+**DC-DC charger and electrical**
+- **#128927 "Dual Victron Orion DC-DC install"** (2024–25): **blutow:** mount DC-DC chargers near the house battery, so the long run is on the input side; voltage drop matters far more on the output, and the charger then reads the battery voltage accurately.
+  - **For this build:** the model already puts the Orion XS in the cubby beside the battery with the long 4 AWG run from CCP2.
+- **#45014 "Shunt and fuse on the same line?"** (2016): electrically fine, but in a vehicle the fuse belongs on the positive, because the negative is bonded to the body; MRBF terminal fuses save space but sit about 1.5″ high and need their own insulating cover.
+- **#136310 "Grounding multi-voltage systems"** (2024): **Midwestdrifter:** bond the DC negative to the chassis wherever any load or source (like the alternator path) also uses the chassis; AC safety ground is a separate thing from DC bonding.
+- **#141808 "Starter battery charger cable for Victron IP65"** (2025): an owner's inline fuse holder on a Victron charger lead melted into a blob after 4 years; check fuse holders on any long-term charger lead; avoid leads with indicator LEDs that drain a parked battery.
+- **#71642 "Renogy lithium batteries"** (2018): a new Renogy battery gave off a chemical smell for its first cycles; others report brief outgassing from new cases. Check wiring and connections too if it persists.
+- **#139393 "Lithium prices jumped"** (2025): LiFePO4 prices rose 20% in spring 2025; still preferred over lead.
+
+**Solar on the cap**
+- **#91537 "Solar on a curved fiberglass roof"** (2020): short brackets at each corner rather than full-length rails, so each foot sits on a locally flat spot (sprint2freedom); twinwall polycarbonate under flexible panels for stiffness and air (marklg); sparkplug bonded *and* screwed semi-flexible panels.
+  - **For this build:** applies directly to your CCV cap.
+- **#131926 "Flexible 200 W panel with tape"** (2024–25): **Midwestdrifter:** never trust tape alone on a vehicle roof; **hein:** moisture trapped under flexible panels corrodes. One owner uses VHB with Eternabond over the edges without trouble.
+- **#76956 "Solar near the roof edges"** (2019): **hein:** VHB-only feet need about 3× the contact area and shouldn't sit back from the leading edge, where wind gets under; add screws.
+- **#67390 "Rigid panels' dirty secret"** (2018): framed panels collect debris at the low corners; a mop from a ladder keeps them clean.
+
+**Sealing, mounting and squeaks**
+- **#98907 "Dicor and/or Eternabond around fans"** (2021): Dicor beads can crack in desert sun within months; Eternabond over the flange or a modern roofing sealant; inspect and touch up every spring and fall. Metal fan flanges outlast plastic.
+  - **For this build:** check the cap fan's sealant each season.
+- **#100735 "Spacer between L-track and sheet metal"** (2021): plastic cutting-board or ply washers rather than a continuous strip; you needn't bolt through every L-track hole (factory track uses three per length).
+- **#33136 "Removing an under-floor support"** (2014): don't remove factory floor struts; they kill resonance and carry odd loads (Body Builder guide).
+  - **For this build:** applies to the Transit too; work around underbody bracing.
+- **#12337 "Squeaky cabinetry"** (2010–11): undersized screws in factory cabinets were the usual cause; bigger fasteners fixed it.
+
+**Heat and air**
+- **#58905 "Heating type and moisture"** (2017): breathing and any unvented propane add the moisture; vented heaters that bring in outside air dry the van; ventilation is the cure.
+- **#88894 "MaxxAir fan with a cheaper second fan"** (2020): one MaxxAir on exhaust plus a passive inlet works; a 35 cfm fan is far too small to matter; a floor inlet gives a chimney effect.
