@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 62, 2026-12-02)
-**Read so far: 1,098 new threads** across make-up scrapes 1–7 and rounds 9–62 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 63, 2026-12-02)
+**Read so far: 1,116 new threads** across make-up scrapes 1–7 and rounds 9–63 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 336. The next round goes to forum 5 from page 337 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 340. The next round goes to forum 5 from page 341 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3075,3 +3075,38 @@ Source: forum 5 sorted by views, pages 333–336. Vehicle-specific Sprinter deta
 - **#73694 "Fill roof ribs with foam?"** (2019): pulling Thinsulate strips through with a fish tape was the easiest part; expanding foam risks distortion.
 - **#89091 "Water filter"** (2020): clear housings show filter condition; grease O-rings with food-safe silicone and don't over-tighten; carry spare O-rings and a wrench.
 - **#98301 "Folding bench/bed on OEM seat mounts"** (2021): rock-and-roll beds usually need L-track floors; one owner built his own on the passenger van's seat threads.
+
+## Round 63 (2026-12-02, 3:55 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 337–340. Vehicle-specific Sprinter details are marked.
+
+**Water and winter**
+- **#115431 "Recycling heated tank water to stop freezing"** (2022): a Shurflo isn't suited to constant low-flow circulation; use a small separate pump on a thermostat; ice only forms at 32 °F and moving or insulated water resists it.
+  - **For this build:** for the jug, simplest is to drain the pump and lines before a freeze (v115).
+- **#60261 "Webasto Dual Top"** (2017–18): its frost-protection drain dumped the whole fresh tank when the pump was left on; keep 12 V on so frost protection works.
+- **#75424 "Red water from the faucet"** (2019): RV antifreeze (pink, non-toxic) is pumped through lines, not the tank; flush and bleach-sanitize after winterizing.
+- **#101940 "Plumbing layout"** (2021): fit the pump and accumulator where you can still reach the accumulator's pressure valve; FRP beats sealed plywood for wet walls.
+- **#134865 "Dual fresh water tanks"** (2024): a dip tube leaves ¼–¾″ in a flat tank; a transfer pump can balance two tanks; don't pressurize tanks by stacking one above another.
+- **#126830 "Sink and faucet with on/off at the nozzle"** (2023): a $2 wash tub in the sink saves the most water; flat-bottomed sinks pool when off-level.
+
+**Heat**
+- **#69461 "Espar D2 above 9,800 ft"** (2018): with the altitude kit, a D2 flamed out between high and boost above about 8,900 ft (fine on kerosene); the D5 was fine.
+  - **For this build:** if the Hcalory struggles at high camps, run it at a steady medium rather than boost, and check its altitude setting.
+- **#108429 "Air heater placement"** (2022): seat-pedestal installs are noisy and hard to seal; behind the driver's seat on the floor with exhaust under the driver-side running board keeps fumes away from the slider.
+  - **For this build:** your outside heater already puts the exhaust away from the slider.
+
+**Electrical**
+- **#96299 "Back-feeding from a second battery"** (2021): a flat 200 Ah lithium can pull 200–300 A from another battery; any breaker in that path needs a high interrupt rating (Blue Sea 285 series: 3,000 A); an Anderson plug left disconnected with a warning tag is a safe emergency link.
+  - **For this build:** don't jumper the Renogy and the van batteries without a fuse rated for it.
+- **#120824 "My take on an electrical system"** (2023): flexible conduit inside the walls over the ribs for later runs; wire before panelling.
+- **#74885 "Aux fuel tank tap"** (2019–20): drilling a fuel-tank standpipe hole hit a spot shaped around a body member; drop the tank and drill at the sender (Sprinter tank).
+
+**Interior, windows, roof**
+- **#67102 "3M VHB for solar brackets"** (2018): VHB holds only as well as the paint; one owner's 3M 4950 brackets survived 20,000 miles on the Dempster Highway, but many add a screw or two; flat brackets on a curved roof tape poorly.
+- **#132814 "Roof rack around a pop top"** (2024): pop tops delete the roof rails; aluminum channel bonded to the fiberglass top carried solar and racks; Roambuilt's rack is $6k+.
+  - **For this build:** ask CCV what's approved before bonding anything to your cap.
+- **#133950 "To MaxxFan or not?"** (2024): owners call a roof fan essential for moisture; bunk windows by the bed plus a fan at 10–20% give a cross breeze at night; MaxxFans can stay open in rain.
+- **#105168 "Rear window leak"** (2021): the urethane bead must stand taller than the rubber spacer; a thin bead leaked; fixes usually mean cutting the window out and redoing it.
+- **#92913 "Mount cabinets to floor AND walls?"** (2020): most bolt to both with a thin foam layer to stop creaks; one high-mileage overloaded cargo van cracked at the mounts.
+  - **For this build:** your frame bolts to floor anchors and the wall rail with slotted holes (v65), which allows for flex.
+- **#65217 "Under the front seats: Dynamat or Thinsulate?"** (2018): Thinsulate compresses under mats, so use deadener plus foam there; Thinsulate in pillars, kick panels and pedestals.
+- **#138006 "XPLR window cover fit"** (2025): the maker remade covers until they fit; push back on gaps at the bottom.
