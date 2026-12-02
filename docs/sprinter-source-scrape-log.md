@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 74, 2026-12-02)
-**Read so far: 1,314 new threads** across make-up scrapes 1–7 and rounds 9–74 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 75, 2026-12-02)
+**Read so far: 1,332 new threads** across make-up scrapes 1–7 and rounds 9–75 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 384. The next round goes to forum 5 from page 385 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 388. The next round goes to forum 5 from page 389 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3488,3 +3488,35 @@ Source: forum 5 sorted by views, pages 381–384. Vehicle-specific Sprinter deta
 **Heat**
 - **#113814 "Espar in the slider footwell sideways"** (2022): heaters have allowed tilt limits; the glow plug must stay up or fuel pools.
   - **For this build:** set the Hcalory on level ground at camp.
+
+## Round 75 (2026-12-02, 1:30 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 385–388. Vehicle-specific Sprinter details are marked.
+
+**Condensation and insulation**
+- **#144541 "Condensation"** (2025–26): one cold, wet ceiling panel near the front despite a fan on low; drawing dry outside air into the heater helps; the windshield cover is often the weak, loose-fitting spot; small fans moving air into corners stop condensation in cupboards.
+  - **For this build:** your outside heater already blows in drier outside air (v114).
+- **#109924 "Insulating the remaining hot spots"** (2022): an IR camera showed the top of the rear doors and the slider's window frame as cold spots; pull Thinsulate strips through with an electrical fish tape rather than foam, which plugs before filling.
+  - **For this build:** see the new backlog item.
+- **#102723 "Window covers"** (2021): XPLR covers well reviewed; interior windshield covers left the cab an oven in 105 °F, so exterior covers do better in heat; DIY layers of Sunbrella, Reflectix and Thinsulate with sewn-in fishing magnets.
+- **#63880 "Heat-control window films"** (2018): house window films turn van glass into a mirror at night; automotive film only.
+
+**Electrical and solar**
+- **#143415 "House battery not recharging"** (2025–26): zero volts on the house side of an isolator meant an open circuit or a house negative not tied to the chassis.
+- **#132866 "Solar array calculations"** (2024): panels in series should match; a small battery bank won't run a 12 V AC; cool only the sleeping area.
+- **#68359 "Copper bus bars between close components"** (2018): a 1 × ¼″ copper bar carries about 190–400 A depending on allowed heat; flattened copper pipe works.
+- **#115368 "Drilling through a rear tie-down"** (2022–23): use the Sprinter's booted floor hole under the driver's seat; a small inverter off the van can feed an AC charger at the rear instead of heavy DC cable.
+- **#75760 "Wiring a MaxxAir fan"** (2019): run new fused wire rather than tapping a lighter socket; fuse near the source.
+
+**Water and propane**
+- **#76363 "Mounting copper propane tubing"** (2019): rubber-lined P-clamps, insulation where it passes cabinets, a shutoff at the tank and one per appliance; UK requires a stainless pigtail between bottle and regulator.
+
+**Structure and interior**
+- **#102527 "L-track flooring"** (2021–22): L-track for seats needs through-bolts with big washers or a backing plate, not rivnuts; rivnuts held cargo track for tens of thousands of dirt miles.
+- **#67532 "Platform panel bed feedback"** (2018): 11-gauge steel rails on five 5/16″ PlusNuts per side carried two adults over a child's bed below.
+  - **For this build:** the upstairs bed's own fixings belong to CCV; ask what load their bed is rated for.
+- **#89710 "Steps to climb into a platform bed"** (2020): fold-down marine steps or a slide-out step on drawer slides.
+- **#125911 "Fridge location"** (2023): a fridge by the slider is easy to reach from inside and out.
+- **#119637 "Peel-and-stick flooring"** (2023): the adhesive fails in van heat; test a piece at 120 °F first; one-piece sheet holds better than tiles.
+- **#122473 "Silencing the awning crank"** (2023): use the maker's crank clips; foam or a sock stops the rattle.
+- **#111174 "Diesel heater under the passenger seat"** (2022): four different Sprinter seat-base shapes.
+- **#67878 "Cutting the exhaust for under-van space"** (2018): rerouted exhausts need shielding from tanks and debris; side exits are illegal in some places.
