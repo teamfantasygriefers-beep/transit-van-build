@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 56, 2026-12-02)
-**Read so far: 990 new threads** across make-up scrapes 1–7 and rounds 9–56 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 57, 2026-12-02)
+**Read so far: 1,008 new threads** across make-up scrapes 1–7 and rounds 9–57 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 312. The next round goes to forum 5 from page 313 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 316. The next round goes to forum 5 from page 317 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2871,3 +2871,35 @@ Source: forum 5 sorted by views, pages 309–312. Vehicle-specific Sprinter deta
 - **#37028 "Non-conventional insulation"** (2014): a closed-cell camp pad cut to fit the roof-vent opening stops frozen condensation dripping in the morning (hein).
 - **#59393 "Solar panel overhanging the front"** (2017): an overhanging panel catches air and can chatter and crack; add a fairing or use one longer panel.
 - **#50955 "Trimming a new floor at the doors"** (2016): reuse the passenger van's step trim pieces, raised to the new floor height.
+
+## Round 57 (2026-12-01, 11:05 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 313–316. Vehicle-specific Sprinter details are marked.
+
+**Heat and cold**
+- **#137997 "Coldest camping with a diesel heater"** (2025): owners camped at −6 to 0 °F with 2 kW heaters; if the heater was flat out at +7 °F, expect the inside about 14 °F colder at −7 °F (Midwestdrifter); dose antigel when you fill in the cold; plan what you'd do if the heater failed (could you drive out, run something else?).
+  - **For this build:** your 8 kW Hcalory has plenty of margin; carry diesel antigel and keep the van's tank and the heater's tank above a quarter in deep cold.
+- **#107498 "Let the heater cycle or run constantly?"** (2022): cycling isn't ideal but running twice as many hours is worse; most sooting comes from install problems (air starvation) and a sooted glow-pin screen (Midwestdrifter).
+- **#103073 "Upgrading a 2 kW Chinese heater to 5 kW"** (2021): a 2 kW couldn't keep up with a slider opened often for a dog and kids.
+- **#100034 "MaxxFan in Texas heat"** (2021–23): with every door open the fan pulls from all of them and you feel nothing; open one small window far from the fan to make a "wind tunnel" (Matt Foley, marklg).
+  - **For this build:** for the pop-top bed, crack a zip window at the far end from the fan, not every window (v109).
+
+**Electrical**
+- **#105388 "One house battery dead"** (2021): one of two parallel AGMs read 11.8 V at rest after full charge (defective); unequal cable resistance between parallel batteries strains one more (keep cables equal length).
+- **#109366 "Switches and breakers for chargers"** (2022): DC breakers above 12 V need magnetic-hydraulic types (Carling, CBI); fuses and breakers protect wires, not electronics; an IR thermometer checks connections at full current.
+- **#123704 "Where's your DC fuse box?"** (2023): keep fuse blocks reachable when the garage is full; owners regretted burying them; several small blocks near the loads, fed by one larger cable each, shorten wiring.
+  - **For this build:** the cubby fuse block faces the rear doors; keep that face clear of stored gear.
+- **#125416 "Solar for the starter battery"** (2023): find the parasitic draw first with a clamp meter; a small MPPT and 25 W panel keep a VS30 starter battery topped up (Sprinter-specific drain levels).
+  - **For this build:** CCP2 times out, but a Transit parked for weeks still drains its batteries; a small trickle panel or a DC-DC with reverse charging helps.
+- **#113259 "Goal Zero and 200 W portable solar"** (2022): 200 W with shade and clouds didn't keep up with a 30 W average fridge; panels underdeliver and fridges overdraw in heat (HarryN).
+  - **For this build:** your 200 W on the cap matches that warning; driving (the Orion) does the heavy lifting (v73, v94).
+- **#55029 "12 V LiFePO4 system testing"** (2017): measure voltage drop across each cable and joint under a known current to find bad connections.
+- **#139610 "Wireless and roof antennas"** (2025–26): Peplink Antenna Max puts the router on the roof with one Ethernet (PoE) cable down; don't run 12 V to the roof for it.
+
+**Cabinets, windows, insulation**
+- **#74324 "Electric blinds"** (2019): accordion blinds (RB Components) with blackout and screen sections fold small; motorized roller blinds in the panel recess are possible but fiddly.
+- **#65310 "Passenger-van bed ideas"** (2018): 80/20 rails riv-nutted to the wall, legs at each end, motorcycle-ramp panels as the deck; 5/16″ grade 8 rivnuts.
+- **#41270 "Temporary wood bed frame"** (2015): rails through-bolted to the walls carry a bed without floor posts.
+- **#91443 "Gluing fabric to wall panels"** (2020): Landau adhesive smells for a long time; 3M 90 held as well for 2 years; spray thin and let it tack up.
+- **#72313 "Open-cell spray foam"** (2019): open-cell foam holds water against the metal and promotes rust; closed-cell or Thinsulate instead.
+- **#124326 "MaxxFan with no gasket"** (2023): it doesn't come with one; butyl tape or Sikaflex 221 plus Dicor over the flange.
+- **#105063 "Contactless water level sensor"** (2021–22): capacitive sensors stuck to a tank's outside (SeeLevel) read levels without holes.
