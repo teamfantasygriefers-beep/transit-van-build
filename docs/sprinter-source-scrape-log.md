@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 68, 2026-12-02)
-**Read so far: 1,206 new threads** across make-up scrapes 1–7 and rounds 9–68 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 69, 2026-12-02)
+**Read so far: 1,224 new threads** across make-up scrapes 1–7 and rounds 9–69 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 360. The next round goes to forum 5 from page 361 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 364. The next round goes to forum 5 from page 365 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3278,3 +3278,37 @@ Source: forum 5 sorted by views, pages 357–360. Vehicle-specific Sprinter deta
 - **#100166 "FVC cabinets"** (2021–24): prefab uppers don't latch; add magnetic locks.
 - **#95431 "Cab window vents"** (2021): screened clip-in vents for the front windows (Sprinter fit).
   - **For this build:** look for a Transit-fit pair; they let the cab windows stay cracked in rain.
+
+## Round 69 (2026-12-02, 8:45 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 361–364. Vehicle-specific Sprinter details are marked.
+
+**Electrical and solar**
+- **#104505 "Anyone ever lose a solar panel?"** (2021): highway wind lifts panels, worst near the windshield slope; aluminum fairing along the leading edge, blue threadlocker, T-nuts plus VHB, and check them a few times a year; a panel off a caravan caused a fatal crash in Tasmania.
+  - **For this build:** see the new backlog item for the panel on your cap.
+- **#64267 "Partial shading on solar panels"** (2018): a single 12 V panel loses most of its output with even partial shade; MPPT can't recover it.
+  - **For this build:** keep the cap fan and anything else from shading the panel (v64 clearance).
+- **#139595 "Charging from solar, alternator and 120 V"** (2025): keep charging sources independent so one failing leaves the other; parallel chargers just add current when set to the same voltages.
+- **#82656 "D+ and lithium"** (2020): Sprinter seat terminals are for signal, not charging current.
+  - **For this build:** CCP2 is rated for the charging current (v73).
+- **#80156 "Connecting to the negative battery post"** (2019): on newer Sprinters a ground straight to the battery negative bypasses the firewall disconnect, a hazard for anyone working on airbags; use a factory ground point.
+  - **For this build:** the same logic applies to the Transit: ground the DC-DC to a body ground point, not the battery post.
+- **#83278 "Final steps of electrical install"** (2020): keep voltage drop on a DC-DC's input and output to about 1%; mount the charger near the house battery.
+- **#113054 "Big chassis ground on a 3,000 W inverter"** (2022): the inverter's chassis ground is a fault path if a positive shorts to its case; size it as the inverter manual says.
+- **#102677 "GoalZero draining the starter battery"** (2021–23): a link module in the wrong mode drained the van battery; a clamp meter confirms current where there shouldn't be any.
+- **#40502 "LiFePO4 balancing"** (2015): top-balancing individual cells (DIY packs).
+
+**Heat**
+- **#80862 "Heater running unattended"** (2019): diesel heaters are designed with interlocks and run for hours; they can lock out and need a reset; aim exhaust away from grass.
+- **#126331 "Fuel level with a diesel heater"** (2023): a heater drawing from the van tank can leave you stranded if the gauge reads wrong; the heater pickup should sit at about a quarter tank (Sprinter).
+  - **For this build:** the Hcalory has its own tank, so the van's fuel is safe.
+- **#136766 "Bad smell when firing up a diesel heater"** (2024–26): a melted base gasket on a Lavaner let fumes in; check the glow plug and exhaust connection; a $10 silicone gasket fixed it.
+  - **For this build:** your Hcalory sits outside, but its duct carries air in, so check that gasket if the air ever smells of diesel.
+- **#128055 "Ice inside the windshield"** (2024): humidity from breathing freezes on the glass; tight-fitting covers and a cracked vent help; exterior covers can freeze to the glass after rain.
+
+**Water, floor, insulation**
+- **#92056 "Plumbing fail, water to the subfloor"** (2020): a SharkBite not fully seated soaked the subfloor; heaters, fans and driving dried it.
+  - **For this build:** pressure-test the PEX run with a long leak check before closing the panel.
+- **#55542 "Expanding foam fail"** (2017): one-part foam over 2–3″ thick stays gooey and can dent the skin as it cures; do it in thin stages.
+- **#92571 "Flooring and flanged L-track"** (2020–22): bolt L-track through the steel floor with backing plates for anything load-bearing; an upfitter adds steel brackets under the frame for seat rails.
+- **#67412 "Stock floor washers"** (2018): Sprinter floor hardware is reusable.
+- **#73081 "New floor covering"** (2019): one-piece roll vinyl keeps dirt and liquids out of seams.
