@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 54, 2026-12-02)
-**Read so far: 954 new threads** across make-up scrapes 1–7 and rounds 9–54 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 55, 2026-12-02)
+**Read so far: 972 new threads** across make-up scrapes 1–7 and rounds 9–55 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 304. The next round goes to forum 5 from page 305 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 308. The next round goes to forum 5 from page 309 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2802,3 +2802,36 @@ Source: forum 5 sorted by views, pages 301–304. Vehicle-specific Sprinter deta
 - **#70955 "Duck cloth for a couch or bed"** (2018): canvas duck is tough and washable; marine vinyl glued with HH-66.
 - **#84932 "Overhead cabinet lift hardware"** (2020): Blum Aventos HK-XS lifts with soft-close hinges beat springs, which slam a door shut if bumped.
 - **#90197 "Dometic fridge slide mounting"** (2020): bolt through the floor and sheet metal, or put flush L-track down so it can move later; the slide isn't truly full-extension.
+
+## Round 55 (2026-12-01, 9:30 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 305–308. Vehicle-specific Sprinter details are marked.
+
+**Safety and heat**
+- **#120500 "Small on-demand propane water heater"** (2023): unvented instant heaters are meant to run outside; inside they eat oxygen and make CO (borabora); a Joolca HotTap mounted in a rear-door box with the tank outside avoids it.
+  - **For this build:** if you ever add hot water, keep any propane heater outside the van, like your Roam stove at camp.
+- **#120182 "Chinese diesel heater install"** (2023): a stainless sleeve through the floor keeps the hot exhaust clear of plywood; the kit's mounting plate seals the hole (Sprinter-specific aux-battery wiring).
+- **#109184 "Insulation: will it help?"** (2022): insulation slows heat both ways; in sun, a dark uninsulated van's loft bed got unbearable at 60 °F outside; ventilation is what cools, insulation only delays the peak.
+  - **For this build:** the upper bed in your pop top gets the sun-warmed canvas; open the zip windows and run the cap fan on warm days.
+- **#141879 "Wind-driven roof vent"** (2025): turbine vents move little air and aren't reversible or predictable; a powered fan plus a window by the bed works better.
+- **#136539 "MaxxFan Dome Plus"** (2024–26): rated 200 CFM (50–100 real with a screen) vs about 800 CFM for a 14″ MaxxFan.
+  - **For this build:** keep the full-size cap fan.
+- **#57406 "MaxxFan 7500K air-in doesn't work"** (2017): reversing a fan that's still spinning can damage its switching circuit; stop it first; MaxxAir support replaced a remote.
+
+**Electrical**
+- **#138866 "Turning off the DC-DC"** (2025): smart Orions detect engine running by voltage, but an ignition-controlled relay or the engine-run enable is more certain; a "House2Start"-type trickle keeps the starter battery topped from the house battery.
+  - **For this build:** your Orion XS is enabled by the Engine Run signal (v73), which is the certain way.
+- **#138556 "Blue Sea ACR with LiFePO4"** (2025): a voltage-sensing ACR can stay latched with lithium's high resting voltage; use a DC-DC or Victron Li-ct (Sprinter D+ wiring).
+- **#100627 "Wire selection"** (2021): 12 AWG THHN works for small loads, but finer-stranded marine wire is more flexible and corrosion-resistant; aim for 1–2% drop.
+- **#117175 "Switch between two power sources"** (2023): an SPDT (center-off) battery selector works when both share a ground.
+
+**Cabinets, panels, hardware**
+- **#108563 "Accuride 3832 slides"** (2022–23): heavy-duty and push-to-open slides still let drawers open on bumpy roads; use latches (Blum Tip-On opened on city streets).
+  - **For this build:** your Southco latches (v66) are the fix.
+- **#136391 "Rust Bullet/POR-15 with rivnuts"** (2024): paint or epoxy-prime the hole and set the rivnut wet; grade 8.8 bolts strip before a Sherex rivnut; ⅛″ rubber between panels and steel.
+- **#78581 "Pointed stud for marking holes"** (2019): pointed set screws or a ground all-thread stud in each rivnut mark the panel; or tap cardboard over the PlusNuts.
+- **#57855 "Interior panel fasteners"** (2017–23): Christmas-tree clips by the hundred; clipsandfasteners.com.
+- **#132130 "Bolt sources"** (2024): McMaster-Carr for quality and dimensioned drawings; Bolt Depot.
+- **#129659 "L-track spacing for seats"** (2024): no standard; SmartFloor rails are 173 mm apart; commercial bases adjust in width.
+- **#39087 "Mounting bed rails level"** (2015): nothing in a van is square; hang a reference board from a roof rib and measure down from it.
+  - **For this build:** for the wall-side top rails, measure from a common reference, not the curved floor.
+- **#109621 "Fridge placement"** (2022): a chest fridge at the end of the counter by the slider loads from outside; "truck fridges" are the same Indel unit as an Isotherm Cruise for less.
