@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 52, 2026-12-02)
-**Read so far: 918 new threads** across make-up scrapes 1–7 and rounds 9–52 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 53, 2026-12-02)
+**Read so far: 936 new threads** across make-up scrapes 1–7 and rounds 9–53 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 296. The next round goes to forum 5 from page 297 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 300. The next round goes to forum 5 from page 301 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2729,3 +2729,42 @@ Source: forum 5 sorted by views, pages 293–296. Vehicle-specific Sprinter deta
 - **#83449 "Roof vent leaking"** (2020): wood spacers on the roof rot and move; build up roof ribs with butyl or an adapter; Eternabond tape for repairs.
 - **#76147 "Roof cable entry plate"** (2019): a VHB-bonded NEMA 4X box with glands and a grommet on the roof hole lets you add cables later.
 - **#37828 "Solar over a working fan"** (2015): tilt the panel or use a louvered cover.
+
+## Round 53 (2026-12-01, 8:00 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 297–300. Vehicle-specific Sprinter details are marked.
+
+**Safety**
+- **#125016 "CO/propane reminder"** (2023): a mother and two sons died of CO in a camper; posters: cook with the roof fan exhausting and a window open, never run an unvented propane heater or water heater inside, and replace old alarms. **Tim Hodgson:** a CO alarm's test button only tests the battery and buzzer, not the sensor, so replace alarms by their end-of-life date.
+  - **For this build:** your v77 alarms note says to replace by end-of-life; with your son sleeping upstairs, treat that date as firm.
+
+**Electrical**
+- **#124414 "Lights flicker when the pump runs"** (2023): the fix was a PWM dimmer from the same maker as the LED lights; some LEDs flicker with small voltage dips (also when a diesel heater's glow pin starts); a clamp meter checks pump current.
+  - **For this build:** buy the dimmers and strips from one maker (v70).
+- **#139782 "Electric cooking on a 1,000 W inverter"** (2025): a "600 W" microwave draws about 1,050 W, which is 105 A at 12 V and trips a 100 A BMS; size the inverter at 1,200 W or more and work out an energy budget.
+  - **For this build:** your 2,000 W inverter and 220 A BMS cover a small kettle; induction at full power is the limit.
+- **#86636 "Inverter/charger vs separate units"** (2020–21): an all-in-one with a transfer switch (MultiPlus) is simplest for shore power; heavy, short cables between charger and battery so it reads voltage correctly; keep LiFePO4 between 20 and 80% when parked on shore power.
+- **#50143 "Lithium system questions"** (2016): a battery monitor (BMV) matters more than a display hub; a single clear display helps others who use the van.
+  - **For this build:** worth it for your wife, who'll be checking the battery when you're not there.
+- **#109324 "Patch a hole in the roof"** (2022): aluminum plate on urethane sealant, or aluminum tape under Eternabond.
+
+**Heat and windows**
+- **#80209 "Planar 2D at 10,000 ft"** (2019–20): Planar (Autoterm) heaters compensate for altitude automatically; buy the North American/EU version.
+- **#98101 "Espar high-altitude module location"** (2021): the altitude sensor just needs to be in a dry spot open to air (inside the van is fine).
+  - **For this build:** your Hcalory's altitude mode is set on its controller; check it works at your usual camping heights.
+- **#78110 "Insulated window inserts in the Arctic"** (2019): Thinsulate-plus-Reflectix covers beat Reflectix alone in both seasons; the seal to the frame matters more than the material; a passenger van's glass is the big loss.
+  - **For this build:** matches v74; make the cover edges seal well.
+- **#57308 "Floor-mounted fan concept"** (2017): bathroom-type blowers move air through ducts where axial fans can't; listen to them in a store to pick a quiet one.
+- **#61455 "EZ-Breeze fan"** (2017): low-profile vents (LeMans) let solar go over the top.
+
+**Roof**
+- **#62137 "Plasma cutting fan holes"** (2017–18): it works but needs bare metal for the arc, and the slag set the cardboard catch sheet on fire; a jigsaw or nibbler is simpler.
+- **#101283 "PlusNuts for roof rails"** (2021): PlusNuts are fine for light loads like solar but through-bolt a full rack; their shoulder lifts a rail about 1/16″, so shim or bed it in butyl (Sprinter roof rails).
+- **#112157 "SCA pop top"** (2022): a European pop top with a 47 × 78″ bed; it had no roof vent, which owners found too hot at 105 °F.
+  - **For this build:** your CCV top has the fan; keep it.
+
+**Cabinets and beds**
+- **#137516 "What wood for cabinets?"** (2025): Baltic birch or Europly (no edge banding needed), marine ply with waterproof glue lines, Okume where weight matters.
+- **#133189 "Countertop options"** (2024): thinner tops with thickened edges save weight; a balancing sheet under any laminate; seal every edge.
+  - **For this build:** seal the butcher block's underside and end grain too, not just the top.
+- **#112346 "Shower walls in 80/20 slots"** (2022): twin-wall polycarbonate needs a backing or caulk pulls away in vibration; FRP is proven.
+- **#103097 "Bolt-in platform bed"** (2021): Van Compass Flip & Load, RB Components panel beds.
