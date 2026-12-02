@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 59, 2026-12-02)
-**Read so far: 1,044 new threads** across make-up scrapes 1–7 and rounds 9–59 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 60, 2026-12-02)
+**Read so far: 1,062 new threads** across make-up scrapes 1–7 and rounds 9–60 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 324. The next round goes to forum 5 from page 325 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 328. The next round goes to forum 5 from page 329 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2972,3 +2972,41 @@ Source: forum 5 sorted by views, pages 321–324. Vehicle-specific Sprinter deta
   - **For this build:** with the bed made, make sure the rear doors can still be opened from inside as a second exit.
 - **#88597 "RB Components wall braces vs Adventure Wagon"** (2020–23): RB braces are cheaper and pick-and-choose.
 - **#36009 "Repairing floor rust"** (2014): grind, rust converter, primer and two coats; Eastwood Rust Encapsulator.
+
+## Round 60 (2026-12-02, 1:35 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 325–328. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#76629 "Grounding questions"** (2019): if every DC load has its own negative wire, the house negative doesn't strictly need a chassis bond (some prefer isolated systems), but a DC-DC/alternator connection and the inverter's AC side do need bonding per the manuals (deleted member, calbiker).
+  - **For this build:** with a DC-DC from CCP2, bond the house negative to chassis at one point as the Orion manual directs, and bond the inverter case.
+- **#141975 "Always-on cigarette socket for Starlink Mini"** (2025): a Mini averages 11–24 W but peaks near 100 W and needs at least 12 V at its end; a 100 W USB-C PD adapter on a house-fed socket works; don't run it from the starter battery.
+  - **For this build:** your 60 W USB-C outlets (v87) may be marginal for a Mini; a 100 W PD outlet on its own fuse would cover it.
+- **#78497 "LiFePO4 with built-in heater"** (2019): self-heating batteries for cold; insulate battery boxes.
+  - **For this build:** the Renogy is self-heating already (v55).
+
+**Floors and beds**
+- **#139141 "Glue vs screws for the floor"** (2025): many owners skip glue so the floor can come out for maintenance; reuse tie-down points and back new holes with steel plates; grade 10.9 bolts (Sonntag69).
+  - **For this build:** matches your unglued floor and U-bracket anchors (v62).
+- **#81614 "Bunk or raised platform for kids"** (2019): E-track pop-riveted to the wall with cross supports carries a platform without legs.
+- **#92187 "Webbing or rope platform bed"** (2020–23): trampoline mesh or 3″ ratchet webbing between wall rails gives a sprung bed; spreader bars stop the walls being pulled in; the CaveVan hammock is a commercial version.
+  - **For this build:** for a future toddler bunk, a tensioned net or hammock is light and safe-sided.
+- **#103746 "Lontape flooring tape"** (2021): double-sided flooring tape holds vinyl very strongly (hard to lift later).
+- **#122308 "144″, seat 6, sleep 4"** (2023): families use fold-down bunks above a bench, a pop top for two, and a rotated bench plus swiveled seat as a long bed.
+- **#40633 "Seating a third person"** (2015): add a single seat on its own base behind the driver, but check under the floor for the fuel tank before drilling.
+  - **For this build:** on the Transit the fuel tank sits under the driver-side floor too; check before drilling any anchor holes there.
+
+**Pop tops and roof**
+- **#108867 "Awning with an SCA pop top"** (2022–23): the Roambuilt Poptoprack never shipped; awnings mount to the OEM roof rails with brackets (Sprinter rails).
+- **#85865 "MaxxFan clearance between panels"** (2020): a MaxxFan Deluxe body is 16.4″ wide; about ½″ each side is enough for the lid.
+- **#113727 "Preventing rust at rivnuts and window cuts"** (2022): file, zinc primer (Rustoleum GalvaZinc) or 2K paint on cut edges; set rivnuts in wet adhesive, which also stops them spinning; seal under bolt heads outside.
+- **#131895 "CR Laurence window leaks"** (2024): leaks were the window-to-skin seal and uncovered factory vent holes around the opening; tape test, then Dicor tape over the vent holes, and tighten the trim ring enough to compress the seal.
+  - **For this build:** your passenger Transit's factory glass is bonded; if any window leaks, tape-test it first to find which seam.
+
+**Water, heat, cooking**
+- **#48818 "Water tank placement"** (2016): design tank mounts for about 4× the full weight (1,000 lb for 32 gal) because of dynamic loads; fill tubes need a vent.
+- **#139125 "Are plumbing valves necessary?"** (2025): not strictly; carry PEX clamps, a splice and end plugs; a pump that cycles with nothing open means a leak.
+  - **For this build:** matches v84's pump flex note; a few PEX spares in the kit.
+- **#115851 "Espar D2 vs D4"** (2022): a D2 pulling cold outside air only gains about 30 °F; recirculating inside air gains 60+ °F; aim the outlet across the floor; floors stay the cold spot.
+  - **For this build:** your outside heater draws outside air, so on very cold nights it will heat less than a recirculating unit; check whether the Hcalory can take a return-air duct from inside.
+- **#46124 "Removable stove top"** (2016): tension or draw latches hold a camp stove on the counter and release fast.
+- **#74197 "Identifying insulation"** (2019): grey felt may be denim or jute, not Thinsulate (white with a black scrim); pull a panel to check.
