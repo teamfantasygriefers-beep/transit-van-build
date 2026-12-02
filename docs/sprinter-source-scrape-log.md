@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 61, 2026-12-02)
-**Read so far: 1,080 new threads** across make-up scrapes 1–7 and rounds 9–61 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 62, 2026-12-02)
+**Read so far: 1,098 new threads** across make-up scrapes 1–7 and rounds 9–62 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 332. The next round goes to forum 5 from page 333 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 336. The next round goes to forum 5 from page 337 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3042,3 +3042,36 @@ Source: forum 5 sorted by views, pages 329–332. Vehicle-specific Sprinter deta
 - **#78390 "MaxxAir 7500 colours"** (2019): white or smoke lids (tint in the UK); a MaxxShade blacks it out.
 - **#72028 "Digital thermostat for a DC fridge"** (2018–19): Isotherm's SEC or an Inkbird controller gives a set temperature instead of a dial.
 - **#29591 "Exhaust heat near batteries"** (2013): keep batteries well away from the tailpipe.
+
+## Round 62 (2026-12-02, 3:05 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 333–336. Vehicle-specific Sprinter details are marked.
+
+**Heat**
+- **#119667 "Diesel heater install question"** (2023): mounting a heater under the van and ducting only the hot air in means it heats outside air; **gltrimble:** "A 2k heater that draws return air from inside the van will outperform a 5k heater that uses outside return air"; most heaters aren't rated for wet outside mounting (Shawn182, vreihen).
+  - **For this build:** directly relevant to your outside Hcalory (v114).
+- **#126748 "Winter readiness: floor insulation and gray tank"** (2023–25): ¾″ EVA gym mats laid on the floor for winter kept a 2 kW heater up with single digits for two weeks in Utah; they lift out in spring for headroom.
+  - **For this build:** cheap foam tiles on the aisle floor for winter trips, stowed in summer.
+- **#127894 "Routing fuel line to an inside tank"** (2024): owners advise against carrying fuel inside (NFPA); diesel drips when filling.
+  - **For this build:** your Hcalory's tank stays outside with the heater.
+- **#104684 "Espar 'No Heater' fault"** (2021–23): intermittent controller mismatch faults cleared by pulling both fuses; triggered by forcing quick shutdowns.
+- **#81741 "Cold-weather outdoor shower"** (2019): small tankless heaters struggle near freezing and vary temperature with on/off flow; a sous-vide heater in a bucket gives an even temperature.
+- **#70259 "Spray foam under the floor"** (2018): possible but permanent and collects road grime; heat tape alongside PEX is a simpler freeze guard.
+
+**Electrical**
+- **#115884 "House electrical quit on the road"** (2022): everything died because the main disconnect switch had a bad connection; washboard roads loosen bolted joints; with solar connected, voltages look fine, so disconnect solar and trace from the battery (blutow, Motormad).
+  - **For this build:** after rough roads, check the battery switch, Class T and bus-bar lugs (v79, v106).
+- **#72625 "Charging lithium via an Enerdrive DC-DC"** (2019): use the D+/ignition signal as the trigger; one negative from the house battery to the factory chassis point (Sprinter EK1).
+  - **For this build:** your Orion uses the Engine Run signal (v73).
+- **#71210 "Induction cooktop makes the inverter hum"** (2018): the cooktop's resonant circuit interacts with some inverters even on standby; unplug it when not in use; one inverter set a blender on fire while just plugged in.
+- **#89732 "Brushless inverter fridge compressors"** (2020): variable-speed compressors save power but these were 120 V only; marklg sceptical of "half the current" claims.
+- **#104956 "Renogy 50 W flexible panel"** (2021): fine as a portable trickle; flexible panels glued flat get hot spots and crack; mount on drilled ply with standoffs for air.
+- **#94364 "Solid roof rack to shade the roof"** (2021): a shade platform with an air gap lowers the cabin temperature (Land Rover's safari roof); paint the underside white.
+- **#87529 "Can I run a dorm fridge?"** (2020): about 80 Ah a day plus 15–20% inverter loss; home fridges also dislike being off-level.
+
+**Interior, water**
+- **#88545 "Removable fridge cabinet"** (2020): a glued fiberglass–polyiso–fiberglass box is lighter than 80/20; follow the maker's vent area; bolt the fridge through its own mounting points.
+- **#116321 "Sound insulation in the slider step well"** (2023): Thinsulate under the step-well trim (hein), Dynamat, or foam on the back of an edge angle; road noise through the step was loud in rain.
+  - **For this build:** worth doing when the floor-edge backer rod goes in (v89).
+- **#73694 "Fill roof ribs with foam?"** (2019): pulling Thinsulate strips through with a fish tape was the easiest part; expanding foam risks distortion.
+- **#89091 "Water filter"** (2020): clear housings show filter condition; grease O-rings with food-safe silicone and don't over-tighten; carry spare O-rings and a wrench.
+- **#98301 "Folding bench/bed on OEM seat mounts"** (2021): rock-and-roll beds usually need L-track floors; one owner built his own on the passenger van's seat threads.
