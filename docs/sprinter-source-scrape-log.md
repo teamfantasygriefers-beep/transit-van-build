@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 72, 2026-12-02)
-**Read so far: 1,278 new threads** across make-up scrapes 1–7 and rounds 9–72 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 73, 2026-12-02)
+**Read so far: 1,296 new threads** across make-up scrapes 1–7 and rounds 9–73 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 376. The next round goes to forum 5 from page 377 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 380. The next round goes to forum 5 from page 381 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3416,3 +3416,38 @@ Source: forum 5 sorted by views, pages 373–376. Vehicle-specific Sprinter deta
 - **#71308 "TouRig window covers"** (2018): well insulated; Velcro the gap around the mirror; straps through the door glass can trip the daytime running lights.
 - **#128392 "Murphy bed or pop top"** (2024): a Murphy bed is warmer and cheaper; owners note pop-top beds are cold and windy and need a climb at night.
   - **For this build:** reinforces the pop-top heat and wind notes (v67, v109).
+
+## Round 73 (2026-12-02, 11:55 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 377–380. Vehicle-specific Sprinter details are marked.
+
+**Pop top**
+- **#97375 "Recent Colorado Camper Van pop top experience"** (2021): an owner who had seen both found CCV's install work superior to Sportsmobile's (clean cut, primed edges, tidy wiring), after being explicit about expectations; their one regret was not discussing CCV's solar prewire, since their DC-DC limited input voltage.
+  - **For this build:** your CCV top has fan wiring pre-run; ask CCV what gauge and fuse their solar prewire is, if any, before choosing panel wiring.
+
+**Heat**
+- **#126902 "Diesel heater sizing and carbon buildup"** (2023–24): a well-insulated van with good window covers stays warm on 2 kW down to single digits at 7–9k ft; altitude-adjusted heaters lose about 4% per 1,000 ft; a slider latch air leak and an insulated cab divider matter.
+- **#107272 "Espar D2 temp sensor issue"** (2022): erratic room-temperature readings from a failed remote sensor; a cheap NTC replacement works.
+
+**Electrical**
+- **#130517 "LiFePO4 ventilation?"** (2024): owners judge venting a LiFePO4 box unnecessary; focus on fire prevention in wiring (good cables, no chafe, quality switches); a melted master switch was one owner's only event.
+- **#134669 "Renogy inverter/charger setup"** (2024): a shunt monitor drifts and needs a full charge to resync; set the inverter/charger's battery type and voltages per Renogy for your bank.
+- **#125581 "Shore charging without an inverter/charger"** (2023): any lithium-capable charger on the bus works; fuse it at the bus end too, since the battery can feed back.
+
+**Water**
+- **#133594 "Pulled my fresh tank after 4 years"** (2024): translucent tank and fill lines grew algae and sludge; opaque PEX stayed clean; a few bleach flushes a year keep a tank clean.
+  - **For this build:** supports v120; use an opaque jug or keep it covered.
+- **#116957 "Water pump is pulsing"** (2023): a pump that pulses every minute or two with taps closed has a tiny leak or a leaking check valve (often debris from a filter change); cap the pump outlet to test; an inlet strainer prevents it.
+  - **For this build:** see the new backlog item.
+- **#116345 "Exterior water fill location"** (2023): a low fill behind the rear wheel collects road dirt; use a check-valve inlet and a large vent.
+- **#112248 "Conduit for gas and water across the floor"** (2022–23): follow a crossmember, gas-rated copper, rubber-lined P-clips every foot, grommets; NFPA 1192 in the US.
+
+**Structure and interior**
+- **#97509 "80/20 bed frame to the D-rings with zip ties"** (2021): zip ties can't take shock loads; a crash is 10–30 g, so use rated ratchet straps or bolts.
+  - **For this build:** matches the jug restraint note (v104).
+- **#147667 "Insulation critique"** (2026): condensation is worse without insulation; block rodent entry points; heavy moving blankets on a curved rod make a decent cab divider.
+- **#115956 "Coin flooring over the existing floor"** (2022): Roberts 2310 adhesive after sanding; cheap coin flooring scratches.
+- **#85118 "Warping sheet metal at window installs"** (2020): bond a ply backer first, and let the screws thread into the backer rather than the sheet metal.
+- **#63368 "Sliding window leaking"** (2018–22): an under-filled urethane bead failed a water test; a glass shop reinstalled it for $150.
+- **#112313 "Upholstered panels with no visible screws"** (2022): Velcro, OEM-style trim clips or Keku concealed clips.
+- **#110782 "Flarespace CRL bunk windows leaking"** (2022): spray front to back when washing; drain holes at the bottom.
+- **#51874 "Two-person bench in factory fittings"** (2016): cutting down a factory bench (Sprinter).
