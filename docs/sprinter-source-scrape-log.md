@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 55, 2026-12-02)
-**Read so far: 972 new threads** across make-up scrapes 1–7 and rounds 9–55 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 56, 2026-12-02)
+**Read so far: 990 new threads** across make-up scrapes 1–7 and rounds 9–56 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 308. The next round goes to forum 5 from page 309 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 312. The next round goes to forum 5 from page 313 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2835,3 +2835,39 @@ Source: forum 5 sorted by views, pages 305–308. Vehicle-specific Sprinter deta
 - **#39087 "Mounting bed rails level"** (2015): nothing in a van is square; hang a reference board from a roof rib and measure down from it.
   - **For this build:** for the wall-side top rails, measure from a common reference, not the curved floor.
 - **#109621 "Fridge placement"** (2022): a chest fridge at the end of the counter by the slider loads from outside; "truck fridges" are the same Indel unit as an Isotherm Cruise for less.
+
+## Round 56 (2026-12-01, 10:15 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 309–312. Vehicle-specific Sprinter details are marked.
+
+**Pop tops**
+- **#136072 "Pop Rak pop top impressions"** (2024–25): a cheaper SCA-style top ($11–16k installed) compared with Sportsmobile, Field Van, SCA and Colorado Camper Van; a year later the poster warned the company appeared to have gone out of business, with deposits lost.
+  - **For this build:** another reason your CCV top is a good choice; keep CCV's warranty papers and parts contacts handy.
+
+**Electrical**
+- **#88916 "Battery monitor always says 100%"** (2020): a shunt installed backwards (the heavy cables, not just the sense wires) reads discharge as charge; also check the monitor's "full" voltage setting, which resyncs it.
+  - **For this build:** after install, check the monitor shows a negative current when the fridge runs.
+- **#112777 "Fridge with AC/DC transfer"** (2022): with a charger on shore power, a DC-only fridge just runs off the charger, with no battery wear.
+  - **For this build:** your BF65 on DC is fine.
+- **#70803 "Running a wire through the roof"** (2018): cable glands and deck seals (Scanstrut) pass connectors that don't fit standard solar entries; use round SOOW cord through a gland, not flat cable.
+- **#121610 "Ditching propane for all-electric"** (2023): a 400 Ah battery holds about 5 kWh; a gallon of propane holds 27 kWh; for cooking and heat, fuel still wins; solar fails under trees (marklg, lady3jane).
+  - **For this build:** your Roam propane stove plus diesel heat plus lithium for 12 V is the mix these owners recommend.
+
+**Structure, beds, cabinets**
+- **#87424 "Happijac bed lift and frame flex"** (2020–22): let one end of a lift frame float in a guide so body flex doesn't bind it; a full bed is 53 × 74″ in a Sprinter (Sprinter width).
+- **#126425 "Reinforcing 80/20 beds"** (2023): extra 80/20 cross members beat steel straps; ATV ramps across wall rails make a light, strong bed base.
+- **#43717 "Overhead cabinet reinforcement"** (2015): oak blocking or 2×4s bolted between roof cross braces, L-track on rivnuts, or PlusNuts into the roof and side rails.
+- **#94460 "Garage wall coverings"** (2021–23): ABS panels on the factory push-pin holes, or Lonseal/PVC flooring glued up the wall, take hits from gear.
+- **#48226 "Fastening wall panels"** (2016): pressure-sensitive adhesives fail in van heat; use contact cement (3M 90) and mechanical fasteners; flanged L-track holds panels and is adjustable.
+
+**Windows, noise, water**
+- **#148090 "Sliding-door window style"** (2026): awning (bottom-opening) windows can stay open in rain; some sliders leaked within two years; Arctic Tern's screw-tightened gasket can be re-squeezed; water-test new windows within days of fitting.
+  - **For this build:** your passenger Transit has fixed factory glass; this only matters if you swap one for a venting window.
+- **#50705 "Popping road noise"** (2016): check for loose items and drop rear tire pressure from 70 to a sensible load pressure; Thinsulate and rubber shelf liners quiet things.
+  - **For this build:** run the tire pressures on your Transit's door sticker for your loaded weight, not the max on the sidewall.
+- **#75623 "Sanitizing the water tank"** (2019): bleach solution through a raised jug or hose; Thetford sanitizer kits once a year.
+- **#81695 "Chinese diesel water heater"** (2019): aluminum heat exchangers corrode if fresh water goes straight through; use a coolant loop.
+- **#111832 "Removable slider bug screen"** (2022): turn-button fasteners and snaps on the pillar instead of permanent clips let the screen come down.
+  - **For this build:** matches your v81 screen; snaps make it removable.
+- **#37028 "Non-conventional insulation"** (2014): a closed-cell camp pad cut to fit the roof-vent opening stops frozen condensation dripping in the morning (hein).
+- **#59393 "Solar panel overhanging the front"** (2017): an overhanging panel catches air and can chatter and crack; add a fairing or use one longer panel.
+- **#50955 "Trimming a new floor at the doors"** (2016): reuse the passenger van's step trim pieces, raised to the new floor height.
