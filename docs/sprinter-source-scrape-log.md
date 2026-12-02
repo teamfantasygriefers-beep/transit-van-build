@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 63, 2026-12-02)
-**Read so far: 1,116 new threads** across make-up scrapes 1–7 and rounds 9–63 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 64, 2026-12-02)
+**Read so far: 1,134 new threads** across make-up scrapes 1–7 and rounds 9–64 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 340. The next round goes to forum 5 from page 341 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 344. The next round goes to forum 5 from page 345 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3110,3 +3110,35 @@ Source: forum 5 sorted by views, pages 337–340. Vehicle-specific Sprinter deta
   - **For this build:** your frame bolts to floor anchors and the wall rail with slotted holes (v65), which allows for flex.
 - **#65217 "Under the front seats: Dynamat or Thinsulate?"** (2018): Thinsulate compresses under mats, so use deadener plus foam there; Thinsulate in pillars, kick panels and pedestals.
 - **#138006 "XPLR window cover fit"** (2025): the maker remade covers until they fit; push back on gaps at the bottom.
+
+## Round 64 (2026-12-02, 4:45 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 341–344. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#53279 "Distribution of power from the house battery"** (2017): six lugs stacked on one battery post (ABYC allows four); put only the main cable on the post and everything else on a bus bar or Blue Sea PowerPost; a copper bar needs 10–20% more area than the equivalent cable, and flat, clean contact faces.
+  - **For this build:** used in v116's rough-road note.
+- **#149596 "Electrical advice needed"** (Nov 2026): a battery tender charging the starter battery from the house battery while the DC-DC is enabled sends current in a circle; enable the DC-DC only with the engine running (D+ on a Sprinter).
+  - **For this build:** your Orion is enabled by the Transit's Engine Run signal (v73), so a shore-power tender on the starter battery is fine.
+- **#104945 "Victron Smart BMS CL 12/100 or Orion DC-DC"** (2021–24): the CL 12/100 limits alternator current by its fuse size (one owner fused at 60 A on a 250 A Sprinter alternator); owners report Orion 30s running very hot.
+  - **For this build:** the CL 12/100 only works with Victron batteries, so it doesn't apply to the Renogy; give the Orion XS air.
+- **#126402 "Victron AC/DC charger"** (2023): in a parallel bank, charge each battery separately to full before connecting, or the BMSs can trip as they balance.
+- **#42225 "Circuit breaker instead of fuse?"** (2015): a breaker on the house side doubles as a charging disconnect; one 8-year-old breaker failed from age.
+- **#64233 "Solar switch or breaker"** (2018): a breaker between panel and controller lets you work on the controller; Renogy says never connect panels without the battery connected first.
+  - **For this build:** when servicing the Rover, switch solar off first and reconnect it last.
+- **#52280 "LED lights in two zones"** (2016–17): crimp butt splices with heat shrink rather than tap splices, which damage wire; 2 A fuse per lighting zone.
+
+**Water**
+- **#125614 "Protecting water below freezing"** (2023): drain, blow out or fill with pink antifreeze anything where water can sit (valves, traps, low spots); water expands below about 40 °F.
+- **#99531 "Using all the water in a tank"** (2021): a dip tube from a top fitting empties the tank without bottom fittings.
+- **#89248 "Shurflo pump to faucet"** (2020): a Shurflo elbow adapter plus a ½″-to-⅜″ reducer, or a brass barb, connects a jerry-can pump to a faucet line.
+- **#82844 "Quick connects for plumbing"** (2020): CPC HFC-series couplings for drinking water; Koolance no-spill couplings.
+- **#109764 "Wheel-well water tank"** (2022): a 29 gal wheel-well tank fits the Transit; ask for a 5″ cleanout bung.
+
+**Structure and mounting**
+- **#114563 "L-track on side walls"** (2022): a bolt, washer and nut outperforms a PlusNut for pull-out but needs access behind; lubricate the bolt when setting PlusNuts.
+- **#40399 "Different floor install method"** (2015): ⅛″ foam tape under floor battens noticeably damped sound.
+  - **For this build:** supports the cabinet foam isolation item.
+- **#46459 "Bed rail on sliding doors"** (2016): don't hang bed rails on a slider; mount to the B and C pillars.
+- **#113427 "Long slides for 15-series 80/20"** (2022–23): Accuride 3732 slides match 15-series; long slides can be stacked.
+- **#50216 "Vent holes between roof ribs"** (2016): a roof fan can sit right against a rib; an HDPE adapter flattens the corrugations (Sprinter roof).
+- **#90736 "Espar through 1.5″ of floor insulation"** (2020): a square-to-round duct transition as a heat shield around the heater's intake, exhaust and fuel lines.
