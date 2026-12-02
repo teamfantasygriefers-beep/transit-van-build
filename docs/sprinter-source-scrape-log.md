@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 50, 2026-12-02)
-**Read so far: 882 new threads** across make-up scrapes 1–7 and rounds 9–50 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 51, 2026-12-02)
+**Read so far: 900 new threads** across make-up scrapes 1–7 and rounds 9–51 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 288. The next round goes to forum 5 from page 289 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 292. The next round goes to forum 5 from page 293 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2664,3 +2664,36 @@ Source: forum 5 sorted by views, pages 285–288. Vehicle-specific Sprinter deta
   - **For this build:** matches v66.
 - **#59776 "Seat bolt receptacles on all models?"** (2017): factory cargo frames don't have seat nuts; crew and passenger vans do (Sprinter-specific).
   - **For this build:** your passenger Transit has the factory seat-mount points your floor anchors use.
+
+## Round 51 (2026-12-01, 6:20 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 289–292. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#84598 "Sterling B2B blowing its breaker"** (2020): a cheap 40 A resettable breaker in the hot engine bay tripped under a 30 A charger, because fuses and breakers derate with heat (capacity can halve at 175–200 °F); check real current with a clamp meter.
+  - **For this build:** your CCP2 fuse sits on the seat pedestal, not under the hood, which helps; still size it per v85/v90.
+- **#90027 "Wiring a DC-DC with solar"** (2020): a DC-DC and solar controller can both charge the house battery at once; wire the DC-DC close to the starter battery (or its connection point), not at the alternator, since the battery buffers spikes.
+  - **For this build:** CCP2 is that connection point.
+- **#75565 "Calculating load for wire size"** (2019): size wire for the load, then the fuse at 125%, then go a size up for voltage drop; every crimp, switch and breaker adds resistance; use higher-temperature insulation in hot spots like under a dark roof.
+- **#50097 "Why wire-size charts disagree"** (2016): charts differ on acceptable voltage drop; calculate it yourself (mΩ/ft × length × amps); at RV loads, sizing is about efficiency more than heat.
+- **#107594 "Battery internal vs monitor temperature"** (2022): a monitor's terminal-mounted sensor read 6–8 °F above the battery's internal one; don't "calibrate" them to match; stack the BMS lug under the cable, not on top (firebat45).
+- **#131954 "Lithium compatibility"** (2024): a shop claimed a fuse block was "incompatible" with lithium, which posters called nonsense (a fuse block doesn't care about chemistry); check for CCA "car audio" wire and loose shunt connections instead.
+- **#121952 "Planning house power"** (2023): don't run a 120 V dorm fridge off an inverter 24/7 (idle draw near 1 A); a 12 V fridge saves the most.
+- **#93645 "Beginner doing my own electrical"** (2020–21): start with cable sizing and voltage drop; plan how you'll put power back in, not just what you'll use.
+- **#58769 "12 V outlet on top of the dash"** (2017): USB ports drilled into the dash cubby (two plastic layers) with wires behind the stereo (Sprinter dash).
+  - **For this build:** the Transit's dash has its own USB and upfitter points; check before drilling.
+
+**Heat, insulation, flooring**
+- **#94622 "Portable diesel heater"** (2021): all-in-one boxed heaters still need their exhaust and intake outside; never pipe a heater's air in through the cabin filter box.
+  - **For this build:** matches your outside Hcalory, ducted in.
+- **#59002 "Heated roof"** (2017): melting snow off panels with engine coolant or heater pads; posters doubted it was worth it.
+- **#35906 "Door insulation"** (2014): water normally runs down inside door skins; keep the factory moisture barrier over the inner skin and don't block the drains.
+  - **For this build:** applies to Transit doors too; Thinsulate only, and leave the drains clear.
+- **#47170 "Flooring expansion"** (2016): vinyl and composite are stable; a few mm over 3–4 ft is fine.
+- **#40918 "DIY new floor"** (2015–21): don't rely on adhesive, because the floor moves as the van twists; through-bolt with large washers or plates under heavy items; T-nuts from below.
+
+**Cabinets, beds, windows**
+- **#35105 "Stove to overhead cabinet distance"** (2014): 24–30″ over burners is common; check the stove's label; moisture from propane combustion matters as much as heat.
+  - **For this build:** the Roam stove's lid sits open under the pop-top opening; keep the canvas well clear of the burners.
+- **#123962 "North-south raised bed"** (2023): Unistrut frame with poplar slats and breathable landscape fabric under a latex mattress for airflow; IKEA Skorva rails on L-track.
+  - **For this build:** matches v100 (air under the mattresses).
+- **#115583 "Arctic Tern window blind rattle"** (2022–23): roller bearings with play rattle while driving; Thinsulate strips and shims quiet them.
