@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 58, 2026-12-02)
-**Read so far: 1,026 new threads** across make-up scrapes 1–7 and rounds 9–58 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 59, 2026-12-02)
+**Read so far: 1,044 new threads** across make-up scrapes 1–7 and rounds 9–59 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 320. The next round goes to forum 5 from page 321 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 324. The next round goes to forum 5 from page 325 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2939,3 +2939,36 @@ Source: forum 5 sorted by views, pages 317–320. Vehicle-specific Sprinter deta
 - **#126583 "Most common Dometic fridge"** (2023): single-compressor two-zone fridges can't hold both zones perfectly; use a remote min/max thermometer.
   - **For this build:** a cheap wireless fridge thermometer for the BF65 helps you trust it in heat.
 - **#46094 "Avoiding rust with solar mounts"** (2016): VHB tape over the whole bracket face plus screws (not over-tightened), then self-leveling sealant at the edge (hein).
+
+## Round 59 (2026-12-02, 12:45 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 321–324. Vehicle-specific Sprinter details are marked.
+
+**Cold, damp and heat**
+- **#115235 "Ice on the inside of the roof behind 1.5″ Thinsulate"** (2022): at single digits with the van at 55 °F, moisture froze on the roof steel behind the insulation; the fixes are fewer moisture sources (cooking, propane, breathing), a lower inside temperature, and real air exchange (an exhaust fan with a window cracked, or a dehumidifier); a taped vapour layer behind panels helps (wankel7, elemental, gs850gx).
+  - **For this build:** in deep cold keep the cap fan on low with a window cracked even with the heater running; your diesel heater is dry heat, so the moisture is breathing and cooking.
+- **#63500 "DIY Espar D2 maintenance"** (2018): yearly: clean or replace the burner screen and glow pin, fuel filter; carry a spare burner, glow pin, screen and filter for winter trips at altitude.
+  - **For this build:** carry a spare glow plug and fuel filter for the Hcalory on winter trips.
+- **#81399 "Espar D2 install"** (2019): the exhaust got hot enough to melt waxy underbody protection; keep the pipe clear of anything that can burn and of passers-by.
+  - **For this build:** your outside heater's exhaust extension points away from the slider; keep it off grass and away from the tires.
+- **#70155 "Hot-weather insulation and noise"** (2018): radiant barrier in an air gap wastes space; Thinsulate against the metal insulates and damps; keep a vent fan running with windows open all day to stop heat soak (Midwestdrifter, ThomD).
+- **#114464 "Insulating behind cabinets for thermal bridging"** (2022–23): the ribs stay freezing; isolate brackets from ribs with neoprene strip and nylon washers; Thinsulate loses value when compressed.
+  - **For this build:** matches your v65 thermal breaks and the v103 rib mounting.
+
+**Electrical**
+- **#47553 "Fuse block vs fused switch panel"** (2016): a fuse block for circuits plus separate switches for things you turn off often; fuses as close to the battery as possible; 3 A fuses for small LED circuits.
+- **#134959 "12 V touch-screen control panel"** (2024): S-Pod/Bantam touch controllers or Spyder; rocker switches are bulletproof and cheap to replace.
+- **#138810 "Voltage and amps jumping"** (2025): a direct alternator-to-house connection on a Euro 6 smart alternator misbehaved; a DC-DC is needed (Sprinter Euro 6).
+  - **For this build:** your Orion on CCP2 is the right way on the Transit's smart charging system too.
+- **#76189 "Solar trickle charger"** (2019): cheap sub-20 W panels in the lighter socket are mostly useless; some leak current back at night without a diode or controller.
+
+**Floors, windows, plumbing, layout**
+- **#143058 "Flooring choices"** (2025): peel-and-stick vinyl was "an unmitigated disaster" (OffroadHamster); click-lock vinyl and loose-laid rolled vinyl under the tie-downs worked; marine EVA foam flooring.
+- **#79412 "Two MaxxFans in a 170?"** (2019): two fans far apart help when there's no other inlet; drill pilot holes at the corners through roof and headliner to line up the cut.
+- **#46129 "Walking on the roof"** (2016): the roof sheet flexes and dents under point loads; work from a plywood platform or the rails.
+  - **For this build:** with the CCV cap fitted, ask CCV where (if anywhere) it can be stood on before fitting the panel or fan.
+- **#123621 "Acrylic awning vs bonded glass windows"** (2023): good acrylic lasts 10 years with polishing; awning windows can stay open in rain.
+- **#117413 "Under-sink plumbing"** (2023–24): slip joints work loose with vibration; a threaded marine drain to a barb and hose to a tank bottom needs no P-trap.
+- **#125878 "Solid partition behind the cab, no door?"** (2023): a partition helps in a crash, but think about escape: the slider can jam, so keep the rear doors usable as an exit.
+  - **For this build:** with the bed made, make sure the rear doors can still be opened from inside as a second exit.
+- **#88597 "RB Components wall braces vs Adventure Wagon"** (2020–23): RB braces are cheaper and pick-and-choose.
+- **#36009 "Repairing floor rust"** (2014): grind, rust converter, primer and two coats; Eastwood Rust Encapsulator.
