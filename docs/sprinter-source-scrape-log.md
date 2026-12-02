@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 73, 2026-12-02)
-**Read so far: 1,296 new threads** across make-up scrapes 1–7 and rounds 9–73 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 74, 2026-12-02)
+**Read so far: 1,314 new threads** across make-up scrapes 1–7 and rounds 9–74 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 380. The next round goes to forum 5 from page 381 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 384. The next round goes to forum 5 from page 385 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3451,3 +3451,40 @@ Source: forum 5 sorted by views, pages 377–380. Vehicle-specific Sprinter deta
 - **#112313 "Upholstered panels with no visible screws"** (2022): Velcro, OEM-style trim clips or Keku concealed clips.
 - **#110782 "Flarespace CRL bunk windows leaking"** (2022): spray front to back when washing; drain holes at the bottom.
 - **#51874 "Two-person bench in factory fittings"** (2016): cutting down a factory bench (Sprinter).
+
+## Round 74 (2026-12-02, 12:45 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 381–384. Vehicle-specific Sprinter details are marked.
+
+**Electrical and solar**
+- **#105532 "House electrical ground"** (2021–22): tie the DC-DC's grounds together to the nearest chassis bolt, as long as the source battery's negative is also on the chassis.
+- **#140723 "Victron DC-DC triggered by a battery charger"** (2025): a charger on the starter battery raised its voltage enough to trigger a voltage-sensing DC-DC, which then cycled on and off; an engine-run (D+/ignition) enable stops it.
+  - **For this build:** your Orion is enabled by Engine Run (v73), so a tender won't trigger it.
+- **#111846 "Downsizing a solar charge controller"** (2022): MPPT controllers limit their own output when over-paneled, but run hot at their limit; mount with air around them.
+  - **For this build:** the Rover 30 A has plenty of headroom for 200 W.
+- **#120154 "Electrical system design for review"** (2023): keep gear off the floor in case of water; 400 W of solar refilled 8 kWh by 10 am with DC loads only.
+- **#76270 "Inverter or inverter/charger?"** (2019): many find a small inverter or 12 V laptop charger covers real needs; a cheap laptop brick on a solar input can fake sun for shore charging.
+- **#68021 "Cleaning solar panels"** (2018): diluted dish soap, squeegee and hose every few months from a step ladder; a microfiber mop reaches across.
+  - **For this build:** with the panel on the pop-top cap, clean it with the top down, from a ladder.
+
+**Fridge**
+- **#62382 "Running the fridge all the time"** (2018): leaving it on costs 7–14% overnight, which solar replaces; turned off, prop the door open and wipe it dry or it grows mold.
+- **#72156 "Frozen fridge in winter"** (2018): in an unheated van at 0–10 °F, the fridge contents froze, since a compressor fridge can't heat; cans can burst.
+  - **For this build:** see the new backlog item.
+
+**Structure and 80/20**
+- **#124023 "Fixing floor creak"** (2023): Hein's rule is something soft between all rigid materials; camper-shell seal tape on the joists; VHB tape.
+  - **For this build:** matches the v117 creaks note.
+- **#132242 "Anchoring 80/20 to the floor"** (2024): longer bolts and big washers through the factory tie-downs held one owner's whole frame; T-nuts pressed into the subfloor's back.
+- **#132247 "20 mm extrusion for a full build?"** (2024): 20-series is too light for a van-width bed; 1″ and 1.5″ profiles with cross braces every foot were plenty.
+  - **For this build:** your 15-series is well within this.
+- **#137361 "80/20 T-Matic connectors"** (2025): screw into the end of a bar for flush joints where a bracket won't fit.
+- **#86419 "Removable wheel-arch water system"** (2020): 250 lb of water at 10 g is 2,500 lb; pocket-screwed ply isn't tough enough; bolt or strap to the D-rings and wall.
+- **#70728 "T-slot linear guide for a bed"** (2018): heavy drawer slides for a rock-and-roll bed.
+- **#101402 "Happijac chain rattles"** (2021–25): an HDPE or Delrin block behind the chain stops the rattle.
+- **#116720 "Magnets for window covers over plastic trim"** (2023): 20 lb block magnets hold through ⅛″ plastic trim; or a screw head behind the trim for the magnet.
+  - **For this build:** applies to the cab curtain and window covers on plastic trim (v122).
+- **#116038 "Sound absorbing for a home office"** (2022): window covers make the biggest difference; moving blankets for calls; uncovered Thinsulate absorbs noise.
+
+**Heat**
+- **#113814 "Espar in the slider footwell sideways"** (2022): heaters have allowed tilt limits; the glow plug must stay up or fuel pools.
+  - **For this build:** set the Hcalory on level ground at camp.
