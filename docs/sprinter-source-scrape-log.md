@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 70, 2026-12-02)
-**Read so far: 1,242 new threads** across make-up scrapes 1–7 and rounds 9–70 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 71, 2026-12-02)
+**Read so far: 1,260 new threads** across make-up scrapes 1–7 and rounds 9–71 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 368. The next round goes to forum 5 from page 369 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 372. The next round goes to forum 5 from page 373 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3347,3 +3347,38 @@ Source: forum 5 sorted by views, pages 365–368. Vehicle-specific Sprinter deta
 - **#35449 "Sealing exterior bolt holes"** (2014): prime, fill with Sikaflex, touch-up paint.
 - **#40338 "Fantastic Fan questions"** (2015): flat-lid models need lid clearance to open.
 - **#63108 "Drawer safes"** (2018): a biometric safe through-bolted under a cabinet holds laptops and cameras.
+
+## Round 71 (2026-12-02, 10:15 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 369–372. Vehicle-specific Sprinter details are marked.
+
+**Heat**
+- **#105455 "New Espar S2 keeps shutting down"** (2021): on newer Sprinters the van's power-saving cuts the circuit the heater was on; power the heater from the house battery. Cutting power mid-run skips the cool-down cycle, which fouls the chamber.
+  - **For this build:** your Hcalory runs from the house fuse block; never switch it off at the fuse or battery switch while it runs. See the new backlog item.
+- **#95453 "Central heat and air"** (2021): one Dometic thermostat can run AC and a hydronic heater.
+
+**Electrical and solar**
+- **#138185 "One 420 W panel or two 200 W?"** (2025): one big panel needs no rack, weighs less and has less drag; owners fit panels around fans. A MaxxFan's gearbox broke from driving with the lid partly open; it must be fully open or closed when moving.
+  - **For this build:** see the new backlog item for the cap fan.
+- **#94609 "DIYVan tower brackets"** (2021): four towers per panel, or shared towers between panels side by side (Sprinter roof rails).
+- **#71613 "Inverter efficiency"** (2018): a "600 W" microwave drew 960 W AC and 1,200 W from the battery; inverters are less efficient below full load, plus fan and cable losses.
+  - **For this build:** budget about 25% over an appliance's AC draw when sizing inverter use.
+- **#67757 "Cheap AC-to-DC charger"** (2018): measure real loads with a Kill-A-Watt before sizing the battery for AC; 200 W of solar refills slowly.
+- **#61937 "Solar and alternator charging"** (2017): don't feed alternator current through a plain solar controller; mixed chemistries need care with equalization.
+- **#51394 "When lithium batteries go boom"** (2016): LiFePO4 is far harder to set alight than other lithium-ion chemistries; abuse tests show it rarely catches fire.
+
+**Beds**
+- **#107184 "Panel bed questions"** (2022): perforated ¼″ PVC over 1″ 80/20 at 12″ spacing carried two people and vents the mattress; slats under a 6″ memory foam held up for three years; 1/8″ steel strips bonded to the walls under bed rails.
+- **#70971 "Elevated bed platform"** (2018): bent aluminum rails, 1×2 aluminum supports, ½″ ply and 5/16″ PlusNuts; dense rubber between rails and wall.
+- **#42989 "Condensation under a platform mattress"** (2015): sweat as well as condensation soaks in; slats or vent holes, and flip the mattress.
+  - **For this build:** matches the v100 mattress-damp note.
+- **#139345 "Folding bed for a toy hauler"** (2025): a folding foam sofa bed sideways with its end dropping into the slider well.
+
+**Structure and interior**
+- **#108569 "80/20 interior finishing"** (2022): many leave cabinets open to the wall for airflow against mold; ¼″ ply backs bend to the wall's curve; floors bolted to the tie-downs with T-nut inserts.
+- **#79867 "PlusNuts, crossnuts, rivnuts"** (2019): rivnuts for sheet metal, PlusNuts for ply or plastic; Bollhoff or McMaster.
+- **#62549 "Rear seat mount reinforcement"** (2018): Unistrut as a backing for seat mounts and L-track.
+- **#41695 "A vestibule for the slider"** (2015): awning rooms or a simple screen on the doorway.
+  - **For this build:** the slider screen (v81) does the same job.
+- **#143840 "Propane storage"** (2025–26): a propane locker needs two floor vents, one with a short riser, so a slow leak drains out instead of pooling.
+  - **For this build:** relevant to the waiting propane-location item.
+- **#135918 "How long does propane last?"** (2024): a 5 gal tank lasted 20 days for cooking and a fridge in BC.
