@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 76, 2026-12-02)
-**Read so far: 1,350 new threads** across make-up scrapes 1–7 and rounds 9–76 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 77, 2026-12-02)
+**Read so far: 1,368 new threads** across make-up scrapes 1–7 and rounds 9–77 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 392. The next round goes to forum 5 from page 393 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 396. The next round goes to forum 5 from page 397 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3555,3 +3555,42 @@ Source: forum 5 sorted by views, pages 389–392. Vehicle-specific Sprinter deta
   - **For this build:** check the Transit's side-trim clips during a hose test.
 - **#139690 "Hiding factory wires"** (2025): most leave the OEM harness alone and run panels under it; label wires if you must reroute.
 - **#77460 "Slider door tent"** (2019): awning side walls make a room off the slider.
+
+## Round 77 (2026-12-02, 3:05 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 393–396. Vehicle-specific Sprinter details are marked.
+
+**Crash safety**
+- **#110188 "Is there a safe fridge slide?"** (2022): fridge slides hold the fridge by its handles on small bolts, which could rip out at 10–20 g; a rated strap over the body, or a plate riveted to fridge and slide; a 4 g static test roughly stands in for a crash on tough metal structures.
+  - **For this build:** see the new backlog item for the BF65 in its bay.
+- **#54398 "Sleeping four in a low-top 144"** (2017): E-track deck beds; a kid on the front bench; a 14″ roof vent is the minimum for four people.
+
+**Heat**
+- **#107152 "Diesel heater fuel pump location"** (2022): put the pump close to the heater to keep the suction line short and avoid bubbles; pumps are sensitive to mounting angle; follow the manual's line lengths.
+- **#70437 "Noisy Espar fuel pump"** (2018): a thick rubber mount, not over-tightened, a 90° bend in the hoses near the pump, and Thinsulate in nearby cavities cut the ticking.
+  - **For this build:** matches the v94 noise note for the Hcalory's pump.
+
+**Electrical**
+- **#135333 "B2B charging"** (2024–26): Mercedes allows about 80 A of extra alternator draw on a 250 A alternator; the Orion's smart-alternator mode works well with a Sprinter; a trickle output from a MultiPlus can trigger an Orion's voltage auto-detect.
+  - **For this build:** your 50 A Orion on Engine Run stays within Ford's guidance (v73).
+- **#81746 "Dielectric grease on connections"** (2019): a thin film on tinned lugs keeps corrosion out; it's squeezed out of the contact itself.
+- **#142015 "EcoFlow LFP limits"** (2025): batteries in parallel report SOC that drifts a few percent apart; normal.
+
+**Water**
+- **#123576 "Potential water system"** (2023): too many filters become maintenance items; removing chlorine with carbon invites growth; carry spare filters and O-rings; a bad fill once left a petroleum smell.
+  - **For this build:** your simple jug system avoids most of this.
+- **#97422 "Pocket water hose"** (2021): expandable hoses are low-flow and puncture easily; ½″ white drinking-water hose with brass ends lasts.
+- **#99988 "Passing a ½″ hose over the wheel well"** (2021): a tank vent should rise 8–10″ above the tank so it doesn't slosh out (Sprinter frame holes).
+
+**Insulation and condensation**
+- **#114932 "Fully covering windows in a passenger van"** (2022): loose window covers leave a still air gap where condensation forms; glue foam in close or cover with a panel.
+  - **For this build:** used in v129's insulation note.
+- **#107227 "Closed-cell foam on the ceiling against condensation"** (2022): condensation inside walls is rarely a real problem; a continuous Low-E layer under the roof, which is thinner than the walls.
+- **#126480 "Re-using factory floor trim after insulation"** (2023–24): the OEM step trim can rise ¼–½″; cork layers under the factory floor; heating film under the top layer for shore-power winter trips.
+- **#53763 "Keeping the floor removable"** (2017): one owner regretted designing for a removable floor; L-track that must hold in a crash goes through the steel with Unistrut backing.
+
+**Interior**
+- **#126162 "Wood or metal for a bed frame?"** (2023): ½″ Baltic birch is enough for most cabinets; joints fail before panels do.
+- **#120559 "Stretchy window screens"** (2023): sock-style screens over the front doors with a strap round the mirror; rain guards let the windows stay half open in rain.
+  - **For this build:** matches the front door screens (v86).
+- **#105062 "Dometic stove nightmares"** (2021): some stoves aren't rated above 4,500 ft; check altitude limits before buying.
+- **#66484 "PlusNut/RivNut"** (2018): 1/4-20 PlusNuts push into many factory holes (Sprinter).
