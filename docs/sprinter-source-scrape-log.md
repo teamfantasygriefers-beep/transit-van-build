@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 49, 2026-12-02)
-**Read so far: 864 new threads** across make-up scrapes 1–7 and rounds 9–49 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 50, 2026-12-02)
+**Read so far: 882 new threads** across make-up scrapes 1–7 and rounds 9–50 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 284. The next round goes to forum 5 from page 285 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 288. The next round goes to forum 5 from page 289 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2630,3 +2630,37 @@ Source: forum 5 sorted by views, pages 281–284. Vehicle-specific Sprinter deta
 - **#124103 "Tank fitting in a tight spot"** (2023): a male-thread 90° elbow straight out of the tank port avoids pinching the pump hose.
 - **#61589 "Roof fan installed backwards"** (2017): works, but the lid once popped open in gusty wind and stripped the lift gear; never drive with it open.
   - **For this build:** close the cap fan before driving.
+
+## Round 50 (2026-12-01, 5:35 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 285–288. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#82832 "Sizing down 1 AWG into a Sterling B2B"** (2020): running heavier cable for the long stretch and stepping down at the end is fine; join with crimped lugs on a stud (Blue Sea), not set-screw ANL blocks that loosen; use bootlace ferrules in screw terminals that lack a clamp plate (where they fit).
+  - **For this build:** matches the v73/v82 DC-DC cable notes.
+- **#111958 "Cable size for a house battery"** (2022): on a 30 ft run, plan on roughly a third of the alternator's rating for charging and use a DC-DC rather than a bare cable.
+- **#116336 "Inverter cable length"** (2023): mount the inverter near the battery and run a 120 V extension instead of long DC cables; motor start-up can pull 5× running current.
+  - **For this build:** your inverter sits beside the battery already.
+- **#71987 "Wiring review, switches, fuses"** (2018): size fuses to the wire; a breaker between the controller and battery doubles as a switch; Victron says a fuse between panel and controller isn't needed for a single string.
+- **#98858 "3-way switch with a dimmer"** (2021–22): plain 3-way switches can kill lights from two places, but dimming from both needs a 3-way-rated dimmer or a wireless system; relays on long switch runs.
+- **#46947 "Fan wiring and switch"** (2016): a MaxxFan needs no wall switch (its buttons and remote do it), but the feed needs a fuse; a switch or pulling the fuse lets you work on it safely.
+- **#35137 "Where did you install your inverter?"** (2014): a cheap inverter's fan cycling all night by the bed is maddening; an inverter running a 120 V fridge wastes power; a 12 V fridge lets the inverter stay off.
+  - **For this build:** your BF65 runs on 12 V, so the inverter can stay off at night.
+- **#68814 "Roof AC draw on lithium"** (2018): a roof AC drew 80–100 A at 12 V through an inverter in heat and humidity; about 1 kW continuous to cool a van.
+- **#132616 "Pre-made conversion wiring?"** (2024): no off-the-shelf harness; plan the system as DC-DC + distribution (Lynx) + 12 V fuse panel + battery; add more USB stations than you think.
+
+**Water, roof, freezing**
+- **#109553 "Securing an extra water container"** (2022): a 6 gal jug is about 50 lb and needs restraint rated for 10–20 g in a crash (500–1,000 lb), so a slot or cradle, not bungees; keep heavy things low; propane inside only in a sealed, vented locker (NFPA 1192).
+  - **For this build:** your jug sits low in its own section; add a strap across its top rated well above 50 lb.
+- **#70126 "Water jug and sink for a cabinet"** (2018): two-jug systems (fresh and gray) with a Whale Gusher foot pump keep hands free; Scepter jugs.
+- **#143958 "Heating water compartments against freezing"** (2025): a thermostat outlet with two small PTC heaters (or appliance bulbs) kept enclosed tank and plumbing compartments above freezing; a small fan evens out the heat.
+- **#126163 "Roof sealants"** (2023–25): reseal every roof penetration first; Flex Seal paint-on and Dicor were both used.
+- **#140829 "Minor roof damage"** (2025): a garage clip dented the roof around a fan; a body shop jacked it back from inside, but water still pooled by the fan, which invites leaks.
+  - **For this build:** watch your height in garages with the CCV top on; it adds several inches.
+- **#84576 "Auxiliary LPG tank"** (2020–22): don't improvise extra propane connections; built-in systems are safest.
+- **#62016 "Propane furnace soot"** (2017): the "soot" was baked bugs; fit insect screens on vents.
+
+**Cabinets**
+- **#34502 "Solenoid drawer latches"** (2014): don't add electrics; Southco M1 slam latches close a drawer left open when the van turns (hein, Graphite Dave).
+  - **For this build:** matches v66.
+- **#59776 "Seat bolt receptacles on all models?"** (2017): factory cargo frames don't have seat nuts; crew and passenger vans do (Sprinter-specific).
+  - **For this build:** your passenger Transit has the factory seat-mount points your floor anchors use.
