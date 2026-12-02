@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 48, 2026-12-01)
-**Read so far: 846 new threads** across make-up scrapes 1–7 and rounds 9–48 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 49, 2026-12-02)
+**Read so far: 864 new threads** across make-up scrapes 1–7 and rounds 9–49 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 280. The next round goes to forum 5 from page 281 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 284. The next round goes to forum 5 from page 285 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2598,3 +2598,35 @@ Source: forum 5 sorted by views, pages 277–280. Vehicle-specific Sprinter deta
 - **#145538 "Under the passenger seat"** (2026): a builder kept the heater off the Sprinter's passenger side because the fuel line would run beside the vehicle exhaust (Sprinter-specific routing), and for service access.
 - **#133047 "Do you use your awning?"** (2024): split; side walls and guy ropes make it usable in wind; others skip one entirely.
 - **#102014 "Back-of-seat storage"** (2021): seat-back organizers; check they don't stop the seats swivelling.
+
+## Round 49 (2026-12-01, 4:45 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 281–284. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#126265 "Class T fuses"** (2023–25): use a Class T (or MRBF for a single small battery) as the main battery fuse, because ANL fuses have a low interrupt rating and can arc-flash on a dead short; holder rating depends on its bus bars (Midwestdrifter).
+  - **For this build:** your 250 A Class T at the battery is right; ANL/MIDI are fine for branches like the DC-DC.
+- **#94947 "DC-DC questions"** (2021): never feed a DC-DC from trailer 7-pin wiring; Victron's cable table for a 30 A unit runs 10 AWG at 0.5 m to 6 AWG at 5–10 m, with a fuse at each battery.
+- **#112180 "DC-DC charger"** (2022): an RV shop said a DC-DC was redundant; commercial RVs often use an undersized relay that limits current by accident; on NCV3/VS30, grounding to the frame can bypass the master disconnect (Sprinter-specific).
+- **#113444 "Induction cooktop power levels"** (2022–23): cheap induction plates cycle full power on and off below a middle setting (a Duxtop pulled about 95 A at the battery at level 5); a 2,000 W inverter ran an 1,800 W plate for 5 years.
+  - **For this build:** if you ever cook on induction off the 2,000 W inverter, it'll draw up to about 180 A; the Roam propane stove avoids that.
+- **#43829 "Hardwire 120 V from an inverter"** (2015): plug a short cord from the inverter's GFCI outlet into a wired box rather than opening the inverter.
+- **#95188 "Tricky electrical readings"** (2021–22): cheap digital panel meters can show 20 V on a converter's switching ripple while a multimeter shows 12.8 V; trust a proper meter.
+- **#84559 "Isotherm fridge runs nonstop"** (2020): its Smart Energy Control reads above-13 V as "charging" and runs flat out, which is fooled by lithium and DC-DC voltages (marky).
+  - **For this build:** the BF65 doesn't have this, but turn off any "eco/turbo when charging" modes if a future fridge has them.
+
+**Structure and mounting**
+- **#123627 "Securing 80/20 to roof ribs"** (2023–25): **Graphite Dave (Transit build):** PlusNuts in the side of the rib, an aluminum angle bolted to them, and ½″ ply between the angle and the 80/20 as the thermal break; others use foam tape on aluminum angles.
+  - **For this build:** a Transit-proven way to tie the frame's top to the ribs if you ever add uppers.
+- **#63903 "Conduit through roof ribs"** (2018): don't cut big holes in roof ribs, which get their strength from shape; run conduit in the wall–roof corner or use surface wire channel.
+- **#50720 "How the factory floor is secured"** (2016–19): Sprinter floors are held by the D-ring bolts and velcro; longer bolts in those holes anchor furniture.
+- **#56438 "Garage sliding drawers"** (2017): bolt slide rails to rivnuts in the floor, not wood screws, because a loaded slide-out levers hard when extended; weigh the van at a truck scale partway through the build.
+- **#146508 "Bunk bed for a snorer"** (2026): a fold-down bunk on Superstrut with rivnuts and Dyneema straps (6,300 lb each) did 4,000 km; posters urged a sleep study first.
+- **#96637 "80/20 roof rails"** (2021): 15-series on the factory roof mount points with carriage bolts and sealed rubber washers (Sprinter roof points).
+- **#115060 "Awning on a fiberglass roof"** (2022–23): fiberglass high tops carry awnings fine; tarp-and-pole alternatives.
+  - **For this build:** ask CCV before hanging anything off the pop-top cap.
+
+**Water and fans**
+- **#123759 "Fresh tank drain?"** (2023): a small siphon drain off the pump inlet empties a tank without a big floor hole.
+- **#124103 "Tank fitting in a tight spot"** (2023): a male-thread 90° elbow straight out of the tank port avoids pinching the pump hose.
+- **#61589 "Roof fan installed backwards"** (2017): works, but the lid once popped open in gusty wind and stripped the lift gear; never drive with it open.
+  - **For this build:** close the cap fan before driving.
