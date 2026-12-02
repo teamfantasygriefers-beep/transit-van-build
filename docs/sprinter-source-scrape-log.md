@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 77, 2026-12-02)
-**Read so far: 1,368 new threads** across make-up scrapes 1–7 and rounds 9–77 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 78, 2026-12-02)
+**Read so far: 1,386 new threads** across make-up scrapes 1–7 and rounds 9–78 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 396. The next round goes to forum 5 from page 397 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 400. The next round goes to forum 5 from page 401 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3594,3 +3594,39 @@ Source: forum 5 sorted by views, pages 393–396. Vehicle-specific Sprinter deta
   - **For this build:** matches the front door screens (v86).
 - **#105062 "Dometic stove nightmares"** (2021): some stoves aren't rated above 4,500 ft; check altitude limits before buying.
 - **#66484 "PlusNut/RivNut"** (2018): 1/4-20 PlusNuts push into many factory holes (Sprinter).
+
+## Round 78 (2026-12-02, 3:55 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 397–400. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#109242 "Chassis ground placement"** (2022): the chassis ground goes on the load side of the shunt, never the battery post, or chassis-grounded loads go uncounted.
+  - **For this build:** matches v110 and v117's notes.
+- **#124969 "Battery dropping to 10 V when connected"** (2023): a lithium BMS can trip when an inverter's capacitors charge at switch-on; pre-charge the inverter or use its remote off rather than the battery switch; test each battery alone.
+- **#104687 "A well-thought-out electrical system"** (2021): a relay switching an inverter's supply can weld shut from the inrush; switch the inverter off by its own control instead.
+  - **For this build:** turn the 2,000 W inverter off at its switch before the battery switch.
+- **#143167 "How hot should a 12 V plug get?"** (2025): lighter-style sockets are good for about 6 A continuous (9 A with a good locking Blue Sea one); a plug hot enough to burn means poor contact; use Anderson PowerPoles.
+  - **For this build:** matches the fridge-circuit note (v83).
+- **#86176 "12 V power port comparison"** (2020): USB adapters in a lighter socket can overheat and make RF noise; hard-wire a USB-C outlet.
+  - **For this build:** matches v87's hard-wired USB-C.
+- **#81654 "Renogy 12–12 DC-DC 40 A"** (2019–20): match the charger's absorb and float to the battery maker's figures.
+- **#129301 "Rocker switch and relay for a water pump"** (2024): a relay coil can draw up to 1 A all the time; a 15 A rocker can switch a pump directly.
+  - **For this build:** your lit pump switch handles the Shurflo directly.
+- **#115825 "LED lights for the slider and rear doors"** (2022–23): the van's body module turns door lights off after about 15 minutes; wire to the door circuit, not the "on" side.
+- **#149088 "Show us your control center"** (2026): panels held by magnets for access; a battery-combiner switch for jump-starting from the house bank; Starlink on a schedule.
+
+**Heat**
+- **#90969 "Espar heater exhaust"** (2020): keep the exhaust under about 6–6½ ft (the kit's 2 m), sloped down, with a drain hole at any low point, since condensation can freeze and clog it.
+  - **For this build:** see the new backlog item for the Hcalory's exhaust extension.
+
+**Roof and body**
+- **#105265 "Shoveling off the roof rack"** (2021): a foot of snow on a big roof is ~750 lb; clear it before driving so it doesn't fly off; don't sweep a cold glass hatch.
+  - **For this build:** clear snow off the pop-top cap before driving, and never raise the top with snow on it.
+- **#94832 "Gap under the fan frame"** (2021): shim between roof and frame so screwing down the fan doesn't dish the roof.
+- **#59700 "Roof penetration device"** (2017): add cord grips to a solar gland for extra cables.
+- **#72969 "Fan wind noise while driving"** (2019): a non-original cover hissed at 20–30 mph; check it seals and doesn't rattle.
+
+**Interior and kids**
+- **#89517 "Foldable seats for kids"** (2020): crash-tested L-track floors and seats (AMF-Bruns, Van Evolve, Transit seats).
+- **#142291 "Upper cabinets: inside lip?"** (2025): everything shifts when driving; a lip or notched drawers that lift to open.
+- **#114379 "Bed leveling ideas"** (2022–23): leveling bolts at each corner set with a Level Mate app; sleep head-high across a crowned street.
+- **#115487 "Ceiling panel attachment points"** (2022–23): rubber washers between ply and ribs; run walls up past the ceiling edge so the seam hides; a Transit ceiling in twin-wall polycarbonate on four bolts (Orton).

@@ -397,7 +397,12 @@ function cabinets(c,cfg){
     }else{
       const xe=xi-sg*ov;box(cab,D+ov,BB,L,cm,(xe+xo)/2,H-BB/2,0);
       railTop=under;box(cab,1.5,1.5,L,m.alu,xa,under-0.75,0);
+      /* v130: soft corner caps on the counter's two aisle-side corners, at toddler head height (#94044) */
+      [-1,1].forEach(e=>{box(cab,1.1,BB+0.3,1.1,c.guardMat,xe+sg*0.45,H-BB/2,e*(L/2-0.45),false);DI.guards++});
     }
+    /* v130: clear-black L-section corner guards down the aisle-side post corners at each end of the cabinet, 20″ up to the counter */
+    {const g0=Math.min(20,railTop-2),g1=railTop-0.2;if(g1>g0+1)[-1,1].forEach(e=>{box(cab,0.35,g1-g0,1.6,c.guardMat,xi-sg*0.1,(g0+g1)/2,e*(L/2-0.8),false);
+      box(cab,1.6,g1-g0,0.35,c.guardMat,xi+sg*0.7,(g0+g1)/2,e*(L/2+0.1),false);DI.guards++})}
     /* posts at every column line, aisle and wall side, so each drawer has a 1515 rail on both sides */
     zMids.forEach(z=>{box(cab,1.5,railTop-1.5,1.5,m.alu,xa,(railTop-1.5)/2,z);
       if(inWell(z)){const y0=sy+0.75,y1=under-1.5;box(cab,1.5,y1-y0,1.5,m.alu,xw,(y0+y1)/2,z)}
@@ -2047,7 +2052,7 @@ function frameHardware(c,m){
 function build(){
   if(root){scene.remove(root);disposeTree(root)}
   root=new THREE.Group();scene.add(root);parts={drawers:[]};
-  DI={rails:[],slide:[],bins:[],wallPosts:0,wellPosts:0,stack:[],stackRails:0,Ls:0,anch:[],tb:0,epdm:0,wallBolts:0,latches:0,plungers:0};
+  DI={rails:[],slide:[],bins:[],wallPosts:0,wellPosts:0,stack:[],stackRails:0,Ls:0,anch:[],tb:0,epdm:0,wallBolts:0,latches:0,plungers:0,guards:0};
   scene.background=new THREE.Color(css('--stage')||'#dfe4e7');
   const ink=css('--ink')||'#1c2125',accent=css('--accent')||'#b77c00',muted=css('--muted')||'#5a636a',line=css('--line')||'#cfd5d8';
   const c=geo();const S=SOLS[sol];
@@ -2082,7 +2087,7 @@ function build(){
       z=b});
     if(z1>z)box(par,w,thick,z1-z,mat,xc,yBot+thick/2,(z+z1)/2);
   }
-  Object.assign(c,{root,box,slotted,m,lineMat,counterMats:[]});
+  Object.assign(c,{root,box,slotted,m,lineMat,counterMats:[],guardMat:new THREE.MeshStandardMaterial({color:0x202326,roughness:.7})});
   parts.pdims=[];
   const pdMat=new THREE.LineBasicMaterial({color:new THREE.Color(accent),depthTest:false,transparent:true});
   c.pdim=(par,a,b,txt,lp,tk)=>{const g=new THREE.Group();par.add(g);parts.pdims.push(g);
@@ -2175,7 +2180,7 @@ function build(){
       if(Math.abs(d[0]-1.5)<0.02&&Math.abs(d[1]-1.5)<0.02&&o.material!==m.steel)a+=d[2];else if(Math.abs(d[0]-1.5)<0.02&&Math.abs(d[1]-3)<0.02)b+=d[2]});
     parts.ext={l1515:a,l1530:b}}
   frameHardware(c,m);
-  parts.counterMats=c.counterMats;
+  parts.counterMats=c.counterMats;parts.guards=DI.guards;
 
   /* foam: four hinged sections, centers fold onto the sides */
   const cush=new THREE.Group();root.add(cush);parts.cush=cush;
@@ -2512,6 +2517,8 @@ function report(){
       r.cuts.push(['Closed-cell foam backer rod, ⅝″, plus flexible caulk',1,'exposed floor edges, about 12 ft']);
       r.w.push(['note',`Insulation cold spots: the places owners find still cold with an IR thermometer on a cold night are above the rear doors, around the sliding door's window frame, inside the B-, C- and D-pillars and the roof ribs (#109924). Those cavities can't be reached by hand, so cut Thinsulate into strips and pull them through with an electrician's fish tape until the cavity is full but not crushed. Avoid injecting expanding foam there: it plugs before it fills, leaving voids, and thick one-part foam can stay gooey and pull dents in the skin as it cures (#55542). Leave the factory drain and weep holes at the bottom of each door and pillar clear, and don't pack the cavity your heater duct runs up in the passenger D-pillar. Cover window glass with close-fitting covers rather than loose ones, since a loose cover leaves a cold, still air gap where condensation forms (#114932).`]);
       r.cuts.push(['Thinsulate offcuts in strips + electrician\'s fish tape',1,'pillars, rib channels, above the rear doors']);
+      if(parts.guards)r.w.push(['note',`Soft corners for your son (drawn dark grey): ${parts.guards} corner guards, on the counter's aisle-side corners and down the aisle-side post corners at each end of the cabinets. The counter edge sits right at a toddler's head height, and the aisle is where he'll walk, stumble and get bumped on rough parking spots. Use adhesive clear or black rubber corner guards (McMaster 1103A83 or Outwater's corner guards, #94044), and round over any sharp ends on the 80/20 with end caps. Check again with the bed made: the fold-out panel's edges and the slide-out's corners face the floor where he'll be at night.`]);
+      if(parts.guards)r.cuts.push(['Adhesive rubber corner guards, ¾″ (clear or black)',parts.guards,'aisle-side cabinet and counter corners']);
   if(parts.ext){const E=parts.ext,w15=E.l1515*0.079,w30=E.l1530*0.158,frame=w15+w30,hw=Math.round(frame*0.25);
     const flipT=sol==='slide-flip'?SOLS['slide-flip'].calc(c).t:0,bbLb=Math.round((2*c.D*c.L+flipT*c.L+(opts.stack?c.D*rearW():0)+(fridgeRear()?rearBay(c).bayD*P.nBay:0))*BB*0.026);
     const F=isUp()?upF():null,J=opts.jug&&opts.stack&&parts.jug?parts.jug.J:null,jugLb=J?Math.round(J.gal*8.34+(J.gal>5?6:4)):0;
