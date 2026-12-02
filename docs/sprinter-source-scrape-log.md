@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 67, 2026-12-02)
-**Read so far: 1,188 new threads** across make-up scrapes 1–7 and rounds 9–67 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 68, 2026-12-02)
+**Read so far: 1,206 new threads** across make-up scrapes 1–7 and rounds 9–68 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 356. The next round goes to forum 5 from page 357 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 360. The next round goes to forum 5 from page 361 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3243,3 +3243,38 @@ Source: forum 5 sorted by views, pages 353–356. Vehicle-specific Sprinter deta
 - **#79452 "Second kid: seat ideas"** (2019): a fourth belted seat legally needs a tested seat; owners added a second-row bench or captain's chairs.
 - **#120202 "SCA pop top and awning"** (2023): awning brackets that fit under the raised pop-top sides on a Hymer; Roambuilt's rack never shipped for some.
 - **#113396 "Why interiors look like cubicle walls"** (2022): foam-backed fabric hides panel imperfections and is easy to make look finished; aluminum composite for ceilings.
+
+## Round 68 (2026-12-02, 8:00 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 357–360. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#139580 "DC-DC install on a 2023+ Mercedes"** (2025): new bus bars under the driver's seat; an add-on T-bar with a 60 A MIDI fuse on a 6 mm stud (Sprinter-only; your Transit uses CCP2).
+- **#38308 "Van body with a charge on it"** (2015): odd fridge and pump behavior traced to poor grounds; bare metal at every ground point; RV "hot skin" on shore power is dangerous.
+  - **For this build:** sand to bare metal and use a star washer at the chassis ground for the DC-DC negative.
+- **#84712 "Always-hot 12 V outlet"** (2020): hard-wire a dash cam rather than swap outlet fuses (Sprinter fuse panel).
+- **#77347 "Electrical diagram review"** (2019): a fridge, fan and lights add up to about 1,200 Wh a day; a laptop on an inverter draws ten times its AC amps from 12 V; use a 12 V laptop charger.
+  - **For this build:** your USB-C PD outlets (v87) avoid the inverter for laptops.
+
+**Heat and air**
+- **#84520 "Espar exhaust to the driver side"** (2020): an extra meter of exhaust tube routed through the crossmember; a 1/8″ drain hole at the low point for condensation; muffler near the heater.
+  - **For this build:** worth a drain hole at the low point of your Hcalory's exhaust extension.
+- **#52795 "Cheaper than fixing the old Espar"** (2016–17): a genuine D2 for about $200 more than a clone buys parts, service and consistency.
+- **#109190 "Rear-door vent fans"** (2022–24): air takes the shortest line from intake to exhaust; put intakes low and where you want fresh air (by the bed); opening the slider can leave the rear stagnant.
+  - **For this build:** with the cap fan at the front, the floor vents at the slider and the rear zip windows upstairs are your intakes.
+- **#47156 "Rear-door ventilation device"** (2016): rooftop and door ACs draw 36–80 A at 12 V.
+
+**Windows and insulation**
+- **#98227 "Bunk window support"** (2021–26): cutting the Sprinter's window-area bracing leaves the panel flexing; aluminum strips or brackets bonded with urethane stiffen it.
+- **#86567 "Wavy sheet metal after bunk windows"** (2020): a tight cutout buckles the skin; leave 1/16″ clearance and bond a wood backing ring.
+- **#125729 "Window questions"** (2023): VWD sliders leaked behind the trim; sealant around the top and sides, bottom left open to drain.
+- **#139890 "Insulate over the walls instead of in the cavities"** (2025): pro closed-cell spray foam over ½″ furring was the best-insulated van one owner saw; stuffed cavities plus Reflectix still condensed.
+- **#39375 "Polyiso against the metal"** (2015): no air gap needed; hydrophobic insulation matters most.
+- **#53172 "Attaching Reflectix to the ceiling"** (2017): overlap pieces on foil tape; use 3× the length in tape.
+
+**Interior**
+- **#135752 "Hanging a thermal cab curtain"** (2024): stopping airflow matters more than the curtain's own R-value; twist-lock fasteners, snaps, or steel discs glued on so magnets hold.
+  - **For this build:** applies to the split cab curtain (v74); see the new backlog item.
+- **#143363 "Removable interior panels"** (2025): 80/20 slide-in panel channels rattle unless bonded; magnets and stapled Velcro; rivnuts over sheet-metal screws on washboard roads.
+- **#100166 "FVC cabinets"** (2021–24): prefab uppers don't latch; add magnetic locks.
+- **#95431 "Cab window vents"** (2021): screened clip-in vents for the front windows (Sprinter fit).
+  - **For this build:** look for a Transit-fit pair; they let the cab windows stay cracked in rain.
