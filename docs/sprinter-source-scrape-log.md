@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 51, 2026-12-02)
-**Read so far: 900 new threads** across make-up scrapes 1–7 and rounds 9–51 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 52, 2026-12-02)
+**Read so far: 918 new threads** across make-up scrapes 1–7 and rounds 9–52 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 292. The next round goes to forum 5 from page 293 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 296. The next round goes to forum 5 from page 297 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2697,3 +2697,35 @@ Source: forum 5 sorted by views, pages 289–292. Vehicle-specific Sprinter deta
 - **#123962 "North-south raised bed"** (2023): Unistrut frame with poplar slats and breathable landscape fabric under a latex mattress for airflow; IKEA Skorva rails on L-track.
   - **For this build:** matches v100 (air under the mattresses).
 - **#115583 "Arctic Tern window blind rattle"** (2022–23): roller bearings with play rattle while driving; Thinsulate strips and shims quiet them.
+
+## Round 52 (2026-12-01, 7:10 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 293–296. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#126670 "House battery power loss"** (2023): a sudden total power cut at "100%" was a shunt that had lost track of charge (or was wired so not every negative went through it); every load's negative must go through the shunt, and the monitor needs a real full charge to resync (marklg, autostaretx, SprintMoto).
+  - **For this build:** after install, charge the Renogy fully (solar plus a long drive) before trusting the monitor's percentage, and check nothing but the shunt touches the battery's negative post.
+- **#77266 "Inverter plus shore power"** (2019): never let shore power back-feed an inverter without a built-in transfer switch; switch both hot and neutral; use stranded wire, not Romex; don't stack many lugs on one battery post, use bus bars.
+- **#106453 "12 V GFCI"** (2022): doesn't exist and isn't needed; 12 V can't push dangerous current through skin, so fuses protect the wiring; the real hazard is a short through a metal ring or tool.
+- **#139037 "Control a 120 V circuit with a 12 V switch"** (2025): a relay does it (coil 85/86, contacts 30/87); only use UL/ETL-listed relays on 120 V.
+- **#95952 "Inverter AC out 2"** (2021): heavy 120 V loads (water heater, induction) on their own breakers; you can't run both off a 2,000 W inverter.
+- **#128782 "DC-DC vs auxiliary alternator"** (2024): a stock alternator charges hard for a few minutes then drops to about 13.8 V, which is why a DC-DC helps lithium; aux alternators have their own regulators (Sprinter-specific numbers).
+- **#119549 "B2B charge rate and battery size"** (2023): AGMs actually prefer higher charge rates; LFP batteries are far less fire-prone than the NMC packs in EVs.
+- **#85157 "Temperature-controlled fan for the electrical box"** (2020): an Inkbird 12 V dual-stage thermostat (10 A relay) runs the fan; give an exhaust fan a make-up air inlet, ideally filtered.
+  - **For this build:** matches the v85 bay fan; add a filter on the low slots if the bay gets dusty.
+
+**Structure and 80/20**
+- **#80718 "Rubber end caps for 80/20"** (2019): no vibration issues on two 80/20 vans bolted to the floor, but serrated flange nuts loosened; use nylon-insert (elastic stop) nuts (Graphite Dave); seal panels in slots so they don't rattle.
+  - **For this build:** nylock nuts on every floor-anchor and bracket bolt.
+- **#121696 "Bolts for Bosch Rexroth profile"** (2023–24): carriage bolts slid in from the end of 15-series are simple and captive; drill corner-bracket holes 1″ from the angle so nuts don't clash.
+- **#98702 "Extending bed"** (2021): full-extension slides plus fold-down front legs, because people sit on the edge and exceed slide ratings (GeorgeRa).
+  - **For this build:** your slide + flip counter rests on the aisle rail when made up; don't sit on it while it's still sliding.
+- **#31581 "Space above the slider"** (2014): shallow shelves with fiddles or elastic-net pockets for keys, headlamps and bug spray; a grab handle.
+
+**Water, roof, heat**
+- **#139412 "12 V potable pump"** (2025): rubber-impeller and pond pumps aren't drinking-water rated; Graphite Dave (Transit) uses a quiet non-pressurised centrifugal pump below the tank.
+  - **For this build:** your Shurflo diaphragm pump is potable-rated.
+- **#122621 "Water filter"** (2023–26): 2–3 stage input filters before the tank, or a separate filtered drinking jug.
+- **#52517 "Dual heaters for redundancy"** (2016): design the water system to fail gracefully (easy to drain, freeze-tolerant lines) since batteries, fuses and fuel fail too; a 40 °F line/tank heater on a thermostat.
+- **#83449 "Roof vent leaking"** (2020): wood spacers on the roof rot and move; build up roof ribs with butyl or an adapter; Eternabond tape for repairs.
+- **#76147 "Roof cable entry plate"** (2019): a VHB-bonded NEMA 4X box with glands and a grommet on the roof hole lets you add cables later.
+- **#37828 "Solar over a working fan"** (2015): tilt the panel or use a louvered cover.
