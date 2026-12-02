@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 64, 2026-12-02)
-**Read so far: 1,134 new threads** across make-up scrapes 1–7 and rounds 9–64 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 65, 2026-12-02)
+**Read so far: 1,152 new threads** across make-up scrapes 1–7 and rounds 9–65 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 344. The next round goes to forum 5 from page 345 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 348. The next round goes to forum 5 from page 349 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3142,3 +3142,39 @@ Source: forum 5 sorted by views, pages 341–344. Vehicle-specific Sprinter deta
 - **#113427 "Long slides for 15-series 80/20"** (2022–23): Accuride 3732 slides match 15-series; long slides can be stacked.
 - **#50216 "Vent holes between roof ribs"** (2016): a roof fan can sit right against a rib; an HDPE adapter flattens the corrugations (Sprinter roof).
 - **#90736 "Espar through 1.5″ of floor insulation"** (2020): a square-to-round duct transition as a heat shield around the heater's intake, exhaust and fuel lines.
+
+## Round 65 (2026-12-02, 5:30 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 345–348. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#117387 "MPPT wire and fuse sizing"** (2023): fuse the controller-to-battery wire per the controller's manual (rated output plus 10–20%, rounded up: 35 A → 45 A max); size the wire to that fuse with a 1–3% drop calculator; thicker wire is fine.
+  - **For this build:** the Rover 30 A usually wants a 40 A fuse on the battery side; check its manual.
+- **#64280 "Breaker from starter battery to house bank"** (2018): Mercedes' own aux battery link uses a 150 A fuse (Sprinter); Sterling calls for 80 A fuses at both ends of a 60 A DC-DC; keep house charging to ~30% of alternator output.
+  - **For this build:** matches your 70–80 A at CCP2 and at the house end (v85).
+- **#96717 "Electrical diagram for a Sprinter build"** (2021): a 2,000 W inverter works out to about 231 A with margin, so a 250 A fuse and 3/0 cable; a charger can't be fed from its own inverter (loop); panels on an MPPT under its voltage limit.
+- **#67349 "Battery monitor help"** (2018–20): if the house negative ties to the chassis on the battery side of the shunt, the monitor sees only drain, not alternator charge.
+  - **For this build:** the DC-DC's negative must land on the shunt's load side too (v110 note).
+- **#125456 "Ground the fuse box to the chassis?"** (2023–24): a metal-cased AC appliance needs a fault path so a breaker trips; floating-neutral inverters complicate it; follow the inverter manual's ground lug.
+- **#95857 "Solar for the starter battery"** (2021): some controllers top up the starter battery once the house battery is full; a disconnected starter battery holds charge about 6 months.
+  - **For this build:** the Transit's batteries also feed CCP loads; a shore tender or DC-DC with a starter-trickle output are the options.
+- **#99049 "Mixing solar panels"** (2021): don't mix panel voltages on one MPPT; size wiring for future panels now.
+- **#126283 "ICECO fridge repair"** (2023): a corroded thermostat-sensor quick connect on an ICECO caused errors; a ratcheting crimper fixes it.
+  - **For this build:** your BF65 is ICECO; keep its back away from damp, and check that connector first if it throws sensor errors.
+
+**Heat**
+- **#70197 "Espar install gone wrong"** (2018): heaters refuse to start when the low-voltage cutoff is set too high; Thermo King dealers will diagnose Espars.
+- **#116606 "Diesel heater exhaust clamps"** (2023): 304 stainless T-bolt clamps for 25 mm exhaust instead of the kit clamps.
+  - **For this build:** worth swapping on the Hcalory's exhaust extension.
+
+**Water**
+- **#142891 "Plumbing fittings"** (2025): NPSM swivel fittings on Shurflo pumps seal on their gasket, hand-tight plus a little; over-tightening cone washers fails more often than under-tightening; avoid copper (work-hardens); PEX with expansion rings; long leak test before closing up.
+
+**Structure, mounting, finishes**
+- **#87721 "80/20 bed platform frame"** (2020): 1515-Lite frame with ½″ ply, floor-bearing, plus L-track carriage bolts; 80/20's lead times ran long.
+- **#85070 "Hand clamp for L-track cabinets"** (2020): L-track double-lug threaded studs with hand knobs make cabinets removable without tools.
+- **#90917 "Bunk across the rear"** (2020): curved Sprinter walls make horizontal rails hard; mount to pillars.
+- **#109810 "Awning leg mounts on plastic cladding"** (2022): mount to metal, never to clip-on cladding.
+  - **For this build:** same on the Transit's side cladding.
+- **#109872 "Cork ceiling bubbles"** (2022–25): SM90 spray failed in humidity; contact cement held.
+- **#125966 "Sealing under-floor holes"** (2023): cable glands plus Dicor or polyurethane sealant from below; not silicone.
+  - **For this build:** applies to the DC-DC cable's floor exit and the heater duct port.
