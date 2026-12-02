@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 75, 2026-12-02)
-**Read so far: 1,332 new threads** across make-up scrapes 1–7 and rounds 9–75 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 76, 2026-12-02)
+**Read so far: 1,350 new threads** across make-up scrapes 1–7 and rounds 9–76 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 388. The next round goes to forum 5 from page 389 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 392. The next round goes to forum 5 from page 393 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3520,3 +3520,38 @@ Source: forum 5 sorted by views, pages 385–388. Vehicle-specific Sprinter deta
 - **#122473 "Silencing the awning crank"** (2023): use the maker's crank clips; foam or a sock stops the rattle.
 - **#111174 "Diesel heater under the passenger seat"** (2022): four different Sprinter seat-base shapes.
 - **#67878 "Cutting the exhaust for under-van space"** (2018): rerouted exhausts need shielding from tanks and debris; side exits are illegal in some places.
+
+## Round 76 (2026-12-02, 2:20 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 389–392. Vehicle-specific Sprinter details are marked.
+
+**Child safety**
+- **#108844 "Bizarre Sprinter baby car seat"** (2022): a YouTuber's baby seat on a box between the front seats; owners were unanimous that a child seat belongs only on a certified vehicle seat, installed correctly.
+  - **For this build:** matches the car-seat note (v76): your son's seat stays on the factory bench.
+- **#94044 "Plastic molding to avoid sharp corners"** (2021): adhesive plastic corner guards (McMaster 1103A83, Outwater) soften the corners of cabinets where three surfaces meet.
+  - **For this build:** see the new backlog item.
+
+**Ventilation and condensation**
+- **#133644 "Strange MaxxAir behavior"** (2024–26): an exhausting fan feels like little airflow underneath but moves plenty; if it gets quieter when you open the slider, it needs more inlet area; two fans in the same direction don't add much.
+- **#138654 "Fresh-air intake side vent"** (2025): put intakes low, near the bed, on the line to the exhaust fan; one owner planned an HRV.
+- **#101338 "Separate air intake for the MaxxFan"** (2021): ASHRAE suggests about 7.5 cfm per person overnight; horse-trailer vents for rear doors; don't put a floor intake near heater exhaust.
+  - **For this build:** your slider floor vents are away from the heater exhaust at the rear corner, but check the wind direction at camp.
+- **#52175 "Window insulation"** (2016): Low-E sewn into fabric makes good shades; carriage-bolt "buttons" above windows hold cotton-and-Reflectix curtains.
+- **#141450 "More insulation questions"** (2025): for a work van, a 2–4 kW diesel heater warms far more than insulation; partition the cab.
+
+**Electrical**
+- **#146770 "Free electrical sizing tool"** (2026): vanpowercalc.com sizes battery, solar, wire and fuses; voltage-drop % is end to end (both conductors), the ABYC convention.
+  - **For this build:** matches the v126 branch-circuit note.
+- **#145862 "Lithium house batteries"** (2026): Battle Born no longer recommended after a safety thread; check cell balance in the app as an early warning; buy from a maker likely to honor the warranty.
+- **#114048 "Battery temperature in the Cerbo GX"** (2022): external temperature sensors on a terminal read 5–7 °F warm; batteries run 3–4 °C above van air; one owner set charging cutoff to 4 °C.
+- **#98950 "Electromagnetic drawer locks"** (2021): magnetic locks powered only while driving hold drawers shut on hard stops; about 100 mA each.
+  - **For this build:** an alternative to the slam latches (v66) if they prove fiddly.
+- **#109698 "Routing solar panel cables"** (2022): run cables in the air gap under the panel with UV-rated cable mounts; one double gland for several panels.
+- **#72612 "Bench-powering a DC fridge"** (2019): a laptop power supply runs a DC fridge in the shop.
+
+**Water, propane, body**
+- **#80189 "White stuff on water lines in the tank"** (2019): white film on tubing was limescale or assembly residue, not growth; use potable-rated tubing below the waterline.
+- **#32269 "Propane system corrosion"** (2014): the under-van propane hose ends rotted from road salt; inspect fittings yearly.
+- **#82809 "Side moulding clips leak"** (2020): Sprinter trim clips let water in; newer clips have rubber seals (Sprinter part 910-991-00-00).
+  - **For this build:** check the Transit's side-trim clips during a hose test.
+- **#139690 "Hiding factory wires"** (2025): most leave the OEM harness alone and run panels under it; label wires if you must reroute.
+- **#77460 "Slider door tent"** (2019): awning side walls make a room off the slider.
