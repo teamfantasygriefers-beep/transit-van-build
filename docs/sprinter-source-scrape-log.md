@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 66, 2026-12-02)
-**Read so far: 1,170 new threads** across make-up scrapes 1–7 and rounds 9–66 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 67, 2026-12-02)
+**Read so far: 1,188 new threads** across make-up scrapes 1–7 and rounds 9–67 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 352. The next round goes to forum 5 from page 353 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 356. The next round goes to forum 5 from page 357 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3211,3 +3211,35 @@ Source: forum 5 sorted by views, pages 349–352. Vehicle-specific Sprinter deta
   - **For this build:** same ½–1″ finger gap your v102 slider-clearance check asks for.
 - **#125305 "Finished floor over Advantech"** (2023): ply plus double-sided vinyl tape lets a damaged piece be replaced; woven marine vinyl.
 - **#132875 "Cab-to-cargo floor transition"** (2024): aluminum angle or a threshold strip over the joint; a timber ramp under the cab mat (Sprinter OEM trim pieces).
+
+## Round 67 (2026-12-02, 7:10 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 353–356. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#86782 "Distance from power source to fuse"** (2020): ABYC says within 7″; when that's impossible, keep the unprotected run short, sheathed and clear of chafe; MRBF fuses mount right on the battery post; cover bare fuse terminals so a dropped tool can't short them.
+- **#130830 "Slow-charging house battery"** (2024): chargers dropping into absorption at 70% SOC pointed to voltage drop in cables or connections; network chargers to the shunt for true battery voltage.
+- **#70540 "Storing LiFePO4 in winter"** (2018): LiFePO4 stores fine below freezing but can't be charged below 32 °F; leave it near full and disconnected, or keep solar on a battery with low-temperature charge protection.
+  - **For this build:** your Renogy self-heats, but the heater runs off the battery or charger; see the new backlog item.
+- **#115154 "Low-temperature cutoff on budget batteries"** (2022): some BMSs block discharge as well as charge in the cold; check which.
+- **#83842 "Adding a cable to the battery terminal"** (2020): piggyback a lug on the clamp bolt or add a fused stud; a switched link between starter and house battery for emergency jumps needs a high-amp switch.
+- **#80821 "Securing a battery bank"** (2019): threaded rods through the floor and a crossbar over the battery; a frame bolted to the body.
+- **#26345 "Battery terminals under the van"** (2013): magnesium chloride road de-icer turned lugs green; clean, re-crimp if it's inside the lug, dielectric grease and a splash shield.
+  - **For this build:** used in v119's under-van cable note.
+- **#138702 "Labeller for wires"** (2025): heat-shrink label printers (Epson LW-PX400) last; tape and marker fades.
+- **#125061 "MaxxFan wires"** (2023): leave slack and a quick-connect above the trim ring so the fan can be swapped.
+- **#94663 "MaxxFan screen rattle"** (2021): the screen's plastic tabs rattle; shave or cushion them, or rotate the screen; a Velcro-on cover cuts wind noise.
+
+**Water**
+- **#121522 "Venting fresh water into grey"** (2023): never connect fresh and grey vents; air and bacteria move from grey to fresh.
+  - **For this build:** your wash-up water drains outside, so nothing to change.
+- **#112013 "Rocker-panel holes for plumbing"** (2022): Sprinter rocker cavity ports take a 1″ pipe through a cut plug; a freeze zone in winter; seal against mice.
+
+**Structure and interior**
+- **#136856 "Poorly built cabinet repair"** (2024): stapled particle board fails in heat and dry air; threaded inserts (E-Z Lok) and epoxy fillets hold best in wood.
+  - **For this build:** use threaded inserts wherever ply panels get screws that come in and out.
+- **#72912 "Aluminum bed platform"** (2019): aluminum composite panel with 12 mm holes for mattress airflow over a light frame.
+- **#105731 "Leave the OEM floor?"** (2021–22): the OEM floor is phenolic ply, strong and water-resistant; many leave it and insulate on top.
+  - **For this build:** check what the 2022 Transit passenger van has under its rubber mat before deciding.
+- **#79452 "Second kid: seat ideas"** (2019): a fourth belted seat legally needs a tested seat; owners added a second-row bench or captain's chairs.
+- **#120202 "SCA pop top and awning"** (2023): awning brackets that fit under the raised pop-top sides on a Hymer; Roambuilt's rack never shipped for some.
+- **#113396 "Why interiors look like cubicle walls"** (2022): foam-backed fabric hides panel imperfections and is easy to make look finished; aluminum composite for ceilings.
