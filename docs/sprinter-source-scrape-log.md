@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 57, 2026-12-02)
-**Read so far: 1,008 new threads** across make-up scrapes 1–7 and rounds 9–57 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 58, 2026-12-02)
+**Read so far: 1,026 new threads** across make-up scrapes 1–7 and rounds 9–58 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 316. The next round goes to forum 5 from page 317 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 320. The next round goes to forum 5 from page 321 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -2903,3 +2903,39 @@ Source: forum 5 sorted by views, pages 313–316. Vehicle-specific Sprinter deta
 - **#72313 "Open-cell spray foam"** (2019): open-cell foam holds water against the metal and promotes rust; closed-cell or Thinsulate instead.
 - **#124326 "MaxxFan with no gasket"** (2023): it doesn't come with one; butyl tape or Sikaflex 221 plus Dicor over the flange.
 - **#105063 "Contactless water level sensor"** (2021–22): capacitive sensors stuck to a tank's outside (SeeLevel) read levels without holes.
+
+## Round 58 (2026-12-01, 11:55 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 317–320. Vehicle-specific Sprinter details are marked.
+
+**Pop top**
+- **#89873 "Pop Top DIY Install – Colorado Campervan"** (2020): a Sprinter 170 owner with a family of four asked about installing a CCV top himself because of the wait; a reply linked a long "Colorado Camper Van Review – Buyer Beware" post on Expedition Portal (by Offroadhamster) about problems that another poster put down to a rushed install.
+  - **For this build:** worth a careful look over your CCV install: the seal all round the cap, the roof flange cut edges (primed?), the lift struts and their mounts, and the wiring. Water-test it with a hose before your first trip in rain.
+
+**Electrical**
+- **#98316 "B2B wiring, 80 A limit?"** (2021–23): Mercedes's body builder guide allows 80 A of auxiliary load on the 240 A alternator; getting to the under-seat studs means removing the EK1 relay tray (Sprinter-specific).
+  - **For this build:** Ford's BEMM is your equivalent; CCP2 is rated 175 A, and your 50 A Orion draws about 60 A, well inside it.
+- **#79579 "Charging LiFePO4 straight from the alternator"** (2019): owners saw 80–85 A into lithium from a stock alternator through a Cyrix-Li; Battle Born's isolation manager cycles 15 min on, 20 off to protect the alternator; smart alternators behave unpredictably (avanti).
+  - **For this build:** the Orion limits the current, so the Transit's alternator is protected.
+- **#43397 "Dual batteries and an inverter"** (2015): a factory aux battery (here a Sprinter's) is far too small for an inverter running cooking loads; 1,500 W is about 140 A.
+  - **For this build:** your Transit's second battery is a starting reserve, not a house battery; keep the inverter on the Renogy.
+- **#91364 "Dead Sprinter battery in storage"** (2020): a 1.25 A trickle charger couldn't keep up with the chassis's sleep draw plus a propane monitor; disconnect at the battery switch and measure the charger's voltage at the terminals.
+  - **For this build:** for long storage, use the Transit's battery saver or disconnect, and check the voltage with a meter.
+- **#84084 "Overhead light switch and dimmer wiring"** (2020): two-location switching with a dimmer at one end; RF remote dimmers avoid long switch runs (hein).
+- **#73263 "Electric blanket or furnace when dry camping?"** (2019): a D2 uses about 12 W running; a 12 V heating pad under the bedding beats an electric blanket over it; a balaclava keeps your head warm.
+
+**Cabinets, walls, seats**
+- **#76712 "Stay-close drawer slides"** (2019–24): they only hold small side-facing drawers; springs weaken; use latches (Southco latches clip straight into 80/20 slots, GeorgeRa).
+  - **For this build:** matches v66.
+- **#124540 "Plywood direction for walls and ceiling"** (2023): Sportsmobile uses bendable ⅛″ luan run vertically on walls, with 2 × 2″ stringers where cabinets hang; carpet-faced luan lets things Velcro on.
+- **#124805 "Wall and ceiling material"** (2023–26): ⅛″ aluminum composite panel bonded with Sikaflex as a one-piece ceiling; RevolutionPly 5 mm poplar is cheap.
+- **#116302 "Swivel seat jiggle"** (2023): aftermarket swivels (Scopema, Alpine) keep a little play; OEM swivels are solid; swivels add about 1¾–2″ of seat height.
+- **#45447 "8020 puzzle"** (2016): fold-down legs on pivot blocks for a folding second bed.
+- **#95387 "Do windows make the van heavier?"** (2021): glass replacing metal is a marginal change; chase pounds (batteries, water, framing), not ounces.
+
+**Heat, fridge, roof**
+- **#64113 "Espar D2 grinding"** (2018–20): the blower impeller rubbed a distorted housing; sanding the scar fixed it; check the mounting bolts aren't warping the case.
+  - **For this build:** if your Hcalory starts grinding, check the fan housing before replacing anything.
+- **#103508 "Isotherm vs RecPro"** (2021): treat published fridge consumption figures sceptically; a 115 L Danfoss fridge used about 564 Wh/day in real use (marklg).
+- **#126583 "Most common Dometic fridge"** (2023): single-compressor two-zone fridges can't hold both zones perfectly; use a remote min/max thermometer.
+  - **For this build:** a cheap wireless fridge thermometer for the BF65 helps you trust it in heat.
+- **#46094 "Avoiding rust with solar mounts"** (2016): VHB tape over the whole bracket face plus screws (not over-tightened), then self-leveling sealant at the edge (hein).
