@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 71, 2026-12-02)
-**Read so far: 1,260 new threads** across make-up scrapes 1–7 and rounds 9–71 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 72, 2026-12-02)
+**Read so far: 1,278 new threads** across make-up scrapes 1–7 and rounds 9–72 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 372. The next round goes to forum 5 from page 373 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 376. The next round goes to forum 5 from page 377 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3382,3 +3382,37 @@ Source: forum 5 sorted by views, pages 369–372. Vehicle-specific Sprinter deta
 - **#143840 "Propane storage"** (2025–26): a propane locker needs two floor vents, one with a short riser, so a slow leak drains out instead of pooling.
   - **For this build:** relevant to the waiting propane-location item.
 - **#135918 "How long does propane last?"** (2024): a 5 gal tank lasted 20 days for cooking and a fridge in BC.
+
+## Round 72 (2026-12-02, 11:05 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 373–376. Vehicle-specific Sprinter details are marked.
+
+**Heat**
+- **#72927 "Espar D2 won't start"** (2019): a new install may need two or three start cycles to prime the fuel line; a cold, weak battery stopped it lighting until it was warmed and charged.
+  - **For this build:** used in v124's heater note.
+- **#91099 "Chinese heater install"** (2020): owners put 2–5 kW heaters in the slider footwell under a box; grommet the wiring; a separate diesel can avoids tapping the van's fuel line.
+
+**Electrical**
+- **#88127 "Wire run calculations"** (2020): choose wire for voltage drop, then fuse no higher than the smallest wire's ampacity and no lower than the load; one wire size throughout avoids mistakes.
+  - **For this build:** see the new backlog item for the fuse block's branch circuits.
+- **#125750 "Battery and alternator troubleshooting"** (2023): extra wires on the starter battery's negative post bypass the Sprinter's master disconnect; a loose house-battery connection can upset the alternator.
+- **#52169 "Charging a house battery with no chassis ground"** (2016): a single chassis ground cable is simpler than switching both poles.
+- **#140298 "Shore power with a Victron Multiplus"** (2025): an inverter/charger passes shore power through and charges automatically; a 30 A breaker belongs between the inlet and the inverter.
+- **#147736 "280–330 Ah lithium choices"** (2026): narrow "mini" 314–330 Ah batteries fit tight boxes (7.4–7.6″ wide).
+- **#72369 "How much battery?"** (2019): convert AC loads to watts, then watt-hours per day; size with margin.
+- **#129185 "Isotherm fridge won't shut off"** (2024): check the condenser fan's wiring on the Danfoss F terminal and the airflow around the condenser.
+  - **For this build:** the BF65's rear needs its air gap (v71 bay fan).
+
+**Water**
+- **#131923 "Sink not draining"** (2024): a rise in the drain line holds water and gunk; an air admittance valve stops the air lock; blow out the trap every few months.
+- **#112550 "Jerry cans instead of a wheel-arch tank"** (2022): cans are cheaper but heavy to carry; secure 50 kg of water to tie-downs; never keep grey water in an open container inside.
+
+**Interior**
+- **#143002 "Attaching cabinet panels"** (2025): magnets hold removable panels more reliably than Velcro; where Velcro fails, it's the adhesive, so glue and staple it; 3M Dual Lock wears out in about two years.
+- **#100110 "Van walls and kids"** (2021): marine vinyl or silicone "sil leather" wipes clean; tweed held up 4½ years with a toddler.
+  - **For this build:** worth choosing wipe-clean fabric for the pop-top's bed surround and the lower walls by the bed.
+- **#99859 "Rubber gym flooring"** (2021): grips cargo but smells in sun for years and is hard to clean; interlocking gym tiles add warmth underfoot.
+- **#139816 "Attaching wall panels with adhesive"** (2025): self-tapping screws let you get behind panels later; a Transit rear-row seat (31″) fit a Sprinter.
+- **#123598 "Flare insulation"** (2023): flares have a honeycomb core; thin foam lining is enough for most (Sprinter flares).
+- **#71308 "TouRig window covers"** (2018): well insulated; Velcro the gap around the mirror; straps through the door glass can trip the daytime running lights.
+- **#128392 "Murphy bed or pop top"** (2024): a Murphy bed is warmer and cheaper; owners note pop-top beds are cold and windy and need a climb at night.
+  - **For this build:** reinforces the pop-top heat and wind notes (v67, v109).
