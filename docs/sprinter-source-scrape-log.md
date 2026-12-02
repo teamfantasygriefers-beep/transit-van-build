@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 69, 2026-12-02)
-**Read so far: 1,224 new threads** across make-up scrapes 1–7 and rounds 9–69 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 70, 2026-12-02)
+**Read so far: 1,242 new threads** across make-up scrapes 1–7 and rounds 9–70 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 364. The next round goes to forum 5 from page 365 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 368. The next round goes to forum 5 from page 369 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3312,3 +3312,38 @@ Source: forum 5 sorted by views, pages 361–364. Vehicle-specific Sprinter deta
 - **#92571 "Flooring and flanged L-track"** (2020–22): bolt L-track through the steel floor with backing plates for anything load-bearing; an upfitter adds steel brackets under the frame for seat rails.
 - **#67412 "Stock floor washers"** (2018): Sprinter floor hardware is reusable.
 - **#73081 "New floor covering"** (2019): one-piece roll vinyl keeps dirt and liquids out of seams.
+
+## Round 70 (2026-12-02, 9:30 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 365–368. Vehicle-specific Sprinter details are marked.
+
+**Electrical and solar**
+- **#109421 "Sterling B2B showing negative input"** (2022): the charger's negative went straight to the house battery post, bypassing the shunt, so charging read as discharge; everything except the shunt's own cable goes to the shunt's load side.
+  - **For this build:** confirms the v110 monitor note.
+- **#123881 "Kisae DMT1250 issues"** (2023): erratic DC-DC charging traced to a weak ground; a Sterling 30 A overheated at about 22 A out; some Sprinters only charge their own battery to 80% (smart-alternator management).
+  - **For this build:** the Transit also manages its alternator; CCP2 load-shedding can pause charging, which is normal.
+- **#111954 "Parallel vs series solar"** (2022): moderate shade can cut a panel's output by 90%; parallel lets unshaded panels keep working; a 60 W USB-C charger saved 25 Ah a day over the inverter.
+- **#140715 "A house alternator"** (2025): a second alternator can charge the house bank, but idling won't run a roof AC; one owner burned two alternators charging a big bank directly.
+- **#85223 "Overwhelmed by aux battery options"** (2020): for light loads, a single AGM on a relay with a shunt monitor is enough.
+- **#93531 "Warm 12 V LED lights"** (2020): 3,000–3,500 K dimmable lights feel homier than 5,000 K; two overlapping circuits give options.
+  - **For this build:** matches the warm-white, two-zone lighting (v70).
+
+**Heat**
+- **#97269 "Espar D2 carboning at the glow-plug vent"** (2021): the glow-plug screen and vent hole carbon up even when the chamber is clean; more likely with lots of low-power running and restarts; a 7 mm tap pulls the screen to burn it clean.
+- **#115351 "Fan bearings failing on an Espar D2"** (2022): blower motors wear out around 1,000–3,000 hours; brush dust can grind; a few oil drops buy time.
+  - **For this build:** see the new heater service backlog item.
+- **#60649 "Vent slots for an Espar under the seat"** (2017): marine louvered vents give return air through a pedestal cover.
+
+**Water**
+- **#81051 "Water tank configuration"** (2019): ½″ NPT low for fill/supply/drain, ½″ vent on top, 2″ manual fill; NFPA 1192 chapter 7 covers RV plumbing; Orton's Transit tank drawings (Transit fit).
+
+**Structure, doors, interior**
+- **#83061 "Rear doors at 270°"** (2020): both rear doors open 270° with a detent at 90°; a spare-tire carrier limits one to 90°.
+  - **For this build:** check your Transit's rear door hinges before adding a carrier, since it affects the second-exit door (v113).
+- **#100903 "Vertical L-track on the D-pillar"** (2021–25): the pillar narrows to ¾″; flat steel plates riveted across the recess give a flat face; thin recessed L-track bends to the wall when tightened.
+- **#142009 "East–west beds"** (2025–26): 80/20 frames bolted to the walls with M8 and resting on a tank box; one owner gave up east–west because of climbing over a partner at night.
+  - **For this build:** your crosswise bed has the same climb-over issue for whoever sleeps by the wall.
+- **#91257 "Drawer slides for a galley"** (2020): build drawers 1/32″ narrow and shim the slides; Blum undermount slides adjust better than side-mount.
+- **#109760 "Roof rack wind noise"** (2022–23): shifting the rack slightly fore or aft can change the noise.
+- **#35449 "Sealing exterior bolt holes"** (2014): prime, fill with Sikaflex, touch-up paint.
+- **#40338 "Fantastic Fan questions"** (2015): flat-lid models need lid clearance to open.
+- **#63108 "Drawer safes"** (2018): a biometric safe through-bolted under a cabinet holds laptops and cameras.
