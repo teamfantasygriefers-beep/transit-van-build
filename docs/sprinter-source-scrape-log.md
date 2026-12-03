@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 95, 2026-12-03)
-**Read so far: 1,692 new threads** across make-up scrapes 1–7 and rounds 9–95 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 96, 2026-12-03)
+**Read so far: 1,710 new threads** across make-up scrapes 1–7 and rounds 9–96 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 468. The next round goes to forum 5 from page 469 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 472. The next round goes to forum 5 from page 473 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4251,3 +4251,43 @@ Source: forum 5 sorted by views, pages 465–468. Vehicle-specific Sprinter deta
 - **#147681 "Tri-fold mattress as couch and bed"** (2026): a topper hides the seams; custom-cut mattresses (Tochta) for odd shapes.
 - **#96683 "Roof fan sealant tape"** (2021): 3M 4411N extreme sealing tape or Eternabond.
 - **#91759 "Painting pilot holes under the van"** (2020): dip screws in wet paint as they go in; support heater exhaust every 12–18″ or it cracks.
+
+## Round 96 (2026-12-03, 6:20 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 469–472. Vehicle-specific Sprinter details are marked.
+
+**Transit-specific**
+- **#98895 "Adapters for Transit seat legs to use Unwin seat lockers"** (Transit, 2021–22): Freedman makes brackets to fit its seats to the Transit's OEM seat legs; nobody had a bolt-on leg to go straight into L-track. Some owners bolt the OEM floor tracks onto an L-track system.
+  - **For this build:** if you ever move or remove the factory bench, check Freedman's Transit brackets before improvising.
+
+**Electrical**
+- **#111819 "Wire size for a 2,000 W inverter"** (2022): the Renogy 2,000 W ships with paired 4 AWG leads; owners recommend a single 1/0 or larger (2/0–4/0), each run fused once.
+  - **For this build:** the model uses 2/0; new backlog item to say so in the inverter note.
+- **#132830 "Am I on the right track?"** (2024): branch wires sized for <3% drop (16 AWG for fans and lights, 10 AWG for heater and fridge, 6 AWG to the fuse hub); follow the DC-DC maker's wire and fuse table; some makers want a direct negative rather than chassis.
+  - **For this build:** matches v126; check the Orion XS manual for its negative routing.
+- **#120702 "Mixing lithium batteries"** (2023): different-size LiFePO4 batteries in parallel work if wiring is equal and each is fused; one works a little harder.
+- **#141986 "MaxxAir circuit board"** (2025): an older board misbehaved after a lithium upgrade; MaxxAir support may replace critical parts; a conformal coating helps.
+  - **For this build:** if the cap fan acts up, check its board revision with MaxxAir.
+- **#96634 "Bare-bones electrical"** (2021): modified sine inverters are hard on electronics; a 30 A DC-DC and pure sine inverter for a CPAP.
+- **#96468 "Powered coolers and portable power"** (2021): Peltier coolers draw ~3.6 A continuously and are noisy; compressor fridges are far better.
+
+**Heat, CO and ventilation**
+- **#82691 "CO alarm and Espar start-up smoke"** (2020): light white smoke for the first starts is normal and clears; battery CO alarms are disposable since sensors expire.
+  - **For this build:** matches v107's end-of-life dates.
+- **#53565 "Heater from a plastic fuel can"** (2017): fine with clean fuel; draw from about a quarter up, not the bottom; kerosene runs cleaner.
+  - **For this build:** your Hcalory runs from its own tank; draw-height advice applies to any spare can.
+- **#85440 "Windows and roof fans"** (2020): a fan over the bed blowing in plus one forward exhausting gives a breeze over the sleepers.
+
+**Water**
+- **#134279 "Kitchen faucet and water pressure"** (2024): some home faucets need 1.4+ gpm; an accumulator evens the flow.
+  - **For this build:** matches v80.
+- **#127783 "Clean and gray tanks"** (2024): keep the water heater relief line short and separate; a pipe path that dips then rises acts as a trap.
+
+**Insulation, walls and bed**
+- **#91621 "Polyiso for floor insulation"** (2020): high-compression XPS (Foamular 250) or glass-faced polyiso under ply; weight and compression matter.
+- **#92802 "Fixed roof window and cargo door insulation"** (2020): removable covers with sewn-in magnets.
+  - **For this build:** matches v74.
+- **#95606 "Upholstered wall panels"** (2021–23): wrap whole panels; keep them removable.
+- **#112549 "B-pillar seat belt anchors"** (Sprinter, 2022): with swivel bases, the belt anchors to the B-pillar, not the seat; needs the correct OEM bolt and spacers.
+  - **On the Transit:** if you add swivels, check Ford's belt-anchor rules for your seats.
+- **#116228 "Roof rails for a single panel"** (2022): T-track through-bolted with wood backing; sealed with Dicor.
+- **#108924 "Bed system"** (2022): Adventure Wagon MOAB rails with gas-strut panels.
