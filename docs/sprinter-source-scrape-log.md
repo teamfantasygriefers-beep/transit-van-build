@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 98, 2026-12-03)
-**Read so far: 1,746 new threads** across make-up scrapes 1–7 and rounds 9–98 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 99, 2026-12-03)
+**Read so far: 1,764 new threads** across make-up scrapes 1–7 and rounds 9–99 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 480. The next round goes to forum 5 from page 481 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 484. The next round goes to forum 5 from page 485 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4366,3 +4366,38 @@ Source: forum 5 sorted by views, pages 477–480. Vehicle-specific Sprinter deta
 - **#103234 "Floor insulation"** (Sprinter, 2021): rubber coatings peel; epoxy or polyurea bond better; some floors are riveted, some bolted.
   - **On the Transit:** check how your floor is fixed before lifting it.
 - **#112401 "Solar panel trailing edge"** (2022): edge treatments make no measurable difference on a van.
+
+## Round 99 (2026-12-03, 8:45 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 481–484. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#126740 "MIDI fuses and holders"** (2023): buy name brands (Littelfuse, Bussmann, Blue Sea) with published specs; cheap holders use plastics that break down; Mouser and Grainger sell the real ones for less.
+  - **For this build:** applies to the MIDI and ANL fuses on the CCP2 run and fuse block feed.
+- **#94210 "Fused distribution blocks"** (2021): set-screw terminals can cut strands and loosen as copper compresses; crimp a sleeve or ferrule first, and re-check tightness.
+- **#68877 "Improving an existing system"** (2018): use the inverter maker's fuse size; MIDI inline or MRBF on the terminal; hydraulic crimpers; don't solder lugs.
+- **#143886 "Solar and electrical plan feedback"** (2025): solar and DC-DC can both feed the bus without a switch; know your inverter's idle draw (many exceed 40 W) if it runs a fridge 24/7.
+  - **For this build:** your fridge is on 12 V; leave the inverter off when not needed (v133).
+- **#86221 "B2B hookup location"** (Sprinter, 2020): don't take the B2B negative straight to the starter battery post on a Sprinter (the quick-release negative can be bypassed); use the PDC or build guide points.
+  - **On the Transit:** CCP2 and Ford's ground studs per the BEMM.
+- **#115440 "Temporary 12 V during the build"** (2022): a fuse block fed from an existing seat terminal for testing fans and lights before the house system is in.
+- **#109119 "Rigid vs flexible solar"** (2022): flexible panels fail sooner in strong sun; rigid panels on rails are preferred.
+  - **For this build:** your 200 W panel is rigid.
+- **#126703 "Rear roof expansion plug for cables"** (Sprinter, 2023): the plug above the rear doors can take a cable with an entry puck; signal boosters only help when mounted high outside.
+
+**Fridge and cooling**
+- **#145062 "Budget fridge-freezer chest"** (2026): two separate compressor coolers (one as freezer) can cost less than one dual-zone unit and give redundancy; ice chests are a nuisance.
+- **#111347 "Isotherm drawer fridge mounting"** (2022): drawer fridges mount with L-brackets or an installation frame.
+- **#135807 "A/C in the fan opening"** (2024): a 14″ roof A/C needs solid framing and usually shore power; it won't replace the fan for airflow.
+- **#47516 "Floor portal on a 100 °F day"** (2016): the area under the van stays near ambient while the body heats; passive floor vents help a little; insulation only slows heat transfer.
+  - **For this build:** matches v75's floor vents.
+- **#138326 "Windowed van insulation"** (2025): insulate wall cavities anyway; for hot climates you need a powered roof vent and lots of screened inlet (about a square meter).
+  - **For this build:** matches v147.
+
+**Other**
+- **#145204 "Top 10 upgrades"** (2026): owners rate rear door shocks (wind blows the barn doors shut and they can hit you), a diesel heater blowing across the floor, a big battery, and a fan over the bed.
+  - **For this build:** new backlog item on the rear doors in wind.
+- **#58669 "Fluid near the propane fill"** (2017): an oily residue at propane fittings can mean a leak or a failing regulator; soap-bubble test the fittings.
+  - **For this build:** new backlog item for a leak test on the Roam stove hose.
+- **#122051 "Ceiling trim over the rear doors"** (2023): reroute the ground wire, use a wire chase strip, thin ply for corners.
+- **#122480 "Thinsulate kit"** (2023): SM600L (one scrim) lofts more and damps panels better; cut pieces generously.
+- **#96834 "Floor D-rings and cups"** (Sprinter, 2021): sources for replacement tie-down cups.
