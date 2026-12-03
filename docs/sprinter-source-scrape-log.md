@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 94, 2026-12-03)
-**Read so far: 1,674 new threads** across make-up scrapes 1–7 and rounds 9–94 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 95, 2026-12-03)
+**Read so far: 1,692 new threads** across make-up scrapes 1–7 and rounds 9–95 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 464. The next round goes to forum 5 from page 465 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 468. The next round goes to forum 5 from page 469 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4213,3 +4213,41 @@ Source: forum 5 sorted by views, pages 461–464. Vehicle-specific Sprinter deta
   - **On the Transit:** check any factory rear heat outlets against your floor height.
 - **#61358 "Taping panels to the roof"** (2017): VHB tape plus at least one screw at the front brackets; seal with marine sealant or lap sealant.
 - **#57345 "Fold-down benches into a bed"** (2017): crash-tested folding benches with belts exist (RIB seats), mostly outside the US.
+
+## Round 95 (2026-12-03, 5:35 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 465–468. Vehicle-specific Sprinter details are marked.
+
+**Ventilation**
+- **#113870 "Fresh air with heating or A/C"** (2022): breathing alone needs very little airflow; vans leak air through vents and door seals; an open rain-hooded fan cooled one parked van about 20 °F.
+  - **For this build:** used in v147's fan note.
+
+**Electrical**
+- **#91660 "D-ring bolt as a ground"** (Sprinter, 2020): owners have used D-ring mounts for small negative bonds; for the main battery negative use a factory ground point from the body builder guide.
+  - **On the Transit:** the DC-DC note already suggests a chassis point per the charger's manual; check the BEMM's listed ground studs.
+- **#94646 "USB and switch wiring"** (Sprinter, 2021): a small dash switch can overheat on a real load; use a relay. Hardwired USB-A ports without PD charge slowly.
+- **#81258 "12 AWG in a Blue Sea fuse block"** (2019): crimp ring terminals (or ferrules on screw clamps) on stranded wire; never wrap bare wire under a screw.
+- **#61393 "Several loads on one wire"** (2017): fuse for the smallest wire in the run; sharing a fuse means one fault darkens both loads.
+  - **For this build:** matches v126's branch sizing.
+- **#105707 "CTEK charger cutting out"** (2021): a 20 A charger on a big bank is slow; cut-outs point to voltage or heat limits.
+- **#108328 "5 V device off 12 V"** (2022): run a baby monitor from USB with a USB-to-barrel cable of the right polarity instead of the inverter; tape the joint.
+  - **For this build:** useful for your son's monitor; checking polarity is in the outlet backlog item.
+- **#113010 "Remote switch and tank panel"** (2022): a Victron Cerbo or Venus OS on a Raspberry Pi can show tank levels and power on one screen.
+
+**Water**
+- **#91952 "Foot pump tastes of plastic"** (2020): "freshwater" isn't "potable"; buy pumps and hose rated for drinking water; cheap tubing can smell for weeks.
+  - **For this build:** matches v84's potable hose advice; check the pump's rating too.
+- **#107512 "Recirculating water pump"** (2022): a small return line with a solenoid sends cold water back to the tank until hot arrives.
+- **#63749 "Water through trim clip holes"** (Sprinter, 2018): a known Sprinter leak at exterior trim pins; seal the clips.
+  - **On the Transit:** after insulating, check the lower walls after heavy rain for wet insulation.
+
+**Insulation, cabinets and 80/20**
+- **#67808 "Marine foam in hollows"** (2018): expanding foam can bow panels and block drain holes; low-expansion foam only, ventilate.
+  - **For this build:** matches v129's advice to avoid expanding foam.
+- **#92101 "Cabinets and body flex"** (2020): most owners see no trouble; avoid tall-and-wide rigid boxes tied to floor, wall and ceiling; a thin foam layer stops squeaks.
+  - **For this build:** matches v117.
+- **#112338 "Joining 80/20 end to end"** (2022): 80/20 butt fasteners or a bolted splice bar.
+- **#99103 "OEM floor vs plywood"** (Sprinter, 2021): adding floor thickness affects the bench seat trays; vinyl tile moved with temperature.
+  - **On the Transit:** check your bench mounts if you add flooring.
+- **#147681 "Tri-fold mattress as couch and bed"** (2026): a topper hides the seams; custom-cut mattresses (Tochta) for odd shapes.
+- **#96683 "Roof fan sealant tape"** (2021): 3M 4411N extreme sealing tape or Eternabond.
+- **#91759 "Painting pilot holes under the van"** (2020): dip screws in wet paint as they go in; support heater exhaust every 12–18″ or it cracks.
