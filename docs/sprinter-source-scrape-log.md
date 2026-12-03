@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 93, 2026-12-03)
-**Read so far: 1,656 new threads** across make-up scrapes 1–7 and rounds 9–93 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 94, 2026-12-03)
+**Read so far: 1,674 new threads** across make-up scrapes 1–7 and rounds 9–94 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 460. The next round goes to forum 5 from page 461 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 464. The next round goes to forum 5 from page 465 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4175,3 +4175,41 @@ Source: forum 5 sorted by views, pages 457–460. Vehicle-specific Sprinter deta
   - **On the Transit:** measure your own holes; sizes differ.
 - **#58381 "Wall-mounted items"** (2017): solid tongue-and-groove walls on Plusnuts spread loads for rails and cabinets.
 - **#115732 "Lift bed safety pins"** (2022): pins or seat-belt buckles hold a raised bed; commercial lifts cut the motor while the belt is fastened.
+
+## Round 94 (2026-12-03, 4:45 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 461–464. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#110137 "Lithium battery box"** (2022): an aluminum angle frame bolted down on rivnuts with straps through slots, minicell under the batteries; rods and a top bracket preferred by some.
+  - **For this build:** matches v137's cradle and rods.
+- **#117195 "Isolated DC-DC to maintain the start battery"** (2023): a small fixed-voltage Orion-Tr set to about 13.2 V floats the chassis battery from the house bank; the Smart version has battery profiles and Bluetooth.
+  - **For this build:** another option for v143's van-battery top-up; check the Transit's battery-monitoring rules first.
+- **#99846 "Shore charger with the inverter on"** (2021): a charger still charges with the inverter running a fridge, just slower; hot storage (120 °F) derates controllers and trips breakers.
+- **#105483 "Switching loads between batteries with relays"** (2021): changeover automotive relays are about 30–40 A; power on an unused relay contact is fine.
+- **#55722 "Phone chargers damaged"** (2017): check polarity of added 12 V sockets with a meter, not a bulb; cheap plug-in chargers often lack a fuse.
+  - **For this build:** check polarity on every new outlet before plugging in devices.
+- **#49417 "Moving 12 V accessories to the house battery"** (Sprinter RV, 2016): a hidden changeover switch under the driver seat; trace wiring back to its battery.
+
+**Heat and ventilation**
+- **#108945 "Factory heater vs aftermarket"** (Sprinter, 2022): Mercedes' factory heater runs from the starting battery and is aimed at the cab; aftermarket heaters run from the house battery for long camping use.
+  - **On the Transit:** your outside Hcalory is a separate system from Ford's heating.
+- **#69926 "Diesel heater altitude and fuel"** (2018): Espar recommends the altitude kit above about 4,600 ft for regular high camping; #1 diesel or kerosene in winter is fine.
+  - **For this build:** matches v135; check the Hcalory's altitude setting.
+- **#116303 "Sunroofs and fans"** (2023) and **#86498 "Roof A/C vs MaxxAir"** (2020): an exhaust fan needs openable inlets for cross-flow; A/C fans only recirculate hot air when the compressor is off.
+  - **For this build:** supports the cap-fan makeup-air backlog item.
+
+**Water and propane**
+- **#119590 "Outside propane quick-connect"** (2023): a quick-connect at the van's lower edge for outdoor appliances, with braided steel hose run high under the floor.
+  - **For this build:** relevant to your pending propane choice.
+- **#75082 "Water jugs under the sink"** (2019): gravity fill with a float, a powered drain; wipe greasy pans before washing so the gray jug stays clean; vent the gray jug.
+- **#60854 "Water from the tank vent"** (Winnebago Sprinter, 2017): loop the vent above the tank so it doesn't spill when driving.
+
+**Bed, floor and roof**
+- **#136202 "Bed cushion seams"** (2024): firm square-cut foam pressed tight under a fitted pad or one-piece topper hides the seams; seams across the body are less noticeable than lengthwise.
+  - **For this build:** applies to the crosswise bed's cushions; a one-piece topper helps.
+- **#83106 "Locking a sliding bed"** (2020): pins dropping into holes at set positions, or a T-nut slot with a bolt for any position.
+  - **For this build:** the slide-out counter already has index plungers (v66).
+- **#90797 "Floor height vs rear heater vent"** (Sprinter, 2020): thin floor insulation (¼″ minicell) keeps the factory vent usable; a rug helps comfort more than thick floor insulation.
+  - **On the Transit:** check any factory rear heat outlets against your floor height.
+- **#61358 "Taping panels to the roof"** (2017): VHB tape plus at least one screw at the front brackets; seal with marine sealant or lap sealant.
+- **#57345 "Fold-down benches into a bed"** (2017): crash-tested folding benches with belts exist (RIB seats), mostly outside the US.
