@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 81, 2026-12-03)
-**Read so far: 1,440 new threads** across make-up scrapes 1–7 and rounds 9–81 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 82, 2026-12-03)
+**Read so far: 1,458 new threads** across make-up scrapes 1–7 and rounds 9–82 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 412. The next round goes to forum 5 from page 413 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 416. The next round goes to forum 5 from page 417 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3733,3 +3733,35 @@ Source: forum 5 sorted by views, pages 409–412. Vehicle-specific Sprinter deta
 - **#46872 "Leatherette for wall panels"** (2016): vinyl or Tolex wipes clean.
 - **#94763 "Fold-down wall seats"** (2021): crash-rated foldaway seats with belts (Freedman, Suburban Seats).
 - **#105352 "Dog shelf"** (2021): a kennel on a cushioned bed; a roof vent matters for a pet in back.
+
+## Round 82 (2026-12-02, 7:05 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 413–416. Vehicle-specific Sprinter details are marked.
+
+**Electrical and solar**
+- **#145045 "Simple solar setup"** (2025): one owner's 200 W of panels rarely make more than about 100 W; solar can produce almost nothing for days in bad weather or shade; work out daily loads first, then size; a DC-DC charger covers the gaps.
+  - **For this build:** see the new backlog item for the solar note's expectations.
+- **#84220 "Electrical diagram critique"** (2020): a 2,000 W inverter pulls about 200 A, so 2/0 and a 300 A fuse; feeders from a 250 A main fuse each need their own smaller fuse.
+- **#115686 "MultiPlus 12/2000 humming"** (2022): a loud hum with no load may be the mounting panel amplifying it, a loose part, or a faulty unit.
+- **#85980 "House battery charging issue"** (2020): an isolator solenoid that stops charging; check its D+ signal, then its output.
+- **#75041 "Adding lithium batteries later"** (2019): batteries of different ages share load unevenly; add the second one while the first is still young.
+- **#45245 "Shunt wire length"** (2016): the shunt's sense wires can be shortened; shorter is more accurate.
+- **#104264 "MaxxFan installed in the wrong position"** (2021): a fan frame over a roof rib bends; use an adapter or aluminum flat-bar shims, not butyl as a shim (Sprinter roof).
+  - **For this build:** CCV handles the cap fan's mounting.
+- **#67920 "Two fans or one?"** (2018): a floor inlet is cheaper than a second fan and saves roof space for solar.
+
+**Heat**
+- **#62805 "Espar ducting through rain-gutter downspout"** (2018): aluminum or galvanized downspout under cabinets; never PVC, which melts.
+- **#120079 "Floor heating"** (2023): hydronic floor loops via an Isotemp add thermal mass; complex for a van.
+
+**Water and tanks**
+- **#73558 "How low can a water tank hang?"** (2019): no lower than anything factory, such as the fuel tank, and not where it hurts the approach angle.
+- **#66934 "Propane tank and detector"** (2018): vent the locker to the outside from the bottom; put the detector low in the living space, outside the locker.
+
+**Structure and interior**
+- **#116390 "Attaching a galley cabinet to the wall"** (2023): PlusNuts in the wall and the base bolted to the D-ring points; a backer plate and through-bolt where reachable; a crash video showed why.
+- **#107710 "Building with extruded aluminum"** (2022): a diagram of Sprinter floor tie-down positions; brackets at the D-ring points and PlusNuts at the walls.
+  - **For this build:** matches your anchor method (v62), still waiting on your measurements.
+- **#92551 "Canvas for paneling?"** (2020): only one vapor barrier; plywood and latex paint breathe, oil paint and vinyl don't.
+- **#100247 "SikaFlex vs fibreglass for roof gutters"** (2021): flexible adhesive sealant or Eternabond tape, not rigid fibreglass.
+- **#85373 "Roof awning on a low-roof Sprinter"** (2020–24): Fiamma's roof-mount awnings don't sit right on low roofs without a rack.
+- **#63321 "Space above the slider glass"** (2018): light storage for headlamps, gloves and leashes; keep weight off the door.
