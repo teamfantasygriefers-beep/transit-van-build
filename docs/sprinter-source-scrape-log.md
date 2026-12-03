@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 97, 2026-12-03)
-**Read so far: 1,728 new threads** across make-up scrapes 1–7 and rounds 9–97 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 98, 2026-12-03)
+**Read so far: 1,746 new threads** across make-up scrapes 1–7 and rounds 9–98 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 476. The next round goes to forum 5 from page 477 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 480. The next round goes to forum 5 from page 481 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4330,3 +4330,39 @@ Source: forum 5 sorted by views, pages 473–476. Vehicle-specific Sprinter deta
   - **For this build:** matches v129.
 - **#95582 "Eternabond over roof sealant"** (2021) and **#135357 "Leaking skylight"** (2024): Eternabond over Dicor for long-term protection; adapters exist for skylights.
 - **#131906 "Solar panels to fit the roof"** (Sprinter, 2024): panels sized to the factory rails (51.9″ on a Sprinter).
+
+## Round 98 (2026-12-03, 7:55 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 477–480. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#115826 "Espar D2 makes LED lights flicker"** (2022–23): the heater's fuel pump pulses put noise on the 12 V lines, so PWM-dimmed lights flicker; a heavy, dedicated ground for the heater cured it almost completely.
+  - **For this build:** new backlog item for the heater power note (your lights are on dimmers, v70).
+- **#120203 "Charging parallel batteries"** (2023): an AC charger can charge parallel lithium batteries in place; a full charge is needed before resyncing a monitor to 100%.
+  - **For this build:** supports the monitor-drift backlog item.
+- **#110385 "Troubleshooting roof panels"** (2022): intermittent MC4 connections; measure open-circuit voltage and short-circuit current at the controller end, since broken strands can show voltage but not current.
+- **#106410 "600 W microwave trips a 2,000 W inverter"** (2022): 600 W is cooking output; the draw is about 900–1,000 W.
+- **#87279 "Inverter parasitic draw"** (2020): switching an inverter fully off (not standby) at its remote removes most of the draw.
+  - **For this build:** matches v133 and v148.
+- **#123365 "Cutting the plug off a DC adapter"** (2023): most small electronics accept 8–20 V internally but not all; a small DC-DC converter is the safe route for expensive devices.
+- **#104202 "Battery selection switch"** (2021): don't use an AFD battery switch unless the alternator setup needs it; tying the negatives of two banks is fine.
+- **#108963 "Electrical cabinet placement"** (2022): put it where access and ventilation are best; line the cabinet with something non-flammable; fuse each battery; don't block a pass-through.
+  - **For this build:** the electrical bay is beside the wheel well with its own fan (v85).
+- **#103008 "SOK battery review"** (2021): a well-reviewed budget LiFePO4.
+
+**Heat**
+- **#97283 "Bed over an Espar"** (2021): fine if it isn't boxed in; one owner's shroud made it overheat and shut down; the noise is mostly at the inlet and outlet.
+- **#94644 "Espar codes 13, 14, 57"** (2021): Butler Technik and Eberspächer publish fault code charts.
+- **#107636 "Espar D2 rebuild"** (2022): a smell inside was the seal between blower and heat exchanger; replaced with new seals and screen.
+
+**Water**
+- **#104493 "Shurflo 4008 above the tank"** (2021): it primes from several feet below the pump.
+  - **For this build:** your pump sits just above the jug; fine.
+- **#115486 "Simple jug plumbing"** (2022): drill the jug cap to the hose size and push the hose to the bottom; a separate vent hole.
+  - **For this build:** matches v51's dip-tube cap.
+- **#133747 "Spare-tire tank plus outdoor water heater"** (2024–26): winter use from an inside jug, summer from the outside tank.
+- **#92777 "Routing water across the van"** (2020): a recessed floor chase in front of the wheel wells; avoid under-floor lines in freezing climates.
+
+**Floor and roof**
+- **#103234 "Floor insulation"** (Sprinter, 2021): rubber coatings peel; epoxy or polyurea bond better; some floors are riveted, some bolted.
+  - **On the Transit:** check how your floor is fixed before lifting it.
+- **#112401 "Solar panel trailing edge"** (2022): edge treatments make no measurable difference on a van.
