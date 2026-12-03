@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 83, 2026-12-03)
-**Read so far: 1,476 new threads** across make-up scrapes 1–7 and rounds 9–83 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 84, 2026-12-03)
+**Read so far: 1,494 new threads** across make-up scrapes 1–7 and rounds 9–84 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 420. The next round goes to forum 5 from page 421 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 424. The next round goes to forum 5 from page 425 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3799,3 +3799,38 @@ Source: forum 5 sorted by views, pages 417–420. Vehicle-specific Sprinter deta
 - **#99938 "Windows on a bed-liner-painted van"** (2021): adhesive won't bond to polyurethane bed liner; cut it back to paint at the flange.
 - **#74273 "Vinyl planks for walls?"** (2019): vinyl plank is heavy (60 lb per 40 sq ft) and sags off vertical surfaces; thin tongue-and-groove wood is lighter.
 - **#66366 "Preventive conversion checklist"** (2018): seal any wood behind panels, especially around roof vents.
+
+## Round 84 (2026-12-02, 8:45 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 421–424. Vehicle-specific Sprinter details are marked.
+
+**Heat**
+- **#105024 "Espar S2 D2L always restarting"** (2021–22): the controller reset every time heat was requested; the cause was a portable power station that couldn't supply the glow plug's start-up current despite its 25 A rating; on a real battery it ran fine at 0 °F.
+  - **For this build:** see the new backlog item: the Hcalory's start-up draw needs a solid feed.
+- **#73609 "D2 with high-altitude pump: three starts every time"** (2019): white smoke and failed starts until the glow screen and its small air hole were cleaned (7 mm tap to pull the screen, torch to burn it clean).
+  - **For this build:** matches v124's service note.
+
+**Electrical**
+- **#137073 "MaxxFan parasitic draw"** (2024): a MaxxFan draws about 0.1 A on standby to listen for its remote; small, but worth switching off for storage.
+  - **For this build:** v121's storage note says to switch loads off at the fuse block.
+- **#107070 "Strange solar/inverter issue"** (2022): after moving a shelf, the inverter faulted; inspect the inverter's terminals for stress damage after moving gear.
+- **#123416 "Chargers keep tripping breakers"** (2023): screw terminals without ferrules heat up and trip cheap breakers early; a DC-DC draws more input current when input voltage sags; Stinger breakers fail; use Blue Sea or Bussmann.
+  - **For this build:** matches v85's note on fuses over cheap breakers at CCP2.
+- **#85943 "BMV-700 settings with solar and alternator"** (2020): trust the shunt monitor over a charger's display; set charged voltage 0.2–0.3 V below float; it resyncs at full.
+- **#104324 "Victron multi-fuse holder"** (2021): poor reviews; MEGA/ANL interrupt ratings are low; MRBF for big circuits, Blue Sea SafetyHub for mixed loads.
+- **#133015 "Solar advice"** (2024): flexible panels degraded quickly for several owners; rigid panels last longer.
+  - **For this build:** your rigid 200 W panel is the durable choice.
+- **#87632 "Lithium charging considerations"** (2020): a lithium bank on a Sprinter alternator needs a DC-DC; Sprinter's guidance limits added draw.
+- **#66915 "Charging the starter battery from the house"** (2018): a combiner's momentary switch gives a short emergency jump from the house bank.
+
+**Water**
+- **#80872 "Two water pumps?"** (2019): two pumps can share a tank outlet; add a check valve on a hand pump so it doesn't let air in.
+- **#127340 "Insulating outside tanks"** (2023): a tank-heater pad's thermostat failed and ran it hot on a nearly empty tank; add a second, well-placed thermostat.
+- **#115011 "Water system help"** (2022): an indoor propane locker must be airtight with two vents to outside; vent-free water heaters add moisture and CO2.
+
+**Interior**
+- **#130731 "Fan install"** (2024): through-bolted roof fan with a backing frame; sheet-metal screws make it removable later.
+- **#75186 "80/20 question"** (2019): tap 1503-LS end holes with a hand drill and tapping fluid.
+- **#61781 "Window insulation"** (2017): Low-E or Thinsulate sewn into fabric.
+- **#97179 "Bed leveling ideas"** (2021): park level with a LevelMate Pro and chocks; head on the high end.
+  - **For this build:** matches v99's leveling note.
+- **#106940 "Industrial felt for floor insulation"** (2022): felt absorbs water and molds after a spill; closed-cell polyethylene foam or neoprene instead.
