@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 91, 2026-12-03)
-**Read so far: 1,620 new threads** across make-up scrapes 1–7 and rounds 9–91 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 92, 2026-12-03)
+**Read so far: 1,638 new threads** across make-up scrapes 1–7 and rounds 9–92 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 452. The next round goes to forum 5 from page 453 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 456. The next round goes to forum 5 from page 457 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4100,3 +4100,41 @@ Source: forum 5 sorted by views, pages 449–452. Vehicle-specific Sprinter deta
 - **#88904 "Solar panel behind the fan"** (2020): a 100 W panel fits behind a rear-mounted fan on many roofs.
 - **#109545 "Under-mount propane tanks"** (2022): Manchester tanks come and go in stock; must be ASME-certified.
   - **For this build:** relevant to your pending propane choice.
+
+## Round 92 (2026-12-03, 3:10 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 453–456. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#144036 "2020 Sprinter DC diagram review"** (2025): an Orion XS 12/12-50 with a family on short trips; 6 AWG is enough under 5 m per the manual; the negative between the two banks carries little; avoid more than one negative link between house and chassis; bolt-on master ground lugs exist.
+  - **For this build:** same charger; v82 already discusses the cable size.
+- **#137208 "Battery heating"** (2025): cold cuts delivered capacity sharply; heating only pays with ¾″+ insulation round the battery; RV tank heat pads with a thermostat work.
+  - **For this build:** your battery is inside and self-heating; no change.
+- **#107276 "Lithium under the passenger seat"** (Sprinter, 2022): a 200 Ah battery is about 20″ long and won't fit a VS30 seat base.
+  - **On the Transit:** your battery sits in the cabinet, not a seat base.
+- **#124811 "Victron inverter mount failed"** (2023): a soft aluminum case cleat fatigued on a non-factory cleat; owners add a support ledge or legs under heavy inverters.
+  - **For this build:** new backlog item; check the inverter's mounting and add a ledge.
+- **#65452 "A/C start-up current"** (2018): a 9,000 BTU roof A/C drew about 120 A DC running; soft starters cut start-up current by up to 75%.
+- **#130443 "1,000 W inverter on the seat terminal strip"** (Sprinter, 2024): 1,000 W is about 83 A, far beyond body-builder terminal strips; use a proper house system.
+  - **On the Transit:** don't hang big loads on CCP1/CCP2 directly; the DC-DC is the right path.
+- **#128798 "Starter battery choice"** (Sprinter, 2024): buy the type the van came with (check the build data).
+  - **On the Transit:** match Ford's original battery type, since the battery monitoring system is set for it.
+
+**Water and insulation**
+- **#96749 "Basic sink water system"** (2021): small electric water heaters give lukewarm water at best from 12 V or a small inverter.
+- **#97220 "Running water across the van"** (2021): avoid overhead water lines; use a recessed floor chase between the C-pillars.
+  - **For this build:** matches #145098 in round 86.
+- **#64743 "Insulating a black van"** (2018): a bare panel hit 129 °F at 72 °F outside; a white roof coating or panels over an air gap help.
+  - **For this build:** the CCV cap and solar panel shade much of the roof.
+- **#90749 "Reflectix with an air gap"** (2020): reflective foil only works facing an air gap; keep wall drain paths clear.
+  - **For this build:** matches v129's cold-spots note.
+
+**Floor, cabinets and bed**
+- **#115980 "Max bed height"** (2022): one guideline: clearance above the mattress at least a fist on a straight arm when lying on your back; bunks at 17″ and 50″.
+- **#85761 "Anchoring cabinets"** (2020): tie cabinets to the floor or walls with L-brackets that allow a little flex; the cabinet itself must be strong enough.
+  - **For this build:** matches v62/v103.
+- **#143870 "Covering a 6″ hole in the floor"** (2025–26): a marine deck plate, or a nested patch with marine adhesive and rivets; 3M 5200.
+- **#49721 "Floor edge finish"** (2016) and **#132644 "Aluminum L molding"** (2024): aluminum angle or stair edging from a hardware store; keep lengths short to save shipping.
+  - **For this build:** matches v89's floor-edge note.
+- **#94491 "Rivnut gun pressure"** (2021): 100 psi was fine for most; some needed 120–130 psi to stop rivnuts spinning.
+- **#127850 "Roof storage with two fans"** (2024): weight up high hurts stability; two fans (one in, one out) cool well.
+  - **For this build:** the CCV cap carries the fan and panel; keep heavy storage off it.
