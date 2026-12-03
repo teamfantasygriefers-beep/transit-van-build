@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 103, 2026-12-03)
-**Read so far: 1,836 new threads** across make-up scrapes 1–7 and rounds 9–103 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 104, 2026-12-03)
+**Read so far: 1,854 new threads** across make-up scrapes 1–7 and rounds 9–104 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 500. The next round goes to forum 5 from page 501 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 504. The next round goes to forum 5 from page 505 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4563,3 +4563,39 @@ Source: forum 5 sorted by views, pages 497–500. Vehicle-specific Sprinter deta
 - **#136457 "Quick-release seat on L-track"** (2024): crash-tested removable seats (MobiFrame, Scheel-Mann) exist.
 - **#70588 "Cabinet pulls"** (2018): Southco M1 in stainless or black; cheap push-button latches don't hold heavy drawers in a hard turn.
   - **For this build:** matches v66.
+
+## Round 104 (2026-12-03, 12:45 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 501–504. Vehicle-specific Sprinter details are marked.
+
+**CCV pop top and Transit**
+- **#131198 "Critique my 460 Ah system"** (Sprinter with a CCV pop top, 2024): lists the CCV pop-top's 12 V lift among the loads; suggestions: a Victron DC-DC set to a current limit, a trickle charger for the starter battery, insulate a self-heating battery rather than add pads.
+  - **For this build:** matches v96 (pop-top motor on its own fused circuit) and v143.
+- **#108208 "Indel B fridge"** (2022): one owner runs the Truckfridge version (made by Indel) in a Transit; happy with it, a little sensitive to voltage drop.
+  - **For this build:** matches v140's voltage-drop check.
+
+**Electrical**
+- **#137271 "Battery voltage drop"** (2025): connecting a "cold" inverter trips the BMS through capacitor inrush; to find drop, put the meter's negative on the battery negative with a long lead and probe along each path.
+  - **For this build:** matches v133; new backlog item for the probing method.
+- **#96091 "Grounding to chassis points"** (2021): factory ground points are fine for small loads; clean all terminals on the stud; no more than three lugs per stud; run a negative for anything over ~30 A.
+  - **On the Transit:** use BEMM-listed ground studs.
+- **#61282 "Wiring concerns"** (2017): use stranded marine wire, not solid residential cable; support runs across roof bows and protect against sharp edges.
+- **#110126 "LiFePO4 charger"** (2022): Victron Blue Smart AC chargers have lithium profiles; check the battery maker's voltages.
+- **#63854 "Espar from a 12 V socket"** (2018): start-up draw is far higher than running draw; wire straight to the battery with a good ground.
+  - **For this build:** matches v138.
+- **#124675 "Electrician and terminations"** (2023): buy heavy cables pre-terminated, or use a hydraulic crimper with black-oxide dies.
+- **#140850 "Inverter on a small AGM"** (2025): a 3,000 W inverter on a 98 Ah AGM is a mismatch.
+- **#145080 "Overhead switch panel"** (Sprinter VS30, 2026): a 3D-printed mount in the sunglasses holder for CAN switches.
+- **#66961 "Shore power basics"** (2018): shore power needs a charger (converter) to reach the batteries.
+
+**Heat, insulation and windows**
+- **#106557 "Keeping a lithium battery warm while parked"** (2022): a thermostat pad and insulation; a monitor's temperature relay; or let it sit cold and warm before charging.
+  - **For this build:** your Renogy self-heats (v141).
+- **#138861 "Temporary window covers"** (2025): Reflectix cut to fit with magnets and moving blankets work for a weekend.
+- **#77653 "Decoupling XPS floor insulation"** (2019): little benefit; thin Thinsulate or minicell stops squeaks.
+
+**Floor, walls and solar**
+- **#99504 "Flooring choices"** (2021): Lonseal or Altro over a smooth underlayment; factory floor seams telegraph through Marmoleum; some Lonseal scratches easily.
+- **#141096 "Wall panel kits"** (2025): Serg Supply and Routed Wild recommended.
+- **#92827 "Cabinets to floor and wall?"** (2020): some builders attach to one or the other to allow body flex; others use both.
+  - **For this build:** v117's foam isolation covers flex.
+- **#138376 "800 W of solar"** (2025): air dams on the leading edge; a small fuel-economy hit.
