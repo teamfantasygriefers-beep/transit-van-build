@@ -145,7 +145,7 @@ Each scheduled round takes the top unchecked item, builds it, publishes it, chec
 
 ## To do (top first)
 - [ ] **Outlet polarity check:** in the USB-C/outlet note, add: before plugging phones or laptops into any newly wired 12 V socket or USB outlet, check its polarity and voltage with a multimeter (a test lamp won't show reversed polarity), and use chargers with a fuse (#55722). Added round 94.
-- [ ] **Exhaust support:** in the heater exhaust-extension note, add: support the exhaust pipe every 12–18″ (vibration cracks unsupported pipe) and keep the extension's clamp off hot spots near hoses (#91759). Added round 95.
+- [ ] **Baby monitor without the inverter:** in the USB-C outlet note, add: power your son's baby monitor (or a white-noise machine) from the USB-C/USB-A outlets with a USB-to-barrel cable of the right voltage and polarity, instead of leaving the 2,000 W inverter on all night (its idle draw alone can be 0.5–1 A); check the device's input voltage and polarity before buying, and tape the joint (#108328). Added round 95.
 - [ ] **Propane cylinder location:** waiting on the user to choose a hitch or rear-door carrier, or a sealed floor-vented locker. Model it once chosen.
 - [ ] **Pop-top bed size:** waiting on the user's measurements of the upper bed (length, width, where it starts from the rear). Match the model once known.
 - [ ] **Floor anchor positions:** waiting on the user's measurements (distance from the rear doors and from the wall for each factory seat-mount point under the cabinets). Move the anchors once known.
