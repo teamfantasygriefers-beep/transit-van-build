@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 99, 2026-12-03)
-**Read so far: 1,764 new threads** across make-up scrapes 1–7 and rounds 9–99 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 100, 2026-12-03)
+**Read so far: 1,782 new threads** across make-up scrapes 1–7 and rounds 9–100 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 484. The next round goes to forum 5 from page 485 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 488. The next round goes to forum 5 from page 489 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4401,3 +4401,45 @@ Source: forum 5 sorted by views, pages 481–484. Vehicle-specific Sprinter deta
 - **#122051 "Ceiling trim over the rear doors"** (2023): reroute the ground wire, use a wire chase strip, thin ply for corners.
 - **#122480 "Thinsulate kit"** (2023): SM600L (one scrim) lofts more and damps panels better; cut pieces generously.
 - **#96834 "Floor D-rings and cups"** (Sprinter, 2021): sources for replacement tie-down cups.
+
+## Round 100 (2026-12-03, 9:35 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 485–488. Vehicle-specific Sprinter details are marked.
+
+**Transit-specific**
+- **#108721 "Power cabinet"** (2022): a wheel-well electrical cabinet built for a 148″ Transit that also serves as the base of a crosswise bed; others prefer heavy items between the axles.
+  - **For this build:** close to your layout: your electrical bay sits beside the wheel well under the slide-out.
+
+**Electrical**
+- **#143687 "Ferrules"** (2025): ferrules on fine-strand wire in clamp terminals make installs easier and more vibration-proof; ring terminals where the device allows; the right crimper for each.
+  - **For this build:** matches v126; ferrules on the Rover's and fuse block's clamp terminals.
+- **#73402 "Fuse rating"** (2019): fuse to protect the wire, not the load.
+  - **For this build:** matches v126.
+- **#98978 "Inverter output reads 95 V"** (2021): cheap meters misread modified-sine output; a DC clamp meter is the most useful van tool.
+  - **For this build:** new backlog item to add a clamp meter to the tool kit.
+- **#111867 "Expanding array, partial shading"** (2022): shaded panels in parallel don't drag the others down if they have bypass and blocking diodes; separate controllers do slightly better.
+- **#134404 "DC-DC on existing RV wiring"** (2024): factory RV charge wiring is often too small for a DC-DC; check before reusing.
+- **#73140 "LED bulbs glow dimly in stock lights"** (Sprinter, 2019): the van leaves a tiny current on the circuit; a resistor across one bulb stops the glow.
+  - **On the Transit:** the same can happen with LED dome-light swaps; harmless.
+
+**Heat**
+- **#105047 "Badly installed Espar"** (2021): an exhaust with sharp bends resting on a step and taped; Heatso: keep it straight, routed away from the direction of travel, clear of the slider; owner has a baby.
+  - **For this build:** matches v132; check the Hcalory's exhaust extension has no kinks.
+- **#130214 "Heat shield for an Espar compartment"** (2024): follow the maker's clearances; keep wires off the hot outlet.
+- **#100534 "Do I need a roof fan?"** (2021): a 120 V box fan through an inverter draws ~20 A; a MaxxFan below half speed draws under 2 A; every fan needs a make-up air path.
+  - **For this build:** matches v147.
+
+**Water and propane**
+- **#82594 "Winterizing a pump for weekend use"** (2020): disconnect both sides and run it briefly to empty; remove the clear strainer cap, which cracks; blow out low spots.
+  - **For this build:** matches v115.
+- **#59394 "Propane pressure testing"** (2017): the standard check is working pressure (about 11″ WC) and a leak-down with a tank gauge over a few hours, plus soap on the joints.
+  - **For this build:** used in v152's leak-check note.
+
+**Cabinets and doors**
+- **#138935 "Overlay drawer faces on 80/20"** (2025): stick-on silicone bumpers behind the faces and adjust the latch catch for light preload; plastic slam latches break, metal ones last.
+  - **For this build:** new backlog item for the drawer fronts.
+- **#96118 "Counter against the window"** (2021): leave about ½″ to the glass; tie the counter to a ply backer screwed to the wall structure.
+- **#124173 "Bugwall install"** (2023): let the screen sweep the floor with a little slack so the magnets close; magnets can grab the door latch.
+  - **For this build:** matches v81's slider screen.
+- **#106042 "Door insulation"** (2022): leave the factory water barrier in the doors; add Thinsulate behind the trim panel.
+- **#74065 "Solar summer vs winter"** (2019): two 160 W panels near Vancouver made far less in winter than summer; the B2B carried winter.
+  - **For this build:** matches v136.
