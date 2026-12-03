@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 102, 2026-12-03)
-**Read so far: 1,818 new threads** across make-up scrapes 1–7 and rounds 9–102 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 103, 2026-12-03)
+**Read so far: 1,836 new threads** across make-up scrapes 1–7 and rounds 9–103 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 496. The next round goes to forum 5 from page 497 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 500. The next round goes to forum 5 from page 501 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4522,3 +4522,44 @@ Source: forum 5 sorted by views, pages 493–496. Vehicle-specific Sprinter deta
 - **#139632 "Solar panel broke at its bolts"** (2025): an overhanging front edge caught the wind and fatigue-cracked the frame; add a fairing and more attachment points.
   - **For this build:** matches v123; keep the panel back from the cap's nose.
 - **#141102 "Stainless shower build"** (2025): a cut-down syrup pan as a shower base.
+
+## Round 103 (2026-12-03, 11:55 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 497–500. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#135325 "Victron monitor percentage drifting"** (2024): the inverter-charger's lithium profile stopped at about 95%, so the monitor never reset; set the monitor to reset at 0.05–0.1 V below absorb; for a bank with constant loads on solar, absorb 13.8–14.2 V for an hour and float about 13.3 V.
+  - **For this build:** matches v151.
+- **#108081 "Will DC-DC heat damage nearby electrics?"** (2022): Orions get hot; mount on a vertical metal surface with airflow; keep it close to the battery it charges so it senses voltage accurately.
+  - **For this build:** matches v142; the Orion XS sits in the cubby near the battery.
+- **#144570 "Power stations and the van's 12 V"** (2025): a 12 V socket charges a power station slowly; for more than about 6 A, add a fused circuit with Anderson connectors.
+- **#127443 "Ferrules in a MultiPlus"** (2023): solid wire is a poor choice in a vibrating van; stranded with ferrules or lugs as the terminals require.
+- **#122422 "Quality heat shrink"** (2023): 3:1 adhesive-lined heat shrink (3M, Temco) seals better than cheap 2:1.
+  - **For this build:** use adhesive-lined heat shrink on every lug.
+- **#93566 "Battery separator clicks three times"** (2020): a voltage-sensing relay can chatter as alternator voltage dips; pitted contacts run hot.
+  - **For this build:** your DC-DC replaces a separator; not applicable.
+- **#129035 "Small stand-alone battery for cabinet lights"** (2024): jump packs often hide tiny capacity; a small LiFePO4 with its own charger is safer than LiPo.
+- **#52443 "Checking new LiFePO4 charge"** (2016): voltage is a poor SOC guide on flat lithium curves; a shunt monitor is needed.
+
+**Heat and propane**
+- **#115218 "Espar S2 flame-out codes"** (2022): the fault was the aux fuel-port fitting and a bodged hose reducer; proper reducers and band clamps fixed it.
+  - **For this build:** your Hcalory has its own tank; check its line and clamps if it flames out.
+- **#115275 "Chinese heater won't ignite"** (2022): no factory support; a Facebook group helps; sometimes replacement is cheapest.
+  - **For this build:** carry spares for the Hcalory (v111).
+- **#121326 "Propane locker design"** (2023): lockers need a floor vent; tank must be upright, strapped for crash loads; vapor draw depends on tank size.
+  - **For this build:** relevant to your pending propane choice.
+
+**Water**
+- **#114668 "Crossing plumbing in a four-season van"** (2022): use the floor recess behind the slider step with ½″ foam; single unspliced PEX runs; no fittings where you can't reach.
+  - **For this build:** your water stays on one side; nothing to cross.
+
+**Cabinets, floor and slider**
+- **#135145 "Screws for ¼″ paneling"** (2024): wafer-head piercing screws (not self-drilling) hold better; harden the ply hole with CA glue; re-tighten every few months.
+  - **For this build:** new backlog item.
+- **#98225 "Galley in front of the slider"** (2021): build a break point so the cabinet section in the doorway can come off for door repairs.
+  - **For this build:** the slide-out counter already moves; check you can reach the slider's inner panel.
+- **#142248 "Floor first or framing first?"** (2025): most insulate and lay the full subfloor, then build on top.
+- **#98594 "Which pillar for the solar cable?"** (2021): a gland near the driver-side roof rail down the C-pillar; pillar cavities fill up quickly.
+  - **For this build:** the panel's on the CCV cap; ask CCV where it enters.
+- **#136457 "Quick-release seat on L-track"** (2024): crash-tested removable seats (MobiFrame, Scheel-Mann) exist.
+- **#70588 "Cabinet pulls"** (2018): Southco M1 in stainless or black; cheap push-button latches don't hold heavy drawers in a hard turn.
+  - **For this build:** matches v66.
