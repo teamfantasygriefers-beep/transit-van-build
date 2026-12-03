@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 104, 2026-12-03)
-**Read so far: 1,854 new threads** across make-up scrapes 1–7 and rounds 9–104 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 105, 2026-12-03)
+**Read so far: 1,872 new threads** across make-up scrapes 1–7 and rounds 9–105 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 504. The next round goes to forum 5 from page 505 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 508. The next round goes to forum 5 from page 509 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4599,3 +4599,40 @@ Source: forum 5 sorted by views, pages 501–504. Vehicle-specific Sprinter deta
 - **#92827 "Cabinets to floor and wall?"** (2020): some builders attach to one or the other to allow body flex; others use both.
   - **For this build:** v117's foam isolation covers flex.
 - **#138376 "800 W of solar"** (2025): air dams on the leading edge; a small fuel-economy hit.
+
+## Round 105 (2026-12-03, 1:30 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 505–508. Vehicle-specific Sprinter details are marked.
+
+**CCV pop top**
+- **#149455 "CCV pop top: adding a rooftop A/C"** (Sprinter with a CCV top, Nov 2026): the CCV cap is a foam-core laminate with a small glassed-in wood cross-brace; its outer edges are stout but the top panel is "pretty flimsy"; the owner's MaxxAir is in the cap at the centre of the roof opening. Replies: 95 lb bouncing on a pop top is a bad idea; consider an under-bench or under-mount A/C instead; mind the total height.
+  - **For this build:** directly relevant: your cap carries the 200 W panel and the fan. New backlog item: ask CCV for the cap's load limits and where the panel feet should land (the stout edges or a reinforced area), and keep heavy items off it.
+
+**Electrical**
+- **#134391 "Battery isolator disconnected"** (2024): reconnected, it drew 102 A against Mercedes' ~75 A recommendation, so the owner fitted a 30 A DC-DC instead; have a second-hand conversion's electrics inspected.
+  - **For this build:** matches the CCP2 limit check in v73/v85.
+- **#69955 "Which battery meter?"** (2018): a shunt monitor (BMV-712, Trimetric) for state of charge, a clamp meter for everything else.
+  - **For this build:** matches v155.
+- **#69945 "Battery usage: TV vs monitor"** (2018): a 35 W TV for 3 hours is about 9 Ah; a small AGM bank with a fridge ran out in 1.5 days.
+- **#142922 "Two fuse blocks with a battery protect"** (2025): a Victron Smart BatteryProtect cuts loads at low voltage; feed two fuse blocks, one per side.
+- **#90285 "USB ports show 'accessory not supported'"** (2020): charge-only USB ports need their data pins bridged; a bad batch can lack it; test a new port on the bench before installing.
+  - **For this build:** another reason for v148's outlet check.
+- **#85724 "12 V on the MaxxAir's negative"** (2020): the fan's board stays powered for the remote, so the negative shows voltage when disconnected; harmless.
+
+**Heat**
+- **#73028 "Quieting an under-seat D2"** (2019): most noise is the cabin-air intake; line the pedestal with Thinsulate AU4002 (good to 250 °F) and leave an opening for heat.
+- **#84342 "Two heaters off one fuel port"** (2020): a Bundy fuel tee splits the line for two heaters.
+
+**Water, propane and windows**
+- **#105162 "Water tank additives"** (2021): about 4 ppm chlorine is the safe maximum; a drop of unscented bleach per ~10 gallons for well water; flush with bleach once or twice a year.
+  - **For this build:** matches v120.
+- **#81791 "Propane tank won't fill"** (Sprinter RV, 2019): a stuck 80% stop-fill valve; a certified propane shop replaces it.
+- **#101617 "Arctic Tern slider window"** (2021–22): pick the frame thickness to suit the door wall; one window brushed the body when opened.
+- **#65415 "Custom under-chassis tanks"** (2018): rotomolders make tanks to fit with fittings where you need them.
+
+**Floor, walls and routing**
+- **#134090 "Under-body lines and wiring"** (2024): stainless-lined clamps, split loom or conduit, heat shields with air gaps near the exhaust, aluminized wrap.
+  - **For this build:** matches v119.
+- **#121698 "Felt underlayment"** (2023): felt can hold moisture; closed-cell foam is safer under a floor.
+- **#138583 "Covering upper cargo-door window spaces"** (2025): thin ply with foam backing and stretch carpet, cut to shape.
+- **#111528 "L-track threaded quick-adjust"** (2022): threaded single studs with knobs exist; or cut threaded rod into a ring fitting.
+- **#87504 "Power station vs battery"** (2020): power stations are tidy but expensive per watt-hour.
