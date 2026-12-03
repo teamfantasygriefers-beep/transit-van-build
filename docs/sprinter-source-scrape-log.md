@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 89, 2026-12-03)
-**Read so far: 1,584 new threads** across make-up scrapes 1–7 and rounds 9–89 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 90, 2026-12-03)
+**Read so far: 1,602 new threads** across make-up scrapes 1–7 and rounds 9–90 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 444. The next round goes to forum 5 from page 445 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 448. The next round goes to forum 5 from page 449 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4021,3 +4021,44 @@ Source: forum 5 sorted by views, pages 441–444. Vehicle-specific Sprinter deta
 - **#49579 "Single seat on bench mounts"** (Sprinter, 2016): an adapter plate using two of the factory seat trays.
   - **On the Transit:** your floor anchors use the seat-mount points the same way.
 - **#48700 "Pop-up conversions"** (2016): CCV regarded as the best pop-top installer.
+
+## Round 90 (2026-12-03, 1:35 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 445–448. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#99915 "Renogy 2,000 W inverter oddity"** (2021): a laptop charging from the inverter made a wired USB keyboard drop out; a ferrite core on the charging cable or a wireless keyboard fixed it.
+  - **For this build:** same inverter class; worth knowing if anything misbehaves on inverter power.
+- **#102792 "Battery lugs are full"** (2021): no more than about four lugs per post; take short heavy cable to Blue Sea studs or a bus bar and distribute from there; equal-length cables in parallel banks.
+  - **For this build:** matches v116's one-or-two-lugs-per-post advice.
+- **#105560 "Disconnecting a battery with solar attached"** (2021): solar off first; take off negatives before positives so a slipped wrench can't short; cap loose cable ends; some cheap controllers are common-positive.
+  - **For this build:** matches v118's service order; caps for loose ends are a good addition.
+- **#81372 "Off-season battery storage"** (2019): (AGM) keep lead at 100%; small loads and an inverter in standby still drain it.
+  - **For this build:** your LiFePO4 storage advice is different (v121: 60–80%).
+- **#129477 "Battery in low-voltage protection"** (2024): with the BMS shut off, solar and isolators also shut down; a brief jumper from the starting battery wakes an LFP battery, then solar takes over.
+  - **For this build:** new backlog item; check whether the Renogy has a wake button and the Orion XS a wake function.
+- **#119364 "B2B charger with an ACR"** (2023): keep a manual combiner switch alongside a B2B to jump the starting battery from the house bank; fuse the cable at each battery.
+  - **On the Transit:** don't tie CCP1 and CCP2 together; a jump pack (v93) is simpler.
+
+**Heat**
+- **#138417 "Heaters at altitude"** (2025): newer Espar and Webasto models compensate for altitude automatically and keep all speeds; output drops about 15% at 10,000 ft. Some Chinese heaters lock to high above 7,500 ft.
+  - **For this build:** check what the Hcalory does at altitude before mountain trips.
+- **#124817 "Espar S2 pump code"** (2023): the fix was pushing the pump connector's wires fully home; check connectors before replacing parts.
+
+**Water**
+- **#131022 "Shower drain size"** (2024): 1–1½″ is enough in a van; venting and slope matter more; include a cleanout.
+- **#95216 "Quieting a water pump"** (2021): the noise is the pump itself; mount it on rubber in a closed cabinet, or switch it off at night.
+  - **For this build:** matches v84's flexible hose and rubber feet.
+- **#131217 "12 V sink drain valve"** (2024): a motorized ball valve under a small gray tank lasted 5 years.
+- **#125270 "Drain pipe across the exhaust"** (2023): 6–10″ away with a shield ran only 10–15 °F over ambient; a suspended corrugated shield works.
+  - **For this build:** matches v119's DC-DC route advice.
+
+**Cabinets, seats and fridge**
+- **#108528 "Southco latches"** (2022): M1 push-to-close latches hold heavy drawers; ring latches are stronger (187 lb vs 60–70 lb); a latch should hold 10–20 times its drawer's contents.
+  - **For this build:** v66 uses M1 latches; for the heaviest drawer, check the latch rating against 10–20 times its load.
+- **#111868 "Separate fridge and freezer"** (2022): Vitrifrigo and Isotherm make drawer freezers.
+- **#53000 "Child seating in a cargo van"** (Sprinter, 2017): buy a passenger or crew van, or a crash-tested seat professionally fitted.
+  - **For this build:** your Transit is a passenger van with the factory bench (v76).
+- **#72682 "MaxxAir flange too wide"** (Sprinter, 2019): Sprinter roof corrugations; an adapter flange or a trimmed flange with butyl.
+  - **On the Transit:** your fan is in the CCV cap, so this doesn't apply.
+- **#78575 "Panel edging"** (2019): iron-on wood edge tape, or joint compound or epoxy putty sanded and painted.
+- **#85989 "Movable L-track hooks"** (2020): threaded L-track studs with knobs, or carabiners on ring fittings.
