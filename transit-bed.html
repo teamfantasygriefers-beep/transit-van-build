@@ -1255,6 +1255,11 @@ function nrxBay(c,ink){
   const fx0=xo+1,fx1=fx0+nW,fxc=(fx0+fx1)/2,dT=1.6,zF=zOut-sg*0.1,zB=zF-sg*nD,zcB=(zB+zF-sg*dT)/2;
   const body=new THREE.MeshStandardMaterial({color:0x3c4248,metalness:.45,roughness:.4});
   box(g,nW,nH,nD-dT,body,fxc,nH/2,zcB);
+  /* v131: a rated cam strap over the fridge body to anchors on the bay floor at each side (#110188): the handles aren't a crash restraint */
+  {const sm=new THREE.MeshStandardMaterial({color:0xd9822b,roughness:.7}),zs=zF+dT+(nD-dT)*0.55,w=1.5;
+    box(g,nW+0.16,0.08,w,sm,fxc,nH+0.04,zs,false);
+    [fx0-0.04,fx1+0.04].forEach(x=>{box(g,0.08,nH,w,sm,x,nH/2,zs,false);box(g,0.5,0.35,1.2,m.steel,x,0.18,zs,false)});
+    box(g,0.3,0.6,1.7,m.steel,fx1+0.1,nH*0.55,zs,false);parts.fridgeStrap=1}
   const liner=new THREE.MeshStandardMaterial({color:0xf2f3f1,roughness:.6});
   const zFace=zF-sg*dT-sg*0.02;
   box(g,nW-1.6,nH-1.6,0.05,liner,fxc,nH/2,zFace,false);
@@ -1304,6 +1309,11 @@ function rearFridgeBay(c,ink){
     parts.bayFoam={lined,gL,gR,gT,L}}
   const body=new THREE.MeshStandardMaterial({color:0x3c4248,metalness:.45,roughness:.4});
   box(g,nW,nH,nD-dT,body,fxc,nH/2,zcB);
+  /* v131: a rated cam strap over the fridge body to anchors on the bay floor at each side (#110188): the handles aren't a crash restraint */
+  {const sm=new THREE.MeshStandardMaterial({color:0xd9822b,roughness:.7}),zs=zF+dT+(nD-dT)*0.55,w=1.5;
+    box(g,nW+0.16,0.08,w,sm,fxc,nH+0.04,zs,false);
+    [fx0-0.04,fx1+0.04].forEach(x=>{box(g,0.08,nH,w,sm,x,nH/2,zs,false);box(g,0.5,0.35,1.2,m.steel,x,0.18,zs,false)});
+    box(g,0.3,0.6,1.7,m.steel,fx1+0.1,nH*0.55,zs,false);parts.fridgeStrap=1}
   const liner=new THREE.MeshStandardMaterial({color:0xf2f3f1,roughness:.6});
   const zFace=zF+dT+0.02;
   box(g,nW-1.6,nH-1.6,0.05,liner,fxc,nH/2,zFace,false);
@@ -2381,6 +2391,8 @@ function report(){
   if(fridgeInTall()||fridgeRear()){const F=upF(),lfp=!!opts.elec;
     r.w.push(['note',`Fridge power: give the ${F.name} its own fused 12 V circuit from the cubby fuse block (12 AWG, a 15 A fuse or what ${F.brand}'s manual says), or an Anderson plug on that circuit, not a cigarette-lighter socket, which can sag enough under compressor start to trip its low-voltage cutoff (#97108). Use pure copper wire, not copper-clad aluminum (cheap "speaker" and some budget cable is CCA), and crimped ring terminals or the Anderson plug rather than push-on spade connectors: one owner's 4.4 A fridge circuit burned at its spades twice on CCA wire (#107780).${lfp?` With the LiFePO4 house battery, set the fridge's battery protection to its lowest level: lithium holds about 13 V until it's nearly empty, then drops fast, so a higher cutoff only switches the fridge off early and the battery's own BMS protects it at the bottom (#113460).`:''} Published amps are the maximum with the compressor running; plan on the average, roughly 1 A over a day in a warm van, more with the bay fan off or the van hot (#70040).`]);
     r.cuts.push(['Fridge circuit: 12 AWG pair, 15 A fuse, Anderson plug (optional)',1,'cubby fuse block to the fridge']);
+    if(parts.fridgeStrap){const flb=Math.round(F.lb+30);r.w.push(['note',`Fridge restraint (drawn orange): a 1½″ cam strap over the ${F.name}'s body, down both sides to anchors bolted through the bay floor into the 80/20 or the floor below. The fridge's handles and the small bolts holding them aren't a crash restraint; loaded with about 30 lb of food, it's roughly ${flb} lb, so at 10–20 g it pulls about ${Math.round(flb*10/50)*50}–${Math.round(flb*20/50)*50} lb (#110188). Use a strap and anchors rated well above that, run the strap over the body rather than the lid so the lid still opens, and check it's done up before driving. The bay's walls stop it sliding sideways; the strap is what stops it lifting and coming forward over the rear wall.`]);
+      r.cuts.push(['Cam strap 1½″, 1,500 lb+ rated, with two bolt-through floor anchors',1,'over the fridge body'])}
     r.w.push(['note',`Between trips, and in deep cold: either leave the fridge running (owners see it use 7–14% of a battery overnight, which solar puts back by midday, and it never gets a chance to smell) or switch it off, empty it, wipe it dry and prop the lid open a crack, because a closed, damp fridge grows mold in days (#62382). In winter the opposite problem appears: a compressor fridge can only cool, so in a van left unheated well below freezing the contents slowly freeze and cans can burst (#72156). On cold trips keep the van above freezing with the heater, put drinks in the middle rather than against the walls, or take the cans inside, and check that the fridge's battery-protection setting won't shut it off as the battery cools.`]);}
   if(P.fridgeAt==='rear'&&!isUp())r.w.push(['note',`The rear bay is drawn for upright fridges. For the VL60 chest fridge, use "Slide-side end unit: Fridge bay" instead.`]);
   if(fridgeRear()){const F=upF(),R=rearBay(c),nb=P.nBay,nW=P.nW,nH=P.nH,nD=P.nD,head=c.H-BB-nH,air=nb-nD-0.1,base=P.rwE,shift=P.cargoG-base;

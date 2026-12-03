@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 78, 2026-12-02)
-**Read so far: 1,386 new threads** across make-up scrapes 1–7 and rounds 9–78 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 79, 2026-12-03)
+**Read so far: 1,404 new threads** across make-up scrapes 1–7 and rounds 9–79 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 400. The next round goes to forum 5 from page 401 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 404. The next round goes to forum 5 from page 405 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3630,3 +3630,37 @@ Source: forum 5 sorted by views, pages 397–400. Vehicle-specific Sprinter deta
 - **#142291 "Upper cabinets: inside lip?"** (2025): everything shifts when driving; a lip or notched drawers that lift to open.
 - **#114379 "Bed leveling ideas"** (2022–23): leveling bolts at each corner set with a Level Mate app; sleep head-high across a crowned street.
 - **#115487 "Ceiling panel attachment points"** (2022–23): rubber washers between ply and ribs; run walls up past the ceiling edge so the seam hides; a Transit ceiling in twin-wall polycarbonate on four bolts (Orton).
+
+## Round 79 (2026-12-02, 4:45 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 401–404. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#114892 "Where to add a 12 V fuse panel"** (2022): treat bus bars as extensions of the battery terminals; run the inverter's big cables as short and direct as possible; never stack lugs on a terminal.
+- **#116079 "General electric question"** (2022): close positive and negative bus bars are fine at 12 V if every bare positive is booted; one owner measured 20–30 W lost across a Blue Sea switch at 1,500 W and found a brand-new 350 A switch running hot.
+  - **For this build:** the v116 load-and-feel check catches a hot switch.
+- **#127946 "Review my main electrical system"** (2024): a solar breaker must be DC-rated above the panels' open-circuit voltage; 10 AWG is too small for 40 A from a controller (4–6 AWG for 60 A by ampacity); 30 A is small for a 400 Ah bank.
+  - **For this build:** v118's 8 AWG on a 40 A fuse for the Rover 30 A matches; check the solar breaker's DC voltage rating.
+- **#140674 "Two LiFePO4 banks in series and parallel"** (2025): series-parallel needs identical batteries; a balancer keeps 24 V strings even.
+- **#75815 "Victron controller temperature compensation"** (2019): lithium doesn't need temperature compensation; Victron gear shares temperature over Bluetooth VE.Smart networking.
+- **#77704 "Wiring run placement"** (2019): fuse as close to the source as possible, at both ends where there's a source at each end.
+- **#52524 "Airtronic D2 off the starter battery"** (2016): a D2 draws under 2 A running; a well-charged house battery matters more.
+- **#71619 "600 W solar install"** (2018): at least four tabs per panel, two front and two back, on Hein's 80/20 rack.
+- **#66161 "12 V LED dimmers"** (2018): wireless remote dimmers that pair several switches to one receiver.
+
+**Heat and winter**
+- **#51760 "Cold-weather prep: water and diesel"** (2016): water fills are often shut off in winter; carry 3 gal jugs; winter diesel has anti-gel, but summer fuel carried into cold can gel.
+  - **For this build:** matches v111 (anti-gel at fill-up).
+- **#83929 "Espar S2 harness damage"** (2020): the fuel-pump plug is a Hirschmann connector; the pump wire can be shortened, but not the CAN-bus line.
+
+**Water**
+- **#127600 "Two plumbing systems or one?"** (2023): jugs for drinking water, a separate tank and pump for an outdoor shower; jugs fill anywhere.
+  - **For this build:** your single jug system suits weekend trips.
+- **#75689 "Glass water jugs?"** (2019): don't use glass in a van; stainless Corny kegs are an alternative.
+- **#107794 "Water flow count"** (2022): flow meters or lid sensors to track keg water.
+
+**Interior and body**
+- **#142474 "Removing the B-pillar foam"** (2025): Mercedes says the foam blocks above the B-pillars help prevent roof collapse in a rollover; only remove them if a bulkhead replaces them (Sprinter).
+  - **For this build:** check what's above your Transit's B-pillars before removing any foam or bracing.
+- **#88693 "Treat all wood?"** (2020–21): seal all plywood and MDF against condensation and leaks; formaldehyde-free sheet goods for interiors.
+- **#126679 "Bulk alternative to 3M 90"** (2023): Thinsulate needs very little adhesive; spray both sides and let it tack.
+- **#98956 "Wood ceiling with gaps"** (2021–22): cedar slats on rivnuts with black tape behind the gaps.
