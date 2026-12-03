@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 82, 2026-12-03)
-**Read so far: 1,458 new threads** across make-up scrapes 1–7 and rounds 9–82 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 83, 2026-12-03)
+**Read so far: 1,476 new threads** across make-up scrapes 1–7 and rounds 9–83 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 416. The next round goes to forum 5 from page 417 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 420. The next round goes to forum 5 from page 421 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3765,3 +3765,37 @@ Source: forum 5 sorted by views, pages 413–416. Vehicle-specific Sprinter deta
 - **#100247 "SikaFlex vs fibreglass for roof gutters"** (2021): flexible adhesive sealant or Eternabond tape, not rigid fibreglass.
 - **#85373 "Roof awning on a low-roof Sprinter"** (2020–24): Fiamma's roof-mount awnings don't sit right on low roofs without a rack.
 - **#63321 "Space above the slider glass"** (2018): light storage for headlamps, gloves and leashes; keep weight off the door.
+
+## Round 83 (2026-12-02, 7:55 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 417–420. Vehicle-specific Sprinter details are marked.
+
+**Water**
+- **#96069 "House water pump noise"** (2021): a pump cycling every few seconds with taps off after de-winterizing: a leak, cracked fittings from a freeze, a holed diaphragm or a leaking check valve; an accumulator smooths it.
+  - **For this build:** matches v127's pulsing-pump note.
+- **#84263 "Grey water tank advice"** (2020–21): small rotomolded tanks between axle and spare; plastic welding to modify; where to dump an electric-valve grey tank.
+
+**Heat**
+- **#127277 "Espar muffler orientation"** (2023): mount the muffler inline with its drain dimple down; drill a pinhole at any low point for condensation.
+  - **For this build:** matches v132's exhaust note.
+- **#72524 "Glow plug for an Espar D2"** (2019): genuine glow pins only; Espar warns non-brand plugs can damage the controller.
+
+**Electrical**
+- **#137420 "Stacking 12 V lithium batteries"** (2025): LiFePO4 needs no active cooling; the rack must hold the batteries in a crash and survive vibration; nothing conductive near the terminals.
+  - **For this build:** see the new backlog item for the Renogy's hold-down.
+- **#137720 "Orion-Tr 30 A non-isolated"** (2025): the Orion-Tr runs hot and gives about 25 A; its engine-detect mode can be fooled by a battery charger; the newer Orion XS is better.
+  - **For this build:** your XS on Engine Run avoids both problems (v73).
+- **#92609 "Wire sizing and ground for alternator charging"** (2020): with a chassis-grounded system, only the positive run counts for voltage drop; the chassis carries the return.
+- **#125360 "A decent small inverter"** (2023): small pure-sine units with external fuses; a mini fridge needs well under 800 W.
+- **#69067 "Solar, house batteries, lithium concerns"** (2018): lithium needs a proper charge profile and no charging below freezing; use a DC-DC rather than charging straight off the alternator.
+- **#72226 "Inverter with no transfer switch"** (2018): run shore power and inverter outlets separately; a 15 A breaker after the inverter; GFCI first in the string.
+- **#88991 "Battery life"** (2020): a relay alone never fully charges a battery; a 3-stage charger does.
+- **#48839 "Multiple battery connections"** (2016): MRBF fuses on 2-fuse buses; carry spare fuses; support heavy cables so they don't bounce on terminals.
+- **#123622 "10K AC vs two MaxxFans"** (2023): fans only get a couple of degrees below outside; in Arizona summer they're nearly useless; prewire for AC if you might add it.
+- **#64518 "12 V fan recommendations"** (2018): Caframo Sirocco and Hella clip fans draw ~0.5 A for night air circulation.
+  - **For this build:** a small clip fan upstairs helps on warm nights.
+
+**Body and interior**
+- **#74894 "Roof leak, 2017 NCV3"** (2019): a factory roof plug lost its seal after adding solar weight; lap sealant or 3M 4412N tape over it (Sprinter roof).
+- **#99938 "Windows on a bed-liner-painted van"** (2021): adhesive won't bond to polyurethane bed liner; cut it back to paint at the flange.
+- **#74273 "Vinyl planks for walls?"** (2019): vinyl plank is heavy (60 lb per 40 sq ft) and sags off vertical surfaces; thin tongue-and-groove wood is lighter.
+- **#66366 "Preventive conversion checklist"** (2018): seal any wood behind panels, especially around roof vents.
