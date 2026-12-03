@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 96, 2026-12-03)
-**Read so far: 1,710 new threads** across make-up scrapes 1–7 and rounds 9–96 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 97, 2026-12-03)
+**Read so far: 1,728 new threads** across make-up scrapes 1–7 and rounds 9–97 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 472. The next round goes to forum 5 from page 473 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 476. The next round goes to forum 5 from page 477 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4291,3 +4291,42 @@ Source: forum 5 sorted by views, pages 469–472. Vehicle-specific Sprinter deta
   - **On the Transit:** if you add swivels, check Ford's belt-anchor rules for your seats.
 - **#116228 "Roof rails for a single panel"** (2022): T-track through-bolted with wood backing; sealed with Dicor.
 - **#108924 "Bed system"** (2022): Adventure Wagon MOAB rails with gas-strut panels.
+
+## Round 97 (2026-12-03, 7:10 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 473–476. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#141239 "I think I fried my solar charger"** (2025): the battery breaker was turned off with the panels still connected; the controller went dead. Resetting it (both breakers off, battery on first, then panels) brought it back. With no battery, a controller can mistake a 12 V system for 24 V.
+  - **For this build:** v118 has the service order; new backlog item adds this recovery step.
+- **#122373 "Battery won't reach 100%"** (2023): shunt monitors drift and need a sync to 100% now and then; check the charged-voltage and tail-current settings; resting voltage is a good cross-check.
+  - **For this build:** new backlog item for the v110 monitor note.
+- **#112056 "D+ for a fridge"** (Sprinter RV, 2022): add-a-circuit fuse taps can loosen the fuse box grips; use the body-builder terminal strip instead.
+  - **On the Transit:** use an upfitter or CCP circuit per the BEMM, not a fuse tap.
+- **#102765 "Two controllers off one panel"** (2021): a small DC-DC MPPT (Renogy DCC class) can charge the house battery from solar and top up the van battery when full.
+  - **For this build:** another route for v143's van-battery top-up.
+- **#88538 "House battery replacement"** (Sprinter, 2020): engine-bay batteries suffer heat; LiFePO4 charges near full from 14 V; don't parallel lithium with lead acid.
+  - **For this build:** your battery is inside, away from engine heat.
+- **#96037 "Routing 12 V from the driver pedestal to behind the slider"** (Sprinter, 2021): up the B-pillar, along the roof harness and down inside the wall, one grommeted hole.
+  - **On the Transit:** your DC-DC run follows a similar question; v119 covers the routes.
+- **#84651 "Conduit rattling"** (2020): ENT rattles against metal; wrap with Thinsulate strips or foam pipe insulation, or use SO cord instead.
+  - **For this build:** matches v117; pad any conduit against the body.
+- **#93642 "Rooftop solar quick-disconnect"** (2020): leave the MC4 leads under the panel and bring them into a gland box, so the panel can be unplugged for roof work.
+  - **For this build:** ask CCV about a gland or entry plate on the cap, with slack for the lift.
+
+**Heat**
+- **#71333 "D2 exhaust at the slider"** (Sprinter, 2018): the stock exhaust ended mid-slider and fumes came in; stock mufflers leak at the seams; marine mufflers are sealed; drill a drain hole at any low point.
+  - **For this build:** your heater is outside; keep its exhaust pointed away from the slider (v132).
+- **#55724 "Dosing pump noise"** (2017): a rubber-mounting mod gave little improvement.
+- **#98007 "Espar D5 servicing"** (2021): keep heater coolant loops separate from engine coolant.
+
+**Fridge and water**
+- **#130529 "Best large fridges"** (2024): big fridges need 22–25″ depth; two-compressor units handle fridge and freezer in hot and cold weather better.
+- **#129785 "Pump size for a jug system"** (2024): a 1.2 gpm pump stretches a 5-gallon jug further than a 3 gpm pump; mounting on thin ply amplifies pump noise.
+  - **For this build:** your Shurflo-class pump is 3 gpm; a smaller pump is an option if water runs short.
+
+**Floor and roof**
+- **#121145 "Aluminum plate bonded to the floor for seats"** (Sprinter, 2023): ½″ plate bonded with Sika and tied to the factory cargo points; heavy (≈300 lb); seat-rated L-track tied to the frame is lighter.
+- **#110497 "Insulating below-floor wall cavities"** (2022): leave the lowest cavities empty where water gets in; keep exit vents open.
+  - **For this build:** matches v129.
+- **#95582 "Eternabond over roof sealant"** (2021) and **#135357 "Leaking skylight"** (2024): Eternabond over Dicor for long-term protection; adapters exist for skylights.
+- **#131906 "Solar panels to fit the roof"** (Sprinter, 2024): panels sized to the factory rails (51.9″ on a Sprinter).
