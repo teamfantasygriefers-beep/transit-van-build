@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 90, 2026-12-03)
-**Read so far: 1,602 new threads** across make-up scrapes 1–7 and rounds 9–90 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 91, 2026-12-03)
+**Read so far: 1,620 new threads** across make-up scrapes 1–7 and rounds 9–91 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 448. The next round goes to forum 5 from page 449 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 452. The next round goes to forum 5 from page 453 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4062,3 +4062,41 @@ Source: forum 5 sorted by views, pages 445–448. Vehicle-specific Sprinter deta
   - **On the Transit:** your fan is in the CCV cap, so this doesn't apply.
 - **#78575 "Panel edging"** (2019): iron-on wood edge tape, or joint compound or epoxy putty sanded and painted.
 - **#85989 "Movable L-track hooks"** (2020): threaded L-track studs with knobs, or carabiners on ring fittings.
+
+## Round 91 (2026-12-03, 2:20 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 449–452. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#114622 "New Sterling DC-DC chargers"** (2022): some models charge both ways (house to van battery when parked); a LiFePO4 bank at ~13.5 V can keep the van battery up; only one charge path at a time or power loops and is wasted. VS30 standby mode is Sprinter-specific.
+  - **For this build:** used in v143's note.
+- **#119413 "Battery terminal too close to 80/20"** (2023): cut the frame below the terminals, cover them, and keep an insulated wrench for that job; a wrench across a LiFePO4 can draw thousands of amps.
+  - **For this build:** new backlog item; check the clearance from the battery's posts to the electrical bay's 1515 rails.
+- **#105797 "Victron battery: charging disabled alert"** (2021): some batteries only signal low-temperature cutoff to an external BMS, which must then stop the chargers.
+  - **For this build:** the Renogy's own BMS acts on it (v141); confirm in its manual.
+- **#95333 "Battery losing charge"** (2021): find a parasitic drain with a clamp meter; a messy previous install with unlabeled wire fuses was the cause in one van.
+- **#64481 "Running extra wires"** (2018): pull spare small conductors (Cat5 or multi-core) front to back for future switches and relays.
+  - **For this build:** a spare pull string or small multi-core alongside the DC-DC run is cheap now.
+- **#73831 "Battery vs solar balance"** (2019): size the battery from your daily use and solar from worst-case sun; fill the roof with what fits.
+- **#66401 "E-bikes inside"** (2018): each charger drew about 180 W from the inverter while driving.
+
+**Water**
+- **#122713 "Shurflo pump stopped"** (2023): butt connectors near the pump and the pressure switch fail from vibration; actual pump failures are rare.
+  - **For this build:** use crimped and heat-shrunk joints at the pump, clamped against vibration.
+- **#114700 "Quiet water pump"** (2022): Shurflo 4008 head bolts loosen; a SeaFlo 42 variable-speed pump is about half as loud; Shurflo has adjustment screws for chatter.
+- **#115291 "Where to drill a shower drain"** (Sprinter, 2022): look underneath and measure several times; the body builder guide gives no-drill zones; an aluminum plate stiffens the floor at the drain.
+  - **For this build:** matches v139.
+- **#97654 "Rear outdoor shower"** (2021): a USB shower and privacy tent with water heated on a stove is the simple route.
+- **#64697 "Filling old floor holes"** (2018): de-rust, prime, then seal with epoxy, aluminum tape over shim, or hot glue under flooring.
+  - **For this build:** matches v139's sealing advice.
+
+**Cabinets, cooking and floor**
+- **#88627 "Anchoring appliances to counters"** (2020): hold 10–20 times the weight; a slide-out drawer or bolting through the counter; carry heavy items in cabinets while driving.
+  - **For this build:** the Roam case is strapped down when stowed; same rule for any coffee maker.
+- **#89575 "Cooktop by the slider or the driver side"** (2020): a slider-side galley lets steam and fumes out the door and serves an outside table; a fan on intake with the door cracked also works.
+  - **For this build:** your Roam kitchen at the slider follows this.
+- **#119627 "80/20 cooker cabinet at the slider"** (2023): leave an aisle wide enough to load sheet goods through the slider.
+- **#94034 "Splitting the OEM floor"** (Sprinter, 2021–26): the floor halves slide out of an aluminum H-section joint.
+  - **On the Transit:** your floor is different; not applicable.
+- **#88904 "Solar panel behind the fan"** (2020): a 100 W panel fits behind a rear-mounted fan on many roofs.
+- **#109545 "Under-mount propane tanks"** (2022): Manchester tanks come and go in stock; must be ASME-certified.
+  - **For this build:** relevant to your pending propane choice.
