@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 88, 2026-12-03)
-**Read so far: 1,566 new threads** across make-up scrapes 1–7 and rounds 9–88 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 89, 2026-12-03)
+**Read so far: 1,584 new threads** across make-up scrapes 1–7 and rounds 9–89 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 440. The next round goes to forum 5 from page 441 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 444. The next round goes to forum 5 from page 445 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3981,3 +3981,43 @@ Source: forum 5 sorted by views, pages 437–440. Vehicle-specific Sprinter deta
 - **#129568 "Paint for plywood panels"** (2024): oil-based Kilz primer under an oil-based enamel has held up well on counters and panels.
 - **#56611 "Electric awning hitting the slider"** (Sprinter, 2017): the awning arm brushed the open sliding door; check arm bolts, shim the mounts.
   - **On the Transit:** if you add an awning, check its clearance over the slider and the CCV top.
+
+## Round 89 (2026-12-03, 12:45 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 441–444. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#127979 "Dual alternator: where to fuse?"** (2024): Nations says fuse only at the battery end of the 4/0, not at the alternator; a blown alternator-end fuse can wreck the alternator.
+  - **For this build:** no second alternator; the CCP2 run is fused at both ends because both ends are batteries (v85).
+- **#134393 "Shunt location"** (2024–25): the shunt goes on the house battery negative with nothing else between; every other negative goes on its load side.
+  - **For this build:** matches v110's first-day monitor check.
+- **#138559 "Redarc install advice"** (Sprinter, 2025): MB recommends drawing no more than 80 A from the alternator feed; fuse 20–25% above continuous current; a rated master switch.
+  - **On the Transit:** CCP2's limit is Ford's (up to 175 A); your v85 breaker is 70–80 A.
+- **#77121 "Electrical bay ventilation"** (2019): fuses, bus bars and switches don't need venting (an enclosure shouldn't be insulated), but an inverter does; a 600 W inverter in a closed box tripped on a 100 °F day; a breaker you can feel warm is faulty or overloaded.
+  - **For this build:** supports the DC-DC cooling backlog item and v85's bay fan.
+- **#72807 "Which sockets run off the aux battery"** (Sprinter, 2019): rear and pedestal sockets on aux-battery vans; check by disconnecting one battery.
+  - **On the Transit:** check which of your sockets are on the second battery the same way.
+- **#53563 "Solar charging the starting battery"** (2017): a Trik-L-Start or a two-way combiner tops up the starting battery once the house battery is full.
+  - **For this build:** worth considering for long parked spells (v121 suggests a tender).
+- **#63428 "Parallel wiring"** (2018): light negatives can return to the negative bus; most LED dimmers switch the negative side, so plan for it.
+  - **For this build:** matches v70's dimmer-ground note.
+- **#111530 "Renogy Rover with a 24 V lithium"** (2022): the Rover's lithium settings were limited; panel Vmp should be at least 5 V above the highest charge voltage.
+  - **For this build:** 12 V system; check the Rover's lithium profile matches the Renogy battery's charge voltage (v97).
+- **#96041 "Renogy battery monitor"** (2021): works, but shows volts to one decimal place, not very useful for LiFePO4.
+- **#147970 "AC outlets on shore power only"** (2026): an inverter that isn't an inverter-charger should feed only the circuits meant for it, not the panel's main hot bus.
+
+**Heat**
+- **#92270 "Espar on a base plate"** (2020): mount straight to the floor with the supplied gasket as template; a raised wooden base makes the exhaust hole hard to seal. Use the seat bolt as a reference visible from below.
+  - **For this build:** supports v139's drilling note; your heater runs outside.
+
+**Water**
+- **#92648 "Polyethylene tank taste"** (2020–21): taste comes mostly from cheap hose; drain often, bleach, PEX over vinyl.
+  - **For this build:** matches v84's potable hose and v120's hygiene note.
+- **#99293 "Ball valve on the fill hose"** (2021): RV gravity fills leak; a marine deck fill with a sealed cap; vent the tank separately.
+
+**Floor, seats and roof**
+- **#104077 "Raising solar panels"** (2021): a front ramp cuts wind noise; leave airflow under the panel.
+- **#92005 "Cork flooring"** (2020–21): glue cork straight to the factory ply; minicell is too soft under a glued floor.
+- **#80712 "Rivnut locations"** (2019): reuse existing holes in roof beams, drill out and paint; avoid new floor holes.
+- **#49579 "Single seat on bench mounts"** (Sprinter, 2016): an adapter plate using two of the factory seat trays.
+  - **On the Transit:** your floor anchors use the seat-mount points the same way.
+- **#48700 "Pop-up conversions"** (2016): CCV regarded as the best pop-top installer.
