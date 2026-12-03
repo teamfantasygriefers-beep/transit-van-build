@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 79, 2026-12-03)
-**Read so far: 1,404 new threads** across make-up scrapes 1–7 and rounds 9–79 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 80, 2026-12-03)
+**Read so far: 1,422 new threads** across make-up scrapes 1–7 and rounds 9–80 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 404. The next round goes to forum 5 from page 405 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 408. The next round goes to forum 5 from page 409 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3664,3 +3664,40 @@ Source: forum 5 sorted by views, pages 401–404. Vehicle-specific Sprinter deta
 - **#88693 "Treat all wood?"** (2020–21): seal all plywood and MDF against condensation and leaks; formaldehyde-free sheet goods for interiors.
 - **#126679 "Bulk alternative to 3M 90"** (2023): Thinsulate needs very little adhesive; spray both sides and let it tack.
 - **#98956 "Wood ceiling with gaps"** (2021–22): cedar slats on rivnuts with black tape behind the gaps.
+
+## Round 80 (2026-12-02, 5:30 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 405–408. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#107108 "Battery monitor screen for a Renogy battery"** (2022): Renogy's Bluetooth batteries have no wired port for a display; owners use Renogy's shunt-based monitor (~$85) or an inexpensive tablet running the app as a wall display.
+  - **For this build:** see the new backlog item.
+- **#101868 "Electrical system review"** (2021): leave fuses out and power up one circuit at a time when commissioning; MRBF fuses on the battery posts plus main and branch fuses.
+- **#108881 "Electrical system redesign"** (2022): a temperature sensor and relay to stop all charging below freezing; fuses on both sides of a Cyrix relay; an inverter pre-charge circuit.
+  - **For this build:** the Renogy's self-heating handles the cold-charge cutoff (v121).
+- **#139971 "Black 80/20"** (2025): black anodized extrusion holds up inside; buy samples first.
+- **#48773 "Drilling 80/20 for anchor fasteners"** (2016): clamp aluminum firmly (drills grab it), use cutting fluid; a stepped bit drills the 21 mm anchor hole cleanly.
+
+**Heat**
+- **#111965 "H12 factory heater at altitude"** (2022): Sprinter's H12 is an engine pre-heater that runs 45 minutes at a time, not a camping heater; Espar's B2 petrol heater is rated to 18,000 ft.
+
+**Fridge and water**
+- **#115809 "Fridge insulation and venting"** (2022): more insulation on one side gives diminishing returns; venting matters most; a fan pulling air over the condenser; keep the fridge full.
+  - **For this build:** matches v71's bay fan and v101's foam.
+- **#72599 "Broken water tank"** (2019): a cheap 30 gal tank cracked sitting on a lift's sharp edges when full; spread the load on plywood.
+- **#27094 "Water tank vents"** (2013): marine clamshell vents (Perko) for tank vents.
+
+**Insulation and condensation**
+- **#49429 "Insulate over weep holes?"** (2016): Thinsulate over weep holes still lets water through; never add a second vapor barrier inside the metal shell, or you trap moisture.
+  - **For this build:** matches v129's note to keep drain holes clear.
+- **#136397 "Insulating wheel wells"** (2024): Thinsulate or XPS plus carpet over the wells; Low-E needs an air gap to work.
+- **#105297 "Reflectix on wall panels?"** (2021): Reflectix against metal conducts; it only works with an air gap; stuff cavities with Thinsulate instead.
+- **#79694 "Degreaser before insulating"** (2019): citrus degreaser, then let the metal dry fully before adhesive.
+- **#108373 "Water under the floor"** (2022–23): light rust around Sprinter tie-down recesses from mopping water seeping under the floor; test leaks in real rain.
+  - **For this build:** don't wet-mop the cargo floor until its edges are sealed (v89).
+- **#143605 "MaxxFan Dome under solar panels"** (2025): dome fans leak in rain; a low-profile Lemans vent fits under panels; put a window or vent by your head for cross-ventilation.
+- **#132643 "Laptop cooling"** (2024): laptops throttle before they're damaged; clean the fan paths.
+
+**Interior**
+- **#137941 "Self-latching counter cover"** (2025): spring catches let go over bumps above the rear axle; use positive-engagement latches such as toolbox latches.
+  - **For this build:** matches the slam latches and counter lock (v66).
+- **#55816 "Floor penetrations"** (2017): paint cut edges, grommet or split tubing, then seal.
