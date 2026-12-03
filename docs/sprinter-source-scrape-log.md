@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 100, 2026-12-03)
-**Read so far: 1,782 new threads** across make-up scrapes 1–7 and rounds 9–100 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 101, 2026-12-03)
+**Read so far: 1,800 new threads** across make-up scrapes 1–7 and rounds 9–101 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 488. The next round goes to forum 5 from page 489 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 492. The next round goes to forum 5 from page 493 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4443,3 +4443,42 @@ Source: forum 5 sorted by views, pages 485–488. Vehicle-specific Sprinter deta
 - **#106042 "Door insulation"** (2022): leave the factory water barrier in the doors; add Thinsulate behind the trim panel.
 - **#74065 "Solar summer vs winter"** (2019): two 160 W panels near Vancouver made far less in winter than summer; the B2B carried winter.
   - **For this build:** matches v136.
+
+## Round 101 (2026-12-03, 10:20 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 489–492. Vehicle-specific Sprinter details are marked.
+
+**Transit-specific**
+- **#104649 "31″ Ford Transit seat with batteries under it"** (Transit seat, 2021–23): measured clearance under a 31″ Transit seat: about 10″ high to the limiting bracket, 14″ inside width at the rear attachment, roughly 17–21″ deep.
+  - **For this build:** your battery is in the cabinet; if you ever want space under the factory bench, measure your own seat first, since the bracket limits height.
+
+**Electrical**
+- **#115977 "House battery dead"** (2022): a marine lead-acid house battery venting acid (overcharge) and a combiner switch left on flattened the starter too.
+  - **For this build:** CCP2 with engine-run enable keeps the batteries separate; nothing to change.
+- **#65656 "Combiner box with per-panel fuses"** (2018): fuses per string are needed only when three or more strings are paralleled; MC4 inline fuse holders save space; put them where you can reach them.
+  - **For this build:** single panel; no combiner fuse needed.
+- **#56203 "Electrical system review"** (2017): size the alternator charge run for 1–2% drop; fuse within the wire's limit.
+- **#138588 "Dimmer gives partial brightness"** (2025): puck lights on low-side switching; a wrong dimmer connection left them at half brightness.
+  - **For this build:** label dimmer wires before removing a dimmer (v126's labels).
+- **#91355 "Electrical system design"** (2020): a 1 kW kettle through an inverter is about 90 A; cheap batteries can't sustain it; most owners went back to propane for cooking.
+  - **For this build:** matches your propane Roam kitchen.
+- **#67955 "WiFi-controlled ventilation"** (2018): MaxxFan has IR remote control and a thermostat mode; WiFi relays can switch anything.
+- **#82179 "Fridge draining in the cold"** (2020): portable fridges don't heat; drain in cold was really a charging deficit and lower battery capacity in the cold.
+  - **For this build:** matches v128.
+
+**Heat**
+- **#149390 "Dual-fuel air and water heater"** (2026): repeated board failures on one brand; an Elwell Timberline diesel/electric worked after a controller update.
+
+**Cabinets, walls and floor**
+- **#121115 "Hiding the driver-side harness"** (Sprinter, 2023): reroute it through the wall with a 1½″ hole in the C-pillar, or cover it with split loom or a stick-on wire chase (used in a Transit build).
+  - **On the Transit:** check where your harness runs before finishing the ceiling corners.
+- **#105122 "Cabinets on a plywood backer"** (2021): a ¾″ ply panel on the ribs gives a rail somewhere to fix; use plenty of fasteners.
+- **#102641 "Flexible L-track for curved walls"** (2021): Mac's L-track bends to the wall curve; aluminum angle brackets join 80/20 to L-track.
+- **#128480 "Surface-mounted Unistrut or L-track"** (2024): steel Unistrut is heavy; aluminum versions exist.
+- **#93149 "Side wall hooks"** (2020): rivnuts hold best in shear; spread loads along L-track on several fasteners rather than one hook.
+- **#114507 "Subfloor over foam"** (2022): glue across the field, screws at edges; staples and nails pull up in moving vehicles.
+- **#111797 "Bed level"** (2022): most build the bed level with the floor and park nose-high or level side to side; side-to-side tilt is what people notice most.
+  - **For this build:** matches v99.
+- **#108501 "Slider panel hits flares"** (2022): a finished panel on the sliding door rubbed added body flares.
+  - **For this build:** no flares; but check any panel or cover on the slider clears its track (v102).
+- **#104936 "Insulated front door covers"** (2021): XPLR covers recommended.
+  - **For this build:** matches v78.
