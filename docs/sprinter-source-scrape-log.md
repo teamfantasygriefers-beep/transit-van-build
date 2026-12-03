@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 84, 2026-12-03)
-**Read so far: 1,494 new threads** across make-up scrapes 1–7 and rounds 9–84 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 85, 2026-12-03)
+**Read so far: 1,512 new threads** across make-up scrapes 1–7 and rounds 9–85 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 424. The next round goes to forum 5 from page 425 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 428. The next round goes to forum 5 from page 429 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3834,3 +3834,33 @@ Source: forum 5 sorted by views, pages 421–424. Vehicle-specific Sprinter deta
 - **#97179 "Bed leveling ideas"** (2021): park level with a LevelMate Pro and chocks; head on the high end.
   - **For this build:** matches v99's leveling note.
 - **#106940 "Industrial felt for floor insulation"** (2022): felt absorbs water and molds after a spill; closed-cell polyethylene foam or neoprene instead.
+
+## Round 85 (2026-12-02, 9:30 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 425–428. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#131929 "Victron inverter warning lights"** (2024): low-battery and overload warnings under a 1,300–1,800 W load; capacitor inrush only matters in the first seconds after connecting, so under load look for voltage drop in connections or the BMS limit.
+- **#104923 "Is a BMS really needed?"** (2021): yes for LiFePO4; at minimum, low and high cell-voltage cutoffs and temperature cutoffs.
+- **#122266 "Ground connection for the inverter on the bench"** (2023): an inverter/charger's chassis ground matters most when it can connect to shore power; bolt it to a frame grounded to the chassis.
+- **#111664 "DC-DC charger wiring"** (2022): the chassis is fine as the negative return for a 20–40 A DC-DC input if the ground point is clean metal.
+- **#72166 "An inverter to shrink alternator wire?"** (2018): a vehicle-powered inverter feeding a shore charger lets a long run use small wire, at an efficiency cost.
+- **#128091 "SmartBMS as an alternator current limiter"** (2024): Victron's CL 12/100 limits alternator current by its fuse size; one owner returned it for the Orion XS because of its heat sinks.
+- **#74759 "Paralleling cables"** (2019): two cables in parallel are fine if both land on the same fuse; don't fuse each leg separately.
+- **#68305 / #76884 "Solar cable through the roof"** (2018–19): serviceable cable glands over glued boxes; seal with Dicor or VHB.
+  - **For this build:** your CCV cap's prewire and gland questions go to CCV (v63).
+- **#112594 "Southco vs RV Labs latches"** (2022): hidden latches hold drawers when fully engaged; RV Labs finger-pull latches judged nicer.
+  - **For this build:** matches v66's slam latches.
+
+**Water and propane**
+- **#115640 "Water filler cap leaks"** (2022): a filler cap leaked while driving with a full tank; a valve after the filler or a better-sealing inlet; keep the vent separate.
+- **#96466 "Propane solenoid valve"** (2021): a relay on D+ closes a propane solenoid while driving.
+
+**Floor, structure, insulation**
+- **#144693 "Drilling through the floor"** (2025): measure from the D-ring bolts, which show underneath; drill a small pilot first; avoid crushing box sections by drilling through two walls; the upfitter guide shows no-drill zones.
+  - **For this build:** see the new backlog item.
+- **#121910 "Regular plywood vs Baltic birch for the floor"** (2023): painted regular ply works for floors; Baltic birch for cabinets.
+- **#98218 "Fastening 80/20 to factory bolt holes"** (2021): countersunk flat-head bolts through the slot, or bolts from below; VHB under the extrusion.
+  - **For this build:** matches your U-bracket anchors (v62).
+- **#74816 "Would this foam work?"** (2019): polyethylene foam is acceptable insulation; polyiso is best per inch.
+- **#49125 "Insulation and sound-deadening order"** (2016): skin, a little deadener, Thinsulate, then Reflectix only over the inner panel openings.
+- **#84753 "Galley opinions"** (2020): ready-made aluminum galleys or 80/20 design services.
