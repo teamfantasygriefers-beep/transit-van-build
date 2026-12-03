@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 92, 2026-12-03)
-**Read so far: 1,638 new threads** across make-up scrapes 1–7 and rounds 9–92 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 93, 2026-12-03)
+**Read so far: 1,656 new threads** across make-up scrapes 1–7 and rounds 9–93 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 456. The next round goes to forum 5 from page 457 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 460. The next round goes to forum 5 from page 461 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4138,3 +4138,40 @@ Source: forum 5 sorted by views, pages 453–456. Vehicle-specific Sprinter deta
 - **#94491 "Rivnut gun pressure"** (2021): 100 psi was fine for most; some needed 120–130 psi to stop rivnuts spinning.
 - **#127850 "Roof storage with two fans"** (2024): weight up high hurts stability; two fans (one in, one out) cool well.
   - **For this build:** the CCV cap carries the fan and panel; keep heavy storage off it.
+
+## Round 93 (2026-12-03, 3:55 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 457–460. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#116319 "Cables coming loose"** (2023): no threadlocker on lug connections (it can foul the contact); strain-relieve heavy cables instead; copper bus bars between close components.
+  - **For this build:** v145 adds this to the terminal clearance note.
+- **#125760 "Securing a big inverter"** (2023): self-tapping metal screws into plywood aren't enough; through-bolt with nylocks or a metal plate; T-nuts resist shear but not pull-out.
+  - **For this build:** supports the inverter mounting backlog item.
+- **#142870 "House battery setup"** (2025): an older Orion laid flat in a closed box throttles to roughly 250–300 W; mount it upright and add a fan.
+  - **For this build:** matches v142.
+- **#146006 "Victron cabinet grounds"** (2026): chassis-ground the case lugs on Victron controllers and inverters; GFCI outlets don't need a ground to work.
+- **#115781 "120 V ground to 12 V bus"** (2022): follow the inverter maker's grounding; shore ground usually bonds at the inlet.
+- **#66640 "12 V bus bars"** (2018): Blue Sea-quality bars with covers and ring terminals; size for current and the number of taps.
+- **#114052 "Shortening a heater's power cable"** (2022): fine to rebuild the loom to a fuse block; heaters pull about 9 A for a few minutes at start.
+  - **For this build:** matches v138.
+- **#121960 "AGM vs LiFePO4"** (2023): LiFePO4 is now the default for vans; choose BMS features (self-heating) to suit.
+
+**Fans and heat**
+- **#103388 "One MaxxAir plus a cheap exhaust fan"** (2021): one fan is enough with an inlet as large as the fan's opening; without makeup air a fan just makes noise.
+  - **For this build:** matches v75's floor vents and the pop-top's zip windows.
+- **#58904 "MaxxFan hum"** (2017): some motors hum at part speed; Airxcel suggests a 24–48 h break-in at full speed.
+- **#97139 "Webasto fan noise"** (2021): sudden scraping from a new heater was internal; a warranty matter.
+
+**Water**
+- **#129411 "Fixed tank vs jerry cans"** (2024): jugs inside never freeze and can be carried out; a fixed tank is less work. Strap jugs to L-track.
+  - **For this build:** your jug system follows the inside approach (v104 straps).
+- **#69589 "Fresh tank drain valve"** (2018): a one-way flap on an under-floor drain keeps bugs and dirt out.
+
+**Roof, walls and bed**
+- **#97542 "Sealing solar roof screws"** (2021): VHB tape under the brackets, screws through the tape, Dicor over everything.
+  - **For this build:** the panel is on the CCV cap; ask CCV what to bond to its fiberglass.
+- **#140935 "Foldaway shelves near the roof"** (2025): van walls curve, so brackets need angled spacers and rivnut backing plates.
+- **#119250 "Rivnuts in factory holes"** (Sprinter, 2023): measure factory holes with calipers; 10-32 fits many.
+  - **On the Transit:** measure your own holes; sizes differ.
+- **#58381 "Wall-mounted items"** (2017): solid tongue-and-groove walls on Plusnuts spread loads for rails and cabinets.
+- **#115732 "Lift bed safety pins"** (2022): pins or seat-belt buckles hold a raised bed; commercial lifts cut the motor while the belt is fastened.
