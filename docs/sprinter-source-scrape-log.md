@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 86, 2026-12-03)
-**Read so far: 1,530 new threads** across make-up scrapes 1–7 and rounds 9–86 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 87, 2026-12-03)
+**Read so far: 1,548 new threads** across make-up scrapes 1–7 and rounds 9–87 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 432. The next round goes to forum 5 from page 433 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 436. The next round goes to forum 5 from page 437 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3899,3 +3899,43 @@ Source: forum 5 sorted by views, pages 429–432. Vehicle-specific Sprinter deta
 - **#99592 "Bedding"** (2021): sheets sewn into a sleeve over a topper, plus a duvet, roll up for travel.
   - **For this build:** handy for the crosswise bed and the upstairs bed.
 - **#103175 "RVs with elevated rear beds"** (2021): few factory vans have a raised rear bed; most owners build their own.
+
+## Round 87 (2026-12-02, 11:10 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 433–436. Vehicle-specific Sprinter details are marked.
+
+**Bed and cabinets**
+- **#87204 "Cheap tube-frame platform bed"** (2020): a metal bed frame works only while parked; strap it to the walls, and IMMI bunk restraints exist for sleeping while moving. Sleeping in a moving van is discouraged.
+  - **For this build:** nobody should ride in either bed while driving; the slide-and-flip bed is already bolted to the 80/20.
+- **#66853 "Counter-to-window gap"** (2018): run the counter into the window recess for depth (Graphite Dave did 3½″ on a Transit), or leave the gap with a 1″ backsplash; T-vent windows need that gap for airflow.
+
+**Electrical**
+- **#137534 "Shore charger only, no inverter"** (2025): above ~75 A an inverter-charger costs about the same as a charger alone; a 20 A charger barely helps a big bank or a DC air conditioner.
+- **#114260 "Shutting off a DC-DC charger in the cold"** (2022): a manual breaker is easy to forget; a battery monitor's temperature relay (Victron BMV-712 with probe) can cut charging automatically. A breaker on the DC-DC input lets you switch it off.
+  - **For this build:** check whether your battery has its own low-temperature charge cutoff; if not, plan on the relay.
+- **#95189 "Shore breaker or AC main panel"** (2021): a double-pole shore breaker protects against a reversed neutral; ground the inverter chassis to a body ground point.
+- **#85171 "Small 100 Ah system, no inverter"** (2020): match fuse and wire to each load's instructions (a fridge asking for a 10 A fuse and 12 AWG); a pure sine inverter if one is added later.
+- **#117216 "Ground bolts under the driver seat"** (Sprinter, 2023): the builder guide says not to use safety-system grounds; a second post hides under components.
+  - **On the Transit:** follow the Ford BEMM for approved ground studs; don't share an airbag or seat-belt ground.
+- **#76769 "Charge relay and solar"** (2019): put a fuse as close as possible to each current source (aux battery, controller output).
+- **#112627 "Why the solar negative isn't grounded"** (2022): many cheap PWM controllers switch on the negative side, so panel negative mustn't be tied to battery negative; check whether yours is common-negative.
+  - **For this build:** check the solar controller manual for whether it is common-negative before tying any negatives together.
+- **#68889 "Clean electrical wiring"** (2018): flexible ENT conduit with a pull string left inside, extra runs beyond what you need, and clear heat-shrink labels on any wire whose ends you can't both see.
+  - **For this build:** matches v126's labels.
+
+**Heat and insulation**
+- **#137111 "Espar AS3 D2L undervoltage error"** (2024): fan-only worked but heat wouldn't start; switching to 10 AWG fixed it. The glow pin pulls 11 A+ at start and these heaters are sensitive to voltage drop.
+  - **For this build:** matches v138's start-up current note.
+- **#102172 "Heated floor as cabin heat"** (2021–22): warms feet, not the van; a forced-air heater is still needed. Espar diesel and gasoline units share most parts.
+- **#114809 "Quick cab floor and firewall insulation"** (2022): mats over the cab floor and firewall, soft foam behind door panels, and batting behind the step-well covers (not on the bottom). A good window cover set helps most.
+  - **On the Transit:** the cab-curtain note in v122 already covers the divider.
+- **#70687 "Preparing sheet metal for adhesive"** (Sprinter, 2018): wipe with isopropyl, warm the sound-deadening mat before applying, 25% coverage is enough; leave the waxy rust-proofing in the lower rockers alone.
+  - **On the Transit:** Ford also uses cavity wax low in the body; same advice.
+- **#60568 "Thermal window for the cargo door"** (Sprinter, 2018): custom dual-pane RV windows need a flat wall, and the body curves.
+
+**Water, fan and floor**
+- **#53686 "Sink draining slowly"** (2017): 3/4″ tubing over 8′ with little drop air-locks; upsize, shorten, keep a steady slope, and vent near the sink.
+  - **For this build:** the drain runs to a jug; keep it short and falling.
+- **#143969 "MaxxFan wind noise"** (2025): mounted near the front edge, highway wind hits the cover's gap; a spoiler or fairing helps.
+  - **For this build:** the fan sits in the CCV cap; check its position against the windshield airflow.
+- **#47548 "Sealing holes in the floor"** (Sprinter, 2016): factory floor holes are sealed with gray foam and undercoat; seal any bolt holes for L-track.
+  - **For this build:** see v139's floor-drilling note.
