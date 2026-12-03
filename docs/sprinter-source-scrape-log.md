@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 85, 2026-12-03)
-**Read so far: 1,512 new threads** across make-up scrapes 1–7 and rounds 9–85 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 86, 2026-12-03)
+**Read so far: 1,530 new threads** across make-up scrapes 1–7 and rounds 9–86 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 428. The next round goes to forum 5 from page 429 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 432. The next round goes to forum 5 from page 433 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -3864,3 +3864,38 @@ Source: forum 5 sorted by views, pages 425–428. Vehicle-specific Sprinter deta
 - **#74816 "Would this foam work?"** (2019): polyethylene foam is acceptable insulation; polyiso is best per inch.
 - **#49125 "Insulation and sound-deadening order"** (2016): skin, a little deadener, Thinsulate, then Reflectix only over the inner panel openings.
 - **#84753 "Galley opinions"** (2020): ready-made aluminum galleys or 80/20 design services.
+
+## Round 86 (2026-12-02, 10:20 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 429–432. Vehicle-specific Sprinter details are marked.
+
+**Fridge**
+- **#105729 "Fridge wiring question"** (2021): a 12 V fridge that only ran when the battery was full, but ran fine on the inverter: voltage drop on the 12 V run; measure at the fridge with the compressor running; going from 12 to 8 AWG and a shorter run raised it from 11 to 13 V.
+  - **For this build:** see the new backlog item.
+- **#113246 "Fridge clearance requirements"** (2022): makers ask for about 3″ behind for convection when the compressor is off; with less, add a fan or ducting; one owner cut clearance to 1″ and added a 200 mm exhaust fan.
+  - **For this build:** matches v71's bay fan with your ⅞″ gap.
+
+**Heat**
+- **#107496 "Espar M2 (D4L) white smoke at start-up"** (2022): fuel smoke for two minutes at start; two kerosene runs cleared it; check and replace the glow-pin screen and clean its vent.
+
+**Electrical**
+- **#92260 "Light switch blowing the fuse"** (2020): the switch goes only in the positive wire, between the fuse block and the first light; wiring it across positive and negative is a short.
+- **#114847 "Magnum inverter with a small constant draw"** (2022): about 0.3 A when "off" came from search mode or a connected remote; check the manual's standby draw.
+  - **For this build:** v133 says to leave the inverter off when not needed.
+- **#77002 "Order of connecting the solar controller"** (2019): connect the battery first so the controller detects 12 V, then the panels; heat is the concern if it's left without a battery.
+  - **For this build:** matches v118's service order.
+- **#104627 "AC distribution panel"** (2021): Blue Sea says its AC breakers are single-direction; don't back-feed through a branch breaker.
+- **#91995 "Lithium battery setup"** (2020): parallel batteries with separate BMSs share current unevenly; plan on 70–80% of the combined rating.
+- **#64045 "Additional DC panel"** (2018): tap a house panel at the aux relay with a 70 A fuse; a battery selector switch picks the source.
+- **#125927 "Resistive tank sensor stuck"** (2023): set a custom resistance range in the monitor; sensors gum up.
+- **#95791 "300 W pure sine inverter"** (2021): follow the maker's grounding instructions so its protection works.
+
+**Water, floor and roof**
+- **#145098 "Routing fresh water"** (2026): a channel between two floor sections, covered by an aluminum strip, keeps PEX inside the warm envelope.
+- **#119605 "Two water tanks"** (2023): drill a 1/8″ pilot through the floor first, then enlarge once it lands right; a heater turret plate as a single sealed pass-through.
+  - **For this build:** supports the floor-drilling backlog item.
+- **#64847 "Insulating a floor"** (2018): put rigid spacers wherever bolts or point loads go so foam doesn't crush; many find floor insulation matters less than walls and roof.
+- **#101922 "Floor build"** (2021): road salt is the bigger rust risk than floor moisture; seal every underside hole.
+- **#90843 "Fantastic Fan leaking after 3 years"** (2020): reseal the flange with Dicor lap sealant, not silicone, which stops later sealants bonding.
+- **#99592 "Bedding"** (2021): sheets sewn into a sleeve over a topper, plus a duvet, roll up for travel.
+  - **For this build:** handy for the crosswise bed and the upstairs bed.
+- **#103175 "RVs with elevated rear beds"** (2021): few factory vans have a raised rear bed; most owners build their own.
