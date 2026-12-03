@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 101, 2026-12-03)
-**Read so far: 1,800 new threads** across make-up scrapes 1–7 and rounds 9–101 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 102, 2026-12-03)
+**Read so far: 1,818 new threads** across make-up scrapes 1–7 and rounds 9–102 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 492. The next round goes to forum 5 from page 493 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 496. The next round goes to forum 5 from page 497 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4482,3 +4482,43 @@ Source: forum 5 sorted by views, pages 489–492. Vehicle-specific Sprinter deta
   - **For this build:** no flares; but check any panel or cover on the slider clears its track (v102).
 - **#104936 "Insulated front door covers"** (2021): XPLR covers recommended.
   - **For this build:** matches v78.
+
+## Round 102 (2026-12-03, 11:05 AM PT): 18 threads
+Source: forum 5 sorted by views, pages 493–496. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#144854 "Quick disconnects for house wires"** (2025): for 120 V use NEMA plugs and listed parts in an enclosure, never automotive connectors; for 12 V, Wago 221s or sealed multi-pin connectors with strain relief.
+- **#102929 "Victron Orion questions"** (2021): the non-isolated Orion needs only a positive input; the isolated one needs its own input negative.
+  - **For this build:** check the Orion XS manual for its negative wiring (it's non-isolated).
+- **#113570 "Battery tender on the starter battery"** (2022): a tender wouldn't charge until the house battery switch was off; a Noco tender powered from the house side keeps the starter topped up.
+  - **For this build:** another option for v143.
+- **#127539 "Coach battery draining while driving"** (Sprinter RV, 2023): a full lithium can sit above the alternator's running voltage, so current flows the wrong way through a simple isolator; a clamp meter finds it.
+  - **For this build:** your DC-DC prevents back-flow; supports the clamp-meter backlog item.
+- **#125761 "Several solar inputs on one controller"** (2023): strings of different voltage on one controller input drag each other down; each string needs matching voltage or its own controller.
+  - **For this build:** if you add a portable panel later, give it its own controller (v118).
+- **#53469 "Adding shore charging"** (2017): a converter charger can sit in parallel with solar; fuse or breaker the shore feed to the outlet.
+- **#90057 "Explaining a used system"** (2020): every component needs its own fuse and isolation; a thin wire on the controller may be a temperature or voltage-sense lead.
+
+**Heat and propane**
+- **#135961 "Heater fuel use"** (2024): about 7 oz/hour on a 0 °F night, roughly a gallon in 10 hours.
+  - **For this build:** size the Hcalory's tank for your coldest nights.
+- **#105156 "Carrying propane safely"** (2021): a gas-tight locker with low and high vents to outside, per NFPA 1192/1194.
+  - **For this build:** relevant to your pending propane decision.
+
+**Fridge, fans and water**
+- **#126450 "Fridge install"** (2023): give the fridge its maker's floor gap and a top vent; side-only vents perform badly.
+  - **For this build:** matches v71's bay fan.
+- **#69542 "Can you feel the MaxxAir?"** (2018): with no open window it barely moves air; a small clip-on 12 V fan helps on hot nights.
+  - **For this build:** matches v147.
+- **#74631 "Low shower pressure"** (2019): check valves and clogged low-flow heads.
+
+**Cabinets, floor and slider**
+- **#120053 "Remounting overhead cabinets"** (2023): bolts into rivnuts with fender washers and low-strength threadlocker; aluminum angle spanning the ribs.
+  - **For this build:** supports the wall-load backlog item.
+- **#105048 "Floor transition at the cab"** (2021–22): a raised floor leaves a step at the cab; Thinsulate or minicell under the cab mat reduces it; aluminum angle with rounded corners on the edge.
+  - **For this build:** new backlog item (a toe-stubbing edge for your son).
+- **#104074 "Finishing inside the slider door"** (2021): use the factory panel as a template; build the door panel before cabinets block access.
+- **#138434 "L-track in the sliding door opening"** (2025): bed it in urethane (not butyl) with wet-set fasteners.
+- **#139632 "Solar panel broke at its bolts"** (2025): an overhanging front edge caught the wind and fatigue-cracked the frame; add a fairing and more attachment points.
+  - **For this build:** matches v123; keep the panel back from the cap's nose.
+- **#141102 "Stainless shower build"** (2025): a cut-down syrup pan as a shower base.
