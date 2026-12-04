@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 123, 2026-12-04)
-**Read so far: 2,196 new threads** across make-up scrapes 1–7 and rounds 9–123 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 124, 2026-12-04)
+**Read so far: 2,214 new threads** across make-up scrapes 1–7 and rounds 9–124 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 580. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 584. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5180,3 +5180,29 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#116629 "Diesel heater tank"** (gas Sprinter, 2023): a diesel-rated plastic tank is fine away from the exhaust; the cap needs a vent hole or the tank collapses.
 - **#141434 "Tidy electrical installs"** (2025): tidy installs often skip the maker's spacing; leave airflow and service room.
 - **#114943 "Slider latch bending"** (T1N, 2022–25): Sprinter-specific door mechanism.
+
+## Round 124 (2026-12-04, pages 581–584, 18 threads)
+- **#93907 "Reusing the factory floor"** (Sprinter passenger, 2021): the composite floor is worth reusing; the passenger van's plastic floor less so.
+  - **For the Transit:** check what's under your passenger Transit's floor covering before deciding.
+- **#137186 "Small solar with a power station"** (Sprinter passenger daily driver, 2025): battery capacity beats solar for weekend use; power stations give only ~10 A of 12 V and lose a lot on inverter standby.
+- **#148823 "Heat-shrink label printers"** (2026): Brady and Epson LW-PX700 print on heat-shrink up to 9/16″.
+  - **For this build:** matches v126 (labels).
+- **#139431 "80/20 plans"** (2025): no generic plans; inspiration from forum builds.
+- **#130995 "Routing wires through pillars"** (2024 Sprinter, 2024): a fiberglass rod, borescope and fish tape find paths through pillars without drilling.
+  - **For this build:** matches v129.
+- **#75646 "Parallel batteries with unequal cables"** (2019): balance cable resistance, or rotate batteries yearly.
+- **#127206 "Under-bed door"** (2023): hinge at the top so gravity closes it, with magnetic catches.
+- **#74429 "Bottom-up window shades"** (passenger Sprinter, 2019): top-down/bottom-up pleated shades exist but cost a lot.
+- **#138275 "Solar wire in loom"** (2025): real PV wire is UV-rated, so loom is optional; UV-stable paint over glands.
+- **#136783 "Starter battery low after two weeks"** (2024 Sprinter crew): look for parasitic draws (a security camera), or set the Orion to stop at 12.2 V.
+  - **For this build:** matches v143.
+- **#147036 "Adding an opening to a poly tank"** (2026): polyethylene can't be glued; spin-weld fittings or a bolted deck plate with O-rings.
+- **#78816 "Evaluating a conversion's insulation"** (2019): Thinsulate and closed-cell foam don't hold water; let the walls breathe rather than seal them tight.
+  - **For this build:** matches v172.
+- **#130746 "Cab curtain for a T1N"** (2024): a short header with a blackout curtain on a rod and twist-lock fasteners.
+  - **For this build:** matches v122.
+- **#144206 "House2Start blinking red/blue"** (2025): needs a solid ground and a real battery feed, not an inverter's 4 A trickle output; Wago connectors caused trouble.
+- **#102145 "Removing a raised passenger floor"** (Sprinter passenger, 2021): the factory subfloor is durable; keep it and patch seat holes.
+- **#106417 "Fold-down seat on factory mounts"** (2022): mounts vary by year.
+- **#91723 "LiFePO4 under the hood"** (2020): under-hood temperatures reach 200 °F idling; not suitable for LiFePO4.
+- **#108500 "Budget fridge"** (2022): Alpicool fridges get reasonable reports.
