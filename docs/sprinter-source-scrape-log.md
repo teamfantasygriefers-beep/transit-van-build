@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 133, 2026-12-04)
-**Read so far: 2,376 new threads** across make-up scrapes 1–7 and rounds 9–133 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 134, 2026-12-04)
+**Read so far: 2,394 new threads** across make-up scrapes 1–7 and rounds 9–134 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 620. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 624. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5431,3 +5431,24 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#141612 "Water tank size"** (2025): 100–144 L reported.
 - **#125090 "Cerbo GX as a tank display"** (2023): it stays on the chosen page.
 - **#119739 "Mattress for a drop-down bed"** (2023): no replies.
+
+## Round 134 (2026-12-04, pages 621–624, 18 threads)
+- **#128458 "Choosing a Victron inverter/charger"** (2021 Sprinter, family, 2024): the 120 V MultiPlus suits a van; pick charger output above any big DC load.
+- **#93262 "3M 5200 for a fan"** (2020): permanent marine adhesive; hard to remove later.
+- **#132055 "Wire in the channels above the ribs"** (2024): fine with edge protection; a dab of Sika stops rattles.
+- **#133587 "Cheap shunt without a holder"** (2024): mount it in a lidded plastic junction box; avoid unlisted cheap shunts for hundreds of amps.
+- **#135094 "Cable through a roof-rail hole"** (NCV3, 2024): Sprinter-specific; the factory rail holes were an easy, clear path with a grommet and 5200.
+  - **For this build:** roof entries go through the CCV cap or its existing pass-through.
+- **#132634 "Fastmount panel clips"** (2024): low-profile clips rated 11 lb per pair for removable wall panels.
+- **#86304 "Insulating inside water lines"** (2020): insulating lines inside cuts them off from cabin heat; route them in heated space instead.
+- **#117475 "Factory felt under the floor"** (T1N, 2023): leave it; XPS burns with toxic smoke.
+- **#129448 "Glue for G-Floor"** (2024): 3M spray fails in heat; use a vinyl flooring adhesive.
+- **#149096 "Inverter drawing 150 A with nothing plugged in"** (2026): an AC breaker left on fed an electric water-heater element; switch AC breakers on one at a time to find it.
+- **#130293 "Heater near minicell"** (2024): only the exhaust port gets very hot; keep foam back several inches.
+- **#135828 "Extending a platform bed"** (2024): Overland Sprinters panels.
+- **#89990 "Seat bolts too short"** (2020): call the seat-base maker rather than adding coupling nuts.
+- **#143510 "Isolator or DC-DC"** (2025): a DC-DC gives the right charge profile and makes up for cable drop.
+- **#102987 "Filling tank and water heater"** (2021): fill and bleed the heater side fully.
+- **#130854 "Drying wet ski gear"** (2024): moving air dries gear faster than a small 12 V heater, which would use about 240 Ah a day at 150 W; a fan into a closet vented by the roof fan.
+- **#108244 "Bench over the plywood floor"** (2022): bolt through steel plates under the van; the ply may crush in a crash.
+- **#132592 "Solar cable entry in a Roadtrek"** (2024): route behind the panel cabinets.
