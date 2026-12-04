@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 129, 2026-12-04)
-**Read so far: 2,304 new threads** across make-up scrapes 1–7 and rounds 9–129 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 130, 2026-12-04)
+**Read so far: 2,322 new threads** across make-up scrapes 1–7 and rounds 9–130 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 604. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 608. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5333,3 +5333,30 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#139031 "Hydronic floor heat layout"** (2025): a thermostatic valve on the floor loop keeps the floor from getting too hot.
 - **#125277 "80/20 at the rear tail-light columns"** (2023): keep frames square and cantilever the ply top to the odd shape.
 - **#113664 "Inverter feeding the shore outlets"** (2022): an inverter/charger with transfer switch, or a plug-swap pigtail.
+
+## Round 130 (2026-12-04, pages 605–608, 18 threads)
+- **#131699 "Solar not charging new batteries"** (2024): new lithium needs new charge settings; check the controller supports the bank voltage.
+- **#126000 "80/20 against the curved wall"** (2023): Orton (Transit) kept 15-series frames square instead of following the curve.
+  - **For the Transit:** matches the build's square frames with standoffs (v65, v103).
+- **#87389 "Inverter overload with no load"** (2020): voltage sag from thin cable or poor connections makes inverters report overload.
+- **#87703 "Seam sealer between inner and outer panels"** (2020): leave it in; sound deadening there adds little.
+- **#132549 "Hit a rib drilling for a PlusNut"** (2024): check the body builder's guide for ribs and no-drill zones first.
+  - **For this build:** matches v139.
+- **#116306 "Insulating above the rear doors"** (T1N, 2023): the third brake light gives little access and risks leaks.
+- **#121304 "Slider door added weight"** (Sprinter BEG, 2023): Mercedes lists a limit for weight added to the slider (in kg).
+  - **For the Transit:** check Ford's BEMM before adding anything heavy to the slider.
+- **#97440 "Compressing a foam mattress"** (2021): foam won't go back in its packaging; self-inflating pads roll up.
+- **#133349 "Shunt reads negative while driving"** (2024): a chassis ground on the battery side of the shunt let current bypass it; move it to the load side.
+  - **For this build:** matches v110/v162.
+- **#69394 "Reinforcing factory panels for fixtures"** (passenger Sprinter, 2018): bond ⅛–¼″ ply behind the panel around switches and outlets with 3M 90.
+- **#130244 "Clips for the square holes in the body"** (2024): McMaster sells push-in clips with zip-tie mounts.
+- **#85345 "Protecting the floor from water"** (2020): don't seal the floor to the body; bond a vinyl sheet around the floor edges turned up the wall a little so runoff can't get under, but air still circulates.
+  - **For this build:** matches v172.
+- **#131030 "Slider step"** (2024): Thule 12 V slide-out step with a brush strip; or running boards.
+- **#106230 "Fastening around rear door windows"** (2022): screws into the window-surround border avoid the lock wiring.
+- **#108181 "Lithium combiner with AGM"** (2022): fuse both ends of a Cyrix combiner.
+- **#125778 "Battery over winter"** (2023): lithium doesn't self-discharge; disconnected, it can stay in the cold.
+  - **For this build:** matches v121.
+- **#138215 "Fuel warmers"** (2025): anti-gel is simpler than electric heaters.
+  - **For this build:** matches v135.
+- **#80534 "Door latch squeak"** (2019): a turned copper sleeve over the striker stops it.
