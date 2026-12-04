@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 121, 2026-12-04)
-**Read so far: 2,160 new threads** across make-up scrapes 1–7 and rounds 9–121 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 122, 2026-12-04)
+**Read so far: 2,178 new threads** across make-up scrapes 1–7 and rounds 9–122 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 572. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 576. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5129,3 +5129,29 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
   - **For this build:** matches v151.
 - **#130439 "Two alternators into one bank"** (2024): any number of chargers is fine if each is set for the battery; don't tie straight into the van alternator without a DC-DC.
 - **#86642 "Laundry tub as a sink"** (2020): a small stainless bowl is better in a van.
+
+## Round 122 (2026-12-04, pages 573–576, 18 threads)
+- **#143468 "Replacement ASME tank: Manchester or Flame King"** (Winnebago ERA, 2025): a Flame King 16 gal ASME tank costs about a third of the Manchester; ask a propane dealer about quality.
+- **#113242 "Light L-track hooks"** (2022): plastic L-track hooks for bags and pouches.
+- **#104038 "Panel bed rattle"** (2021): neoprene or EPDM strip, rubber grip pads or doormat strips on the rails stop rattles.
+  - **For this build:** matches v117 (foam tape on rails and stops).
+- **#145861 "UV filter: whole system or drinking tap"** (2026): a whole-system UV/filter cut flow badly; a separate drinking tap keeps pressure elsewhere.
+- **#134462 "Alternator charging shows negative"** (T1N, 2024): turned out to be a known BMS app bug; a real shunt settles it.
+  - **For this build:** matches v110.
+- **#146640 "Havelock wool adds polyester"** (2026): Havelock's van batts are now 10% polyester binder; Thinsulate as the alternative.
+- **#107326 "Condensation on an inside water tank"** (2022): owners don't see it in practice.
+- **#140472 "Battery faults when the inverter is connected"** (2025): a big inverter's capacitors draw hundreds of amps at first connection and trip the BMS; precharge through a resistor or a 100 W bulb for a few seconds, or power the inverter/charger from shore first.
+  - **For this build:** extends v133 (switching order).
+- **#114922 "Diagram check"** (2022): Class T for the inverter, MRBF on each battery post, no ANL on big circuits; fuses sized to the wire with headroom over motor start current (fridge 10 A, pump 15 A).
+- **#65397 "Pull-out bed slats"** (2018): ¾″ ply is much stiffer than ½″ for a 30″ span.
+- **#99594 "Cabinet and fridge locks"** (2021): marine slam latches retrofit onto most cabinets.
+  - **For this build:** matches v66.
+- **#105033 "Running wire past body bulkheads"** (2021): small grommeted holes in the vertical body stiffeners are fine; or route behind cabinets where wires stay reachable.
+- **#111026 "Stainless bolts in aluminum roof track"** (2022): Loctite 243 or 8023 marine anti-seize with stainless in aluminum; Tef-Gel; VHB tape under the track as a seal.
+  - **For this build:** built into v174.
+- **#111366 "Diesel heater fuel line quality"** (2022): the rubber joiners on a no-name heater's fuel line rotted in six months and let air in; the nylon line was fine. Use fuel-rated hose for the joins.
+  - **For this build:** check the Hcalory's fuel-line joiners each season.
+- **#71700 "Diesel leak at an aftermarket sending unit"** (2017 Sprinter, 2018): use fuel-tank sealant and check the factory unit's seal.
+- **#125711 "Pump and tee placement"** (2023): every tap must be on the pump's outlet side; flexible connections and a loop reduce pump noise.
+- **#82766 "Heater run hours"** (2020): Espar's EDiTH software reads total hours.
+- **#86219 "Rotary roof vents"** (2020): passive turbine or Flettner vents for parked ventilation; check rain and bug proofing.
