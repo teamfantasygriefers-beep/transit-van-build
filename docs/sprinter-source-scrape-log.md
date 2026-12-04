@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 118, 2026-12-04)
-**Read so far: 2,106 new threads** across make-up scrapes 1–7 and rounds 9–118 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 119, 2026-12-04)
+**Read so far: 2,124 new threads** across make-up scrapes 1–7 and rounds 9–119 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 560. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 564. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5046,3 +5046,30 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#64884 "Space around a 12 V cooler"** (2018): only the vent areas need open air (intake and outlet); the rest can be boxed in.
   - **For this build:** matches the rear-bay fan (v71).
 - **#141453 "Under-van battery box"** (Sprinter, 2025): costly boxes in the spare-wheel well make connections hard to inspect.
+
+## Round 119 (2026-12-04, pages 561–564, 18 threads)
+- **#92066 "Propane installer"** (BC, 2020): for motorhome insurance status in BC, the whole propane install must be certified by an approved gas inspector.
+  - **For this build:** check your insurer's rules before any fixed propane install (part of the waiting propane decision).
+- **#124799 "Trim for wall and ceiling gaps"** (2023): Outwater Plastics for trim profiles; flexible trim or upholstered backer rod for uneven edges.
+- **#133331 "Wire size for a 130 L fridge"** (2024): 18 ft of 10 AWG is good to about 20 A at 3% drop (Blue Sea Circuit Wizard).
+  - **For this build:** matches v83/v126.
+- **#141557 "Seat bolts after raising the floor"** (2025): use metal crush sleeves or laser-cut aluminum spacer stacks, and replace foam with dense ply around each bolt so nothing compresses.
+  - **For this build:** matches v65 (hard pads, wood blocks under through-bolts).
+- **#100728 "How many LEDs in parallel"** (2021): no limit beyond wire and fuse; twelve 1.2 W lights draw 1.2 A.
+- **#115148 "1 lb grill on a low-pressure system"** (2022): a grill's own regulator may starve on an 11″ WC supply.
+- **#124724 "Roof weight"** (Sprinter, 2023): roof crossbeams only carry the skin, snow and a vent; heavy loads go to the roof-rail region.
+  - **For this build:** the CCV cap carries the panel and fan; ask CCV (v158).
+- **#143894 "Heater under a passenger-van seat base"** (Sprinter passenger, 2025): passenger seat bases leave less room; a 2 kW heater fits at an angle.
+  - **For the Transit:** not needed (heater runs outside), but note the passenger Transit's seat bases differ from cargo vans if one is ever fitted.
+- **#108940 "Ceiling boards cupping"** (2022): dry, straight boards sealed both sides are fine; ~70 lb of wood on the ceiling is a lot of weight up high.
+- **#111494 "Coax near power wiring"** (2022): snap-on ferrites for radio-frequency noise.
+- **#120377 "Bed over wheel-well cabinets"** (2023): 80/20 framing, not ply alone, carries the bed.
+- **#72317 "Tapping cabin light wiring"** (2013 Sprinter): Sprinter-specific wiring diagrams.
+- **#146072 "Planning under-bed cabinets"** (2026): build a cardboard or cheap-ply mock-up and use it on a trip before cutting good material.
+- **#135071 "Starter battery low from an electric door"** (VS30, 2024): a small DC-DC (Orion-Tr 18 A, Xantrex Echo-Charge) or an inverter/charger's trickle output keeps the chassis battery up.
+  - **For this build:** matches v143.
+- **#99440 "Body panel adhesive"** (2021): the flexible seam sealer between outer and inner panels often lets go; it's normal.
+- **#120338 "Stovetops"** (2023): see one in person; one model's glass-lid hinges were broken on show units.
+- **#69600 "Pop tops on high roofs"** (2018): CCV fits pop tops to low and high roof vans; insulation is the trade-off.
+- **#64732 "Adding a back seat for a baby"** (2018): shops are reluctant for liability reasons.
+  - **For this build:** the factory Transit bench is the right place for your son's car seat (v76).
