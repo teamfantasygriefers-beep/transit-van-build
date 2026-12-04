@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 116, 2026-12-04)
-**Read so far: 2,070 new threads** across make-up scrapes 1–7 and rounds 9–116 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 117, 2026-12-04)
+**Read so far: 2,088 new threads** across make-up scrapes 1–7 and rounds 9–117 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 552. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 556. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4993,3 +4993,29 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#108947 "Water fill fittings"** (2022): McMaster and US Plastics for awkward sizes; flex couplings for tight bends.
 - **#58479 "Relay vs alternator size"** (2012 Sprinter, 2017): a voltage-sensing relay doesn't depend on alternator size. Sprinter-specific option codes.
 - **#88194 "Bench seat to bed"** (2020): Travois benches fold into beds; aftermarket benches are rarely crash-tested.
+
+## Round 117 (2026-12-04, pages 553–556, 18 threads)
+- **#147579 "Ventilation with LFP batteries"** (2026): after a shed battery fire video, owners agree on ventilation for any chemistry, a good BMS and gas detectors; one notes CO alarms also react to hydrogen, and an overcharged flooded battery set one off in a closed van in the sun.
+  - **For this build:** the electrical bay is vented (v85) and has CO alarms nearby (v77); LiFePO4 doesn't gas in normal use.
+- **#56757 "Sink over the battery"** (2017): fine with a plastic drip baffle; never a metal shield that could drop onto terminals.
+- **#69548 "Covering passenger-van windows"** (2018): curtains plus magnetic covers; heat loss handled by the heater.
+  - **For this build:** matches v74 (your van is a passenger Transit with all its windows).
+- **#94703 "Missing inverter ground"** (2021): cheap outlet testers mislead on inverters; a 1,500 W cooktop on a 2,000 W inverter faulted from voltage sag or surge.
+- **#133788 "Insulation with a FLIR camera"** (2024): insulated walls kept a dark van ~10 °C cooler inside; absorption fridges on AC are very inefficient.
+- **#98601 "Duplex wire at the fuse block"** (2021): strip a few inches of outer sheath and split red/black to fuse and negative bus; label both ends.
+- **#136568 "DC-DC instead of a battery separator"** (Sprinter, 2024): LFP needs a DC-DC; fuse near the chassis battery and on the output; one Sterling 60 A nearly failed catastrophically; the Victron Orion XS 50 A is well liked.
+  - **For this build:** matches v73.
+- **#77470 "LEDs flicker with the water pump"** (2019): pump brush noise on a shared feed; a capacitor (1,000 µF plus a small one in parallel) at the dimmer fixed it, as did moving the pump to its own feed.
+- **#92466 "Pump runs but sucks air"** (Shurflo 2088, 2020): a slightly loose inlet nut or filter bowl lets air in; tighten every suction-side joint.
+- **#100559 "Insulating the floor"** (2021): minicell under the floor; rugs on top.
+- **#129042 "Transit seats in a Sprinter"** (2024): 31″ and 36″ rear Transit seats fit; on the 1+2+1 version the belts mount outside the seat and stick into the aisle.
+  - **For the Transit:** your van has the factory bench; the 31″ seat note (#104649) already covers clearance.
+- **#98102 "Bolt latch on the rear doors"** (2021): fix the factory locks instead; a cane bolt isn't secure.
+- **#106530 "Rear bench location"** (2022): bench and mounts must take 10–20 g × (seat + occupants); only crash-tested setups are certain.
+  - **For this build:** the factory Transit bench stays (v76).
+- **#72263 "Parallel bank wiring"** (2019): take charge and load from diagonally opposite corners or a common bus with equal cables.
+- **#95545 "LED control panels"** (2021): wireless switch panels save wiring.
+- **#139869 "Solar battery went flat"** (Renogy 40 A, 2025): charging power stations at sunset flattened the bank; it recovered when the sun came up; read the controller's error codes.
+- **#68062 "Panel bolts"** (2018): 80/20 flanged button heads or McMaster bolts through black grommets so panel holes don't wear.
+- **#94305 "Heater exhaust bends"** (2021–22): limit total bends (~270°), slope downhill, silencer near the outlet.
+  - **For this build:** matches v132.
