@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 132, 2026-12-04)
-**Read so far: 2,358 new threads** across make-up scrapes 1–7 and rounds 9–132 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 133, 2026-12-04)
+**Read so far: 2,376 new threads** across make-up scrapes 1–7 and rounds 9–133 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 616. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 620. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5408,3 +5408,26 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#135314 "DIYvan fan adapter"** (2024): adapter offsets are measured from the van centreline.
 - **#138740 "Coolant-fed water heater"** (2025): extra coolant volume under a gallon is fine for the stock overflow tank.
 - **#91054 "Hot shower in winter"** (2020): circulate the heater back into the tank to warm it first.
+
+## Round 133 (2026-12-04, pages 617–620, 18 threads)
+- **#141890 "MultiPlus not charging on shore power"** (2021 Sprinter RV, 2025): a swollen AGM and unclear wiring; get a qualified tech.
+- **#136428 "Diesel heater exhaust at the rear"** (2024): through the rear floor is easy; slush built up over the pipe and froze overnight.
+  - **For this build:** matches v132 (outlet clear of snow).
+- **#95128 "Red/white dimmable LED lights"** (2021): Hella marine lamps offer red and white modes.
+  - **For this build:** matches the night-check light idea (v70).
+- **#145374 "Scanstrut Ventura exterior sockets"** (2026): check 120 V sockets carry a UL/ETL listing.
+- **#112495 "Propane water column at altitude"** (2022): no adjustment needed in practice to ~4,500 ft.
+- **#130984 "Engel fridge noise"** (2024): a rubber pad under the fridge and not stressing the case reduce hum.
+  - **For this build:** the BF65 sits on the bay floor; a rubber mat helps.
+- **#143913 "Push-button cabinet latches"** (2025): round Southco-style push latches.
+- **#116307 "Missing fuses in a published diagram"** (2023): a fuse on each battery, a Class T for the inverter, and each charger fused individually.
+- **#86405 "LEDs flash when off; fan errors"** (2020): electronic dimmers leak a little current so LEDs blink; low voltage under load trips the fan.
+- **#104014 "Heater fan surging"** (2021): the blower motor's brushes are wearing; replace before it fails (one failed at ~4,000 h).
+- **#147459 "Espar service"** (2026): run the heater on high ~15 minutes once a month in the off season to keep the pump and blower bearings free; a stuck pump can be freed with a few taps.
+- **#93578 "Ceiling planks"** (2020): buy 30% extra; much big-box stock is warped.
+- **#116702 "Framed blinds for passenger windows"** (2023): Dometic roller blinds for framed or unframed windows.
+- **#123050 "Moving a bed up"** (2023): risers on existing supports rather than new wall fixings.
+- **#102312 "Small vent in the rear doors"** (2021): a low-profile pop-up vent moves air.
+- **#141612 "Water tank size"** (2025): 100–144 L reported.
+- **#125090 "Cerbo GX as a tank display"** (2023): it stays on the chosen page.
+- **#119739 "Mattress for a drop-down bed"** (2023): no replies.
