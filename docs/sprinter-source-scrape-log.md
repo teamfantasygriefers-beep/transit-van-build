@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 124, 2026-12-04)
-**Read so far: 2,214 new threads** across make-up scrapes 1–7 and rounds 9–124 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 125, 2026-12-04)
+**Read so far: 2,232 new threads** across make-up scrapes 1–7 and rounds 9–125 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 584. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 588. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5206,3 +5206,28 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#106417 "Fold-down seat on factory mounts"** (2022): mounts vary by year.
 - **#91723 "LiFePO4 under the hood"** (2020): under-hood temperatures reach 200 °F idling; not suitable for LiFePO4.
 - **#108500 "Budget fridge"** (2022): Alpicool fridges get reasonable reports.
+
+## Round 125 (2026-12-04, pages 585–588, 18 threads)
+- **#101755 "Spacers under the OEM floor"** (2020 Sprinter, 2021): with minicell under the floor, remove the factory wood spacers and Velcro (DIYvan).
+- **#126775 "Galley fridge reachable from outside"** (2023): left-hinged upright fridges open from inside and through the slider.
+- **#138579 "Insulated window cover brands"** (2025): Living in a Bubble vs XPLR (no replies).
+- **#106525 "Diesel heater E-08 code"** (2022): a split rubber fuel joiner with no clamp starved the pump overnight at 6 °F; two proper clamps on every joint, spare parts carried.
+  - **For this build:** backs the heater fuel-line item.
+- **#123450 "Minivan seats for teens"** (2023): fabricated brackets for Sienna seats; little commercial support.
+- **#96933 "Gravity fill for an under-van tank"** (2021): fill in the door post or inside the slider.
+- **#148901 "Starter battery isolation for storage"** (2025 VS30): map every chassis-battery feed; a DC-DC input tied to the starter battery can bypass a disconnect; or just lift the negative lead.
+  - **For the Transit:** check CCP2 and the DC-DC input before relying on any isolation.
+- **#146990 "Thinsulate HT1000C"** (2026): 2¼″, R-7.5 in one layer; needs furring on roof ribs.
+- **#85095 "Chassis battery drained by the stereo"** (2020): a hidden switch fed the stereo from the starter battery.
+- **#148984 "Fix an old Espar or buy cheap"** (2026): burn out a coked burner; check the intake silencer, whose paper insides can disintegrate and block air.
+  - **For this build:** the Hcalory's intake silencer was already swapped for a paper filter (v94); check it each season.
+- **#90748 "Insulating doors"** (2020): Thinsulate's scrim sheds water; a hanging plastic liner inside the door below the handle keeps water off the insulation (as carmakers do).
+- **#108585 "Lining the doors"** (2022): indoor/outdoor carpet on thin luan panels, with Velcro for attachments.
+- **#147914 "Leaking water heater fitting"** (2026): match pipe dope to the materials; seal is in the threads; all-stainless clamps.
+- **#146721 "Starlink fuse"** (2026): Starlink Mini is ~60 W peak, ~6.6 A at 12 V; a 10 A fuse on 14 AWG.
+- **#126282 "MaxxFan gearbox failure"** (2023): play in the gearbox lets the lid bounce at speed, then it breaks; fully closed when driving (MaxxAir).
+  - **For this build:** matches v125.
+- **#92401 "20-series 80/20 for upper cabinets"** (2020): 20 mm extrusion takes 35 mm concealed hinges into roll-in nuts.
+- **#95322 "Routing through factory body plugs"** (2021): cables through existing body plugs avoid new floor holes.
+  - **For this build:** matches v98 (use the Transit's own pass-throughs first).
+- **#73291 "ESP light and dead battery"** (2016 Sprinter): Sprinter-specific; intermittent drains need an auto electrician.
