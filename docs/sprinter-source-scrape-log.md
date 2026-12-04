@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 119, 2026-12-04)
-**Read so far: 2,124 new threads** across make-up scrapes 1–7 and rounds 9–119 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 120, 2026-12-04)
+**Read so far: 2,142 new threads** across make-up scrapes 1–7 and rounds 9–120 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 564. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 568. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5073,3 +5073,30 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#69600 "Pop tops on high roofs"** (2018): CCV fits pop tops to low and high roof vans; insulation is the trade-off.
 - **#64732 "Adding a back seat for a baby"** (2018): shops are reluctant for liability reasons.
   - **For this build:** the factory Transit bench is the right place for your son's car seat (v76).
+
+## Round 120 (2026-12-04, pages 565–568, 18 threads)
+- **#95916 "Crosswise rear bed"** (NCV3 passenger, 2021): the Sprinter is about 69–70″ wide at the floor and narrower higher up; crosswise only works for shorter sleepers or on a diagonal. Graphite Dave (Transit) switched from crosswise to lengthwise.
+  - **For the Transit:** measure your crosswise bed's real length between the finished walls at mattress height; the model's bed check covers this.
+- **#141054 "Fuse between panels and controller"** (2025): with one string and properly sized wire, panels can't overload the cable, so a 2-pole disconnect is used rather than a fuse; fuse the controller-to-battery side.
+  - **For this build:** matches v118.
+- **#85183 "Drop-down cabinet hinges"** (2020): institutional hinges allow a 180° drop on overlay doors.
+- **#105038 "Shore power inlet"** (Sprinter passenger, 2021): a 20 A inlet is usually enough; an auto-eject plug on the lower sill. Orton's Transit site cited.
+- **#99849 "Keeping the starter battery up"** (2021): Trik-L-Start-type devices charge the starter battery when the house side is above ~13.2 V; or pull the dome-light ground when parked.
+  - **For this build:** matches v143.
+- **#103434 "Removable table on 80/20"** (2021): French cleat into the slot, or slide-in plastic connectors locked with a T-nut.
+- **#132221 "Dented rear door from a gear panel"** (Sprinter, 2024): heavy rear-door racks need reinforcement and gentle closing.
+  - **For this build:** nothing hangs on the Transit's rear doors in this design.
+- **#95347 "Upper cabinet organisation"** (2021): felt bins, wire baskets or friction-fit cardboard dividers stop rattles.
+- **#147979 "Pump short-cycling every second"** (2026): with no visible leak, it's grit on the pump's internal check valve; clean the valves. An accumulator only lengthens the cycle.
+  - **For this build:** matches v127.
+- **#97871 "MaxxFan wire colours"** (2021): on a MaxxFan the tagged black wire is positive.
+- **#104180 "Storage under the panels"** (2021): raised decks cost a little fuel; mount far back.
+- **#96540 "Rear door window covers"** (2021): ½″ foil-faced foam boards cut to the glass, held by the rubber trim.
+  - **For this build:** matches v74.
+- **#140666 "Seat-base wiring"** (Sprinter, 2025): taped vinyl caps on butt splices slid off in heat; adhesive heat shrink instead.
+- **#104035 "Wrench across the battery"** (2021): disconnect negative first; sleeve wrenches; a fuse at the battery.
+  - **For this build:** matches v145.
+- **#130432 "Stainless in aluminum"** (2024): Tef-Gel or Loctite 8023 marine anti-seize prevents galvanic corrosion of stainless fasteners in aluminum outdoors.
+- **#123979 "Exterior propane quick-connect"** (2023): a panel-mount bulkhead with a quick-connect; protect it from road debris; leak-test.
+- **#90440 "Windows that open"** (2020): top-hinged windows from Tern Overland and others.
+- **#73015 "Switching chargers between lithium and AGM"** (2019): don't charge mixed chemistries together; separate banks.
