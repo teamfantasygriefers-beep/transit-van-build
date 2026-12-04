@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 120, 2026-12-04)
-**Read so far: 2,142 new threads** across make-up scrapes 1–7 and rounds 9–120 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 121, 2026-12-04)
+**Read so far: 2,160 new threads** across make-up scrapes 1–7 and rounds 9–121 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 568. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 572. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5100,3 +5100,32 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#123979 "Exterior propane quick-connect"** (2023): a panel-mount bulkhead with a quick-connect; protect it from road debris; leak-test.
 - **#90440 "Windows that open"** (2020): top-hinged windows from Tern Overland and others.
 - **#73015 "Switching chargers between lithium and AGM"** (2019): don't charge mixed chemistries together; separate banks.
+
+## Round 121 (2026-12-04, pages 569–572, 18 threads)
+- **#140720 "Should LiFePO4 stop short of 100%?"** (2025): in theory a little longer life, in practice LiFePO4 lasts 10+ years either way; one owner sets the storage charger lower than the trip chargers.
+  - **For this build:** matches the v121 storage advice (60–80% for months).
+- **#100959 "Do I need a shore charger?"** (2021): only as a backup if solar keeps up; a DC boost converter charges an e-bike more efficiently than an inverter.
+- **#132771 "DC-DC heat"** (2024): the Victron Orion XS 50 A wastes only ~14 W at full output and runs much cooler than older units; mount it vertically with airflow; avoid older Sterling units.
+  - **For this build:** matches v142.
+- **#92861 "Gap between fan and panels"** (2020): 2–3″ ahead of the fan and 6″+ behind worked without shading trouble.
+  - **For this build:** the model keeps 4″ (v63).
+- **#103890 "Blue Sea AC main breaker"** (2021): neutrals pass through the bus bar; hots go through separate breakers.
+- **#115419 "Stepping down wire after a breaker"** (2022): size to the charger's input draw (20–30% over its output); avoid ANL fuses with push-in wire clamps; use name-brand MRBF/MIDI/Maxi fuses.
+- **#88461 "Electrical critique"** (2007 Sprinter, 2020): a 50 A DC-DC usually wants about a 75 A fuse at the source (check its manual).
+  - **For this build:** matches v85 (70–80 A at CCP2).
+- **#103487 "Cargo box over a centre fan"** (2021): taller crossbars let the fan open under a box.
+  - **For this build:** nothing goes over the CCV cap fan.
+- **#107401 "Where to carry propane"** (2022): don't put a cylinder on the rear door, as it's the first thing hit in a rear-end crash; under-mount RV tanks go ahead of a body member; NFPA 1192.
+  - **For this build:** adds to the waiting propane-location decision (rules out a rear-door carrier).
+- **#111244 "Panels on racks or direct"** (2022): DIYvan towers or 80/20 crossbars; Orton's direct-mount method on his Transit is quieter and simpler.
+- **#116799 "Stand-alone door alarm"** (T1N, 2023): wireless home-alarm sirens with magnet door sensors, run from 12 V, need no van wiring.
+- **#142436 "LED strips in new cabinets"** (2025): dense RGBW strips were too bright even at 1–3% dim; use lower-density strips for background lighting.
+- **#125510 "Adding floor tie-downs"** (2023 Sprinter): look underneath first; backing plates under the floor.
+  - **For this build:** matches v139.
+- **#123425 "50 A breaker tripping on the DC-DC"** (2023): thermal breakers need ~250% of continuous load; a 50 A charger can draw 70 A+; use an 80–100 A fuse instead.
+  - **For this build:** matches v85 and v105.
+- **#139186 "Battery smell and a shock from the frame"** (2025): a sulfur smell is overcharging and a shock from the body on shore power is a dangerous ground fault; stop and get a marine electrician.
+- **#76716 "Monitor charged-voltage setting"** (2019): set just below absorb.
+  - **For this build:** matches v151.
+- **#130439 "Two alternators into one bank"** (2024): any number of chargers is fine if each is set for the battery; don't tie straight into the van alternator without a DC-DC.
+- **#86642 "Laundry tub as a sink"** (2020): a small stainless bowl is better in a van.
