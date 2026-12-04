@@ -4935,7 +4935,7 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#92343 "Fan not working"** (2020): check polarity at the nearest splice; MaxxFan wire colours are unexpected, so read the manual.
 - **#69027 "Fan seems weak"** (2018): weak airflow is usually no open inlet or the lid not fully up; two 4″ floor deck vents near the rear made it "like AC" (matches v75, v147).
 - **#128022 "Pressure when closing doors"** (Sprinter, 2024): a sealed cab bulkhead flexes when doors slam; the factory body vents must stay unblocked.
-  - **For this build:** the cab curtain isn't airtight, so no issue, but don't seal over the Transit's body pressure vents behind the rear bumper area when insulating.
+  - **For this build:** the cab curtain isn't airtight, so no issue, but find where the Transit's body pressure-relief vents are and don't seal over them when insulating.
 - **#123697 "2nd fan or boat hatch skylight"** (2023–24): a boat hatch leaked because its rubber lip was too short; use a van-roof-rated skylight.
 - **#77193 "L-track over wall panelling"** (passenger Sprinter, 2019): E-track over the factory plastic panels worked fine; angled track spreads load.
   - **For this build:** the Transit passenger van's factory panels can take light L-track if it's fastened into ribs behind (v156).
