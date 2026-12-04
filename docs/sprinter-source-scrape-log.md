@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 125, 2026-12-04)
-**Read so far: 2,232 new threads** across make-up scrapes 1–7 and rounds 9–125 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 126, 2026-12-04)
+**Read so far: 2,250 new threads** across make-up scrapes 1–7 and rounds 9–126 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 588. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 592. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5231,3 +5231,29 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#95322 "Routing through factory body plugs"** (2021): cables through existing body plugs avoid new floor holes.
   - **For this build:** matches v98 (use the Transit's own pass-throughs first).
 - **#73291 "ESP light and dead battery"** (2016 Sprinter): Sprinter-specific; intermittent drains need an auto electrician.
+
+## Round 126 (2026-12-04, pages 589–592, 18 threads)
+- **#99676 "Unknown tie-down rail"** (2021): a riveted, proprietary rail isn't worth trusting for cabinets; L-track is the standard.
+- **#122192 "Inverter overload on a Keurig"** (2023): a loose connection or a dropped-out battery in a parallel bank shows as overloads; a monitor and a clamp meter find it.
+  - **For this build:** matches v155/v160.
+- **#87781 "Adding rear seats to a plain van"** (UK Sprinter, 2020): plain vans lack welded seat nuts; spreader plates under the floor; watch the fuel tank when drilling.
+  - **For the Transit:** your passenger Transit already has the factory seat mounts (v62).
+- **#106333 "Which roof fan"** (2022): 10-speed reversible with remote is worth it; smoke lids last better than white ones in UV.
+- **#97859 "Bed on vertical wall track"** (2021): fold-up stressed-skin ply bunks.
+- **#133959 "Latching frameless drawers"** (2024): turn the slam latch 90° and catch on the cabinet side, or roller catches at the back.
+  - **For this build:** matches v66.
+- **#85958 "Tire marks on wood"** (2020): ABS lower panels instead of wood where bikes go.
+- **#89524 "Van electrician"** (2020): advert.
+- **#104897 "Clone diesel heaters at altitude"** (2021): results vary unit to unit; one ran at Pikes Peak.
+  - **For this build:** matches the altitude advice in v60.
+- **#144356 "Espar gasket material"** (2025): spare gaskets can be cut to replace small heat pads.
+- **#95543 "What's behind the wall panel"** (2019 Sprinter): factory push-pin holes aren't threaded; the thin vertical braces are weak alone.
+  - **For this build:** matches v156.
+- **#102676 "Sealing Lonseal floor"** (2021): Lonmarine needs a sealer; Loncontrail has a permanent topcoat.
+- **#96266 "Salvaged fridge slides"** (2021): heavy-duty slides from scrapped household fridges.
+- **#102990 "Humidity fan under the bed"** (2021): a fan only removes humidity if it exhausts outside.
+- **#123695 "Adding a seat over a finished floor"** (2008 Sprinter): cut windows in the finished floor down to the van floor and mount there; certify where required.
+- **#97320 "Covering rear floor vents"** (Sprinter passenger, 2021): blocking a centrifugal blower's outlet just unloads the fan; they're heater vents.
+  - **For the Transit:** check what your passenger Transit's rear floor/side vents feed before covering them.
+- **#78590 "Lowering pump pressure"** (2019): the Shurflo 4008-type pressure switch is adjustable.
+- **#144982 "Shore input wiring"** (2025): 10 AWG suits 30 A; no Romex in a van (it chafes); stranded wire in conduit with ferrules.
