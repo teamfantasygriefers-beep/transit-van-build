@@ -5319,7 +5319,7 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
   - **For this build:** matches v110.
 - **#95271 "Broken headliner bolts"** (2021): drill out and re-thread or rivnut; an upholstery shop did it.
 - **#139356 "Condensation inside the rear door frame"** (2025): fill the tubular D-pillar/door-top members with Thinsulate pulled through on a string, and check that the drains and vent flaps at the bottom of the D-pillars are clear.
-  - **For the Transit:** the heater duct runs up your passenger D-pillar (v61); the driver-side pillar and the header over the rear doors can be filled; check the Transit's body vents behind the rear bumper area before blocking anything.
+  - **For the Transit:** the heater duct runs up your passenger D-pillar (v61); the driver-side pillar and the header over the rear doors can be filled; find where the Transit's body pressure vents are before blocking anything.
 - **#86056 "Factory floor tie-down holes"** (2020): the tie-down bolts go into the frame and make strong cabinet anchors.
   - **For this build:** matches v62.
 - **#140579 "Cabinet engineering and safety"** (2025): the cabinets usually hold; it's the loose heavy items (cast iron, tools) that become projectiles.
