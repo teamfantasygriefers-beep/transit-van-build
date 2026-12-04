@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 130, 2026-12-04)
-**Read so far: 2,322 new threads** across make-up scrapes 1–7 and rounds 9–130 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 131, 2026-12-04)
+**Read so far: 2,340 new threads** across make-up scrapes 1–7 and rounds 9–131 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 608. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 612. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5360,3 +5360,29 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#138215 "Fuel warmers"** (2025): anti-gel is simpler than electric heaters.
   - **For this build:** matches v135.
 - **#80534 "Door latch squeak"** (2019): a turned copper sleeve over the striker stops it.
+
+## Round 131 (2026-12-04, pages 609–612, 18 threads)
+- **#125423 "Do I need drain lines?"** (2023): many skip low-point drains and blow the lines out with air instead.
+  - **For this build:** matches v115.
+- **#126251 "Surface rust under floor spacers"** (2023): sand and cold-galvanize the spots.
+- **#114136 "Pre-routing for a future heater"** (2022): run conduit with pull strings while the walls are open.
+- **#132231 "Tank won't fill from city water"** (2024): look for a tank-fill/normal diverter valve or a gravity fill.
+- **#121074 "Heating pads on a metal tank"** (2023): pads need protection from shorting on metal.
+- **#137332 "Tank drain fittings"** (2025): plastic fittings tolerate freezing better than brass; gravity pressure is negligible.
+- **#95343 "Sealing old roof screw holes"** (2021): Dicor lap sealant or Flex Seal; Eternabond tape over.
+- **#110622 "Exposed metal at the front of the slider"** (2022): custom trim for the B-pillar curve.
+- **#138905 "Loose rear panels rattling"** (2025): blobs of Sikaflex 252 or urethane panel adhesive where the outer skin has let go.
+  - **For this build:** matches v117.
+- **#140812 "Sloppy soldering on new panels"** (2025): test each panel's short-circuit current and open voltage in full sun before mounting; within ~10% of the label.
+- **#92940 "Winter solar"** (2020): output drops sharply in winter; tilting gains only a few percent.
+  - **For this build:** matches v136.
+- **#109098 "Storing with a propane tank"** (2022): level doesn't matter; close the tank valve, since regulators can fail.
+  - **For this build:** matches v161.
+- **#98265 "City water inlet won't fill the tank"** (2021): tank-fill lever or a sticky one-way valve.
+- **#129765 "Relocated seat belt anchor"** (Itasca, 2024): upfitters move belt anchors for swivels; if it looks wrong, check the paperwork.
+- **#131991 "Auxiliary battery message"** (VS30): Sprinter-specific emergency battery under the driver seat.
+- **#95926 "Propane line under the van"** (2021): NFPA 1192 calls for 4½″ from the exhaust.
+  - **For this build:** relevant to the waiting propane decision.
+- **#133253 "Moving a swivel seat"** (2024): the pegs carry crash loads; don't remove them.
+- **#141046 "Floor plan for a subfloor"** (2025): wood blocks (2 sq in+) under every through-floor fastener and at walked edges; XPS elsewhere.
+  - **For this build:** matches v65.
