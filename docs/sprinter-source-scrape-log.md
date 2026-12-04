@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 112, 2026-12-04)
-**Read so far: 1,998 new threads** across make-up scrapes 1–7 and rounds 9–112 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 113, 2026-12-04)
+**Read so far: 2,016 new threads** across make-up scrapes 1–7 and rounds 9–113 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 536. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 540. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4890,3 +4890,28 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#104249 "Tank sensor"** (2022): external capacitive strips read reliably through poly tanks.
 - **#102156 "Plumbing diagram"** (2021): a simple tank → strainer → pump → faucet layout, with a winterising tee.
 - **#133748 "Induction or butane"** (2024): induction is clean but heavy on the battery; a portable butane stove is the cheap backup.
+
+## Round 113 (2026-12-04, pages 537–540, 18 threads)
+- **#121805 "Propane locker with 80/20?"** (2023): an 80/20-framed locker needs every panel joint sealed (silicone) to stay gas-tight; one owner ran a ply locker with two floor vents and two alarms for five years without issue.
+  - **For this build:** relevant if the user picks the sealed-locker option for the cylinder (waiting item).
+- **#106392 "Severed battery monitor connection"** (Renogy 500 A monitor, 2022): wires broke at the connector pins from flexing; strain-relieve the monitor cable and solder or re-pin carefully.
+  - **For this build:** clamp the shunt-to-display cable near both ends (v110, v134).
+- **#144211 "Heat recovery ventilation"** (2025): HRV isn't worth the space and holes in a van; a small heater plus fan ventilation handles condensation.
+- **#113543 "Solar controller and monitoring"** (2022): a Bluetooth shunt gives the battery data that matters; a temperature sensor can block cold charging.
+- **#79657 "Should solar be switchable?"** (2019): panels → fuse → switch → controller → breaker → battery; connect the battery side first and let the controller settle before the panels (matches v150).
+- **#86216 "Light switches by the slider"** (Sprinter B-pillar, 2020): the seat belt mechanism is inside the B-pillar, so check before drilling.
+  - **For the Transit:** the Transit's B-pillar also holds the belt retractor; mount switches on the cabinet end or C-pillar trim instead.
+- **#114746 "Wire sizing for solar charging"** (2022): size for under 2% drop at about 80% of panel rating; don't fit an AGM temperature sensor to a lithium setup on controllers with a lead-acid compensation curve.
+- **#146781 "MaxxFan controller vs remote"** (2026): wired keypads can be paralleled with RJ45 cable; a reed switch on the lid gives open/closed feedback.
+  - **For this build:** a lid reed switch could feed the v95 pop-top-up warning.
+- **#110645 "Will my bench close when parked uneven?"** (2022): a 15-series frame barely flexes; ⅛–¼″ clearance on lids and drawers is enough.
+- **#119670 "AC distribution panel"** (2023): breaker each AC circuit and size the feed wire for the inverter's full output.
+- **#109905 "120 V ground"** (2022): the shore earth usually goes to the inverter's case; check the inverter manual for its neutral-ground bonding.
+- **#135737 "Wiring diagram critique"** (2025 Sprinter, 2024): batteries in parallel need equal-length cables to a common point; a double-pole disconnect between panel and MPPT; separate MPPTs for mismatched panels.
+- **#147763 "Roof rack bolts after insulation"** (Sprinter, 2026): plan roof fasteners before closing the ceiling; seal every bolt.
+  - **For this build:** the CCV cap covers the roof, so this applies only to the cap's own fixings.
+- **#86509 "Fridge noise"** (2020): the condenser fan is the usual noise; check the vibration mounts; enclosed fridges are quieter but need airflow (v71).
+- **#121724 "Exterior water fill"** (2023): buy brand-name fills (Valterra) from RV suppliers.
+- **#108519 "Water tank position"** (T1N, 2022): fresh tank between the wheel wells inside, grey under the van, sized about the same.
+- **#76678 "Propane line from an undermount tank"** (2019): either through the floor with a grommet or use an inside locker so there's only one hole.
+- **#141630 "Fan position"** (2025): put the fan away from the air inlet for cross-ventilation; near the kitchen if cooking inside.
