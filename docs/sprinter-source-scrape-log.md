@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 114, 2026-12-04)
-**Read so far: 2,034 new threads** across make-up scrapes 1–7 and rounds 9–114 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 115, 2026-12-04)
+**Read so far: 2,052 new threads** across make-up scrapes 1–7 and rounds 9–115 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 544. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 548. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4941,3 +4941,28 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
   - **For this build:** the Transit passenger van's factory panels can take light L-track if it's fastened into ribs behind (v156).
 - **#149675 "Roomygami fold-out bedroom"** (2026): a rear-door replacement slide-out; replies note soft walls trade security and stealth for space.
 - **#146384 "Espar vent mode"** (2026): don't mix outside air into a combustion heater's inlet; keep ventilation separate (roof exhaust fan plus windows).
+
+## Round 115 (2026-12-04, pages 545–548, 18 threads)
+- **#128540 "Fridge indecision"** (Sprinter 170, family of four, 2024): a 130 L-class upright plus a removable portable fridge as overflow on long trips; uprights save kneeling.
+  - **For this build:** the BF65 chest fridge suits the 148″; a second portable for long trips is an option.
+- **#120971 "Two chargers on one battery"** (2023): a DC-DC and a solar controller charge together without conflict; if the BMS trips open with no load, controllers can fault or spike, so keep a small load on while charging (marklg).
+- **#136241 "Espar D2 low voltage"** (2024): a five-year-old AGM at a shunt-reported 71% couldn't start the heater; the shunt hadn't been synced, and start-up draw sags voltage. Size for winter.
+  - **For this build:** matches v138 (heater start current) and v151 (monitor drift); LiFePO4 holds voltage far better.
+- **#106506 "Reflectix on the roof"** (2022): Reflectix in gaps does little; fill cavities with Thinsulate or wool.
+- **#49618 "Front seat bed for a child"** (2016): a 60 × 24 × 2″ mat on ply across the cab seats (no replies).
+- **#69241 "1000 W inverter install"** (2018): tie into an existing properly fused feed; ground to a factory stud nearby; use DC-DC adapters rather than the inverter for DC devices.
+- **#137877 "Fan and solar layout"** (2025): roof rack panels and extra crossbars add weight high up; leave out what you don't need.
+- **#144359 "DC-DC straight to the starter battery"** (2024 Sprinter, 2025): Sprinter-specific: MB's 80 A tap limit; the poster set the charger to draw only above 12.8 V.
+  - **For the Transit:** stay with CCP2 and Ford's ratings (v73); an input voltage threshold on the Orion is a good extra safeguard.
+- **#105457 "Bed rail material"** (2021): 2 × 2 × ⅛–3/16″ aluminum angle is plenty for bed rails bolted into rivnuts.
+- **#110932 "Southco latches for ¾″ doors"** (2022): Southco M1 latches come in several panel thicknesses; order the one for your panel (Orton used M1-63 with ½″ ply).
+  - **For this build:** check the M1 variant against the panel thickness (v66).
+- **#113535 "Scary electrical build quality"** (2022): a shop list of faults: many lugs on one post, no fuses on big cables, solid-core wire, uncovered terminals near stored metal. A good checklist against the v79/v116/v137/v163 notes.
+- **#97625 "Sliding doors on 80/20"** (2021): 80/20 sliding door rails can rattle and let in dust; hinged doors or open baskets instead.
+- **#121445 "MaxxFan remote lost connection"** (2023): remotes aren't paired; check batteries and line of sight to the IR receiver; conformal-coat the control board against moisture.
+- **#94309 "Charging a parallel bank with a small charger"** (2021): charge parallel batteries together at the bus bar; loads during charging are fine.
+- **#104073 "Bogart SC-2030 as a DC-DC"** (2021): a solar controller fed from the alternator often gets too little input voltage; use a proper DC-DC.
+- **#86840 "Inverter/charger shore limits"** (2020): check the real transfer limit, not the spec sheet; reviewers found 24 A cutoffs on a "30 A" unit.
+- **#66379 "Threaded battery terminals"** (2018): use ring terminals on threaded posts; no adapters needed.
+  - **For this build:** the Renogy has threaded posts, as drawn.
+- **#115124 "Voltage rises when the heater runs"** (2022): the load kicks the solar controller back into bulk, or a bad ground skews the reading; check grounds and test with solar off.
