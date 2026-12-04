@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 117, 2026-12-04)
-**Read so far: 2,088 new threads** across make-up scrapes 1–7 and rounds 9–117 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 118, 2026-12-04)
+**Read so far: 2,106 new threads** across make-up scrapes 1–7 and rounds 9–118 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 556. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 560. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5019,3 +5019,30 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#68062 "Panel bolts"** (2018): 80/20 flanged button heads or McMaster bolts through black grommets so panel holes don't wear.
 - **#94305 "Heater exhaust bends"** (2021–22): limit total bends (~270°), slope downhill, silencer near the outlet.
   - **For this build:** matches v132.
+
+## Round 118 (2026-12-04, pages 557–560, 18 threads)
+- **#134658 "Battery heating strategy"** (2024): for batteries without built-in heat, pads on an aluminum plate under a separate thermostat (Inkbird-type, relay above 10 A); don't over-insulate the enclosure, since batteries make heat when charging hard.
+  - **For this build:** the Renogy is self-heating (v141), so no pads needed.
+- **#139445 "80/20 T and L joints by tapping the end"** (2025): end-tapped through-bolt joints work but are hard to get square; proper end fasteners use 80/20's 2° deformation to resist loosening.
+- **#119422 "Faucet connection"** (2023): most faucets are ⅜″ compression or ½″ NPT; brass compression tees from supply houses.
+- **#57112 "Spray foam warping panels"** (2017): closed-cell spray foam can warp thin outer panels; a decoupling layer was proposed.
+- **#141662 "Charging a second LiFePO4 from the house battery"** (2025): a small 1–5 A DC supply or a small DC-DC tops it up without the inverter; a direct relay gives large inrush.
+- **#142705 "Gluing solar brackets to the roof"** (2025): bond area matters; Sika can peel the paint off; add bolts; Loctite 243 or nylocks, not split washers.
+  - **For this build:** the panel is on the CCV cap, so ask CCV (v158); matches v123.
+- **#145167 "Shop left the batteries flat"** (Winnebago View, 2026): low house-battery voltage can set off a propane alarm; tell shops which disconnect to use.
+  - **For this build:** label the house battery switch and tell any shop how the systems are isolated.
+- **#149291 "Flexible panels taped to roof ribs"** (2026): taping only to ribs won't hold at speed; use rigid panels on proper mounts.
+- **#64976 "Panels in series or parallel"** (2018): check the controller manual's recommended string voltage.
+- **#86490 "Filling floor corrugations"** (VS30, 2020): leave the corrugation ends open so spills and leaks can drain and dry; sealed floors are the ones that rust.
+  - **For the Transit:** the same applies to the Transit's ribbed floor under the factory floor covering.
+- **#99425 "Fridge lid prop"** (2021): a strap or child latch keeps an idle fridge open a crack without swinging open while driving.
+- **#105469 "Quieting the heater fuel pump"** (Webasto, 2021): a fuel loop before the pump, an elbow after, and a rubber sandwich mount on a chassis rail, not the floor pan.
+  - **For this build:** the Hcalory's pump is in its box outside (v94).
+- **#109262 "Re-sealing a solar roof plug"** (2022): clean old sealant off completely; new sealant doesn't stick to old, dirty sealant; avoid no-name glands.
+- **#95874 "Condensation inside the MaxxFan"** (2021): droplets inside a closed fan after heavy rain (no replies).
+- **#144502 "Floor heat"** (2025–26): 12 V seat-heater pads under a rug, or 120 V heating film when plugged in; keeps feet warm, doesn't heat the van.
+- **#119911 "Under-seat taps"** (2023 Sprinter AWD): Sprinter-specific F150 fuse block positions.
+  - **For the Transit:** use CCP1/CCP2 per Ford's BEMM.
+- **#64884 "Space around a 12 V cooler"** (2018): only the vent areas need open air (intake and outlet); the rest can be boxed in.
+  - **For this build:** matches the rear-bay fan (v71).
+- **#141453 "Under-van battery box"** (Sprinter, 2025): costly boxes in the spare-wheel well make connections hard to inspect.
