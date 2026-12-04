@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 110, 2026-12-04)
-**Read so far: 1,962 new threads** across make-up scrapes 1–7 and rounds 9–110 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 111, 2026-12-04)
+**Read so far: 1,980 new threads** across make-up scrapes 1–7 and rounds 9–111 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 528. The next round goes to forum 5 from page 529 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 532. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4827,3 +4827,41 @@ Source: forum 5 sorted by views, pages 525–528. Vehicle-specific Sprinter deta
 - **#121716 "Reusing Thinsulate"** (2023): it can be reused; don't compress it.
 - **#144364 "Gray tank and side steps"** (Sprinter VS30, 2025): some side steps clash with under-body tanks; a parent preferred a wide, straight-out step so a child doesn't slip.
   - **On the Transit:** your passenger van has a factory slider step.
+
+## Round 111 (2026-12-03, 6:20 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#111661 "Smoked Sterling B2B"** (2022): the DC-DC's input terminal block burned with no fuse blowing; a loose or contaminated wire end heated up over time; use ferrules or fine-strand tinned wire, never copper-clad aluminum, and re-check terminal tightness.
+  - **For this build:** used in v163.
+- **#87391 "AGMs not taking charge"** (2020): the house battery had no proper negative back to the chassis; a fuse protects wire, it isn't a current limiter; use a DC-DC to limit current.
+- **#95943 "Mysterious draw, ACR clicking"** (2021): a simple ACR closes when either side rises above ~13.2 V, so solar can link the van battery; one battery dived to 10.8 V under an 11 A heater start.
+- **#100025 "Renogy Rover vs battery monitor"** (2021): the Rover judges state from voltage; trust the shunt monitor for state of charge.
+  - **For this build:** matches v110/v151.
+- **#132155 "Running power to the heater cabinet"** (2024): one 8–10 AWG feed to a small fused block near the loads instead of several long runs.
+  - **For this build:** matches v126.
+- **#85972 "Electrical 101"** (2020): do a power budget first; LiFePO4 charges fine at 13.9–14.2 V.
+- **#79391 "Battery switch positions while driving"** (2019): unanswered.
+- **#128118 "8020 T-Matic internal fastener"** (2024): a new 15/40-series internal connector that needs no tapping.
+
+**Fridge and water**
+- **#80506 "DC fridge below freezing"** (2019): the fridge isn't harmed, but contents freeze and cans burst near 10 °F; snow on panels can let the battery run flat over a week.
+  - **For this build:** matches v128.
+- **#147261 "Dip tube for the pump feed"** (2026): a dip tube from the top keeps fittings above the water line; a check valve on its end keeps it primed; diaphragm pumps lift ~20″ from a jug.
+  - **For this build:** matches v51's dip-tube jug cap.
+- **#140348 "Wheel-well water tank balance"** (2025): about 275 lb on one side is fine if the build is otherwise balanced; secure it properly; a half-full tank sloshes.
+  - **For this build:** your jug is small and low by the slider.
+
+**Propane and stove**
+- **#139107 "Dometic 2-burner stove burner"** (2025): a weak flame was a clogged orifice from boil-over, cleaned with alcohol and a cotton swab; a thermocouple doesn't affect flow.
+  - **For this build:** new backlog item for the Roam stove.
+
+**Floor, walls and windows**
+- **#141937 "Floor trim"** (2025): RB Components rear-door trim for ¾″ floors, or hardware-store aluminum angle, or wood edging.
+  - **For this build:** matches v89 and v157.
+- **#103519 "Floor-to-wall spill containment"** (2021): commercial vinyl turned up the walls or polyurea; caulk a perimeter gap.
+- **#94192 "Removable floor fasteners"** (2021–22): T-nuts in the ply for light items; anything heavy goes through the metal floor.
+  - **For this build:** matches v62 and v156.
+- **#141028 "Side window leaking"** (2025): a bonded window leaked because the Sikaflex bead was too small; a shop re-set it for $200.
+- **#68291 "Roof care"** (2018): wax the roof; some coat it with Line-X.
+- **#69496 "Covering seat-base cutouts"** (Sprinter, 2018): PVC foam board or a storage box behind the pedestal.
