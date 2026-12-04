@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 113, 2026-12-04)
-**Read so far: 2,016 new threads** across make-up scrapes 1–7 and rounds 9–113 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 114, 2026-12-04)
+**Read so far: 2,034 new threads** across make-up scrapes 1–7 and rounds 9–114 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 540. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 544. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4915,3 +4915,29 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#108519 "Water tank position"** (T1N, 2022): fresh tank between the wheel wells inside, grey under the van, sized about the same.
 - **#76678 "Propane line from an undermount tank"** (2019): either through the floor with a grommet or use an inside locker so there's only one hole.
 - **#141630 "Fan position"** (2025): put the fan away from the air inlet for cross-ventilation; near the kitchen if cooking inside.
+
+## Round 114 (2026-12-04, pages 541–544, 18 threads)
+- **#149751 "Why carrying 1 lb propane cans inside is a bad idea"** (2026): in a Kingman RV fire, 1 lb cylinders inside ruptured while the exterior tanks survived. marklg: cylinders start venting near 120 °F, and in a small closed space that vented gas can exceed the lower explosive limit (it happened to him in Phoenix). Store small cans upright so the relief valve vents vapor, outside or in a vented locker, and check the valve for a slow leak with soapy water after removing the stove.
+  - **For this build:** applies to any 1 lb cans or butane canisters carried for the Roam stove, especially with the van parked hot.
+- **#104338 "Dual charger hookup and a warm cable"** (T1N, 2021): a warm cable means a bad crimp; measure the drop across it under load; never solder inside a crimp (it cracks); rebuild with a hydraulic crimper.
+- **#149454 "When does an aux battery make sense?"** (Sprinter, 2026): pointless with a large lithium house bank.
+  - **For the Transit:** the dual-battery Transit's second battery is part of Ford's system; leave it and take power from CCP2 (v73).
+- **#84260 "Fridge on 12 V or 120 V"** (2020): a compressor fridge runs more efficiently straight on 12 V than through the inverter (10%+ saved).
+- **#90146 "80/20 rail slides"** (2020): McMaster rail slides let two extrusions telescope, used for a pull-out bench/bed.
+- **#68371 "Making inverters LiFePO4 friendly"** (2018): built-in low-voltage cutoffs protect the device, not the battery; use an adjustable LVD or the remote-enable input set around 12.1 V.
+- **#147977 "MaxxFan with a factory headliner"** (Sprinter crew, 2026): contoured framing behind the headliner gives the trim ring something to screw into.
+  - **For this build:** the CCV cap fan uses CCV's own framing, so this doesn't apply.
+- **#136777 "L-track sizes"** (2024): L-track and fittings vary by maker; buy track and accessories from one reputable source.
+- **#109419 "Quality crimp lugs"** (2022): Burndy, Panduit, Ancor, T&B, Ilsco, Molex, with the matching die.
+- **#119358 "Simple wiring diagram"** (2023): fuse to protect the wire (a 100 A fuse can't sit on 6 AWG); size the main fuse to real loads plus 25%; fridges and heaters hate voltage drop.
+- **#149027 "Orion XS wiring"** (2025 Sprinter, 2026): Sprinter-specific: the MIDI fuse block under the driver seat with an MB busbar (9075454100).
+  - **For the Transit:** use CCP2 under the driver seat per Ford's BEMM (v73).
+- **#92343 "Fan not working"** (2020): check polarity at the nearest splice; MaxxFan wire colours are unexpected, so read the manual.
+- **#69027 "Fan seems weak"** (2018): weak airflow is usually no open inlet or the lid not fully up; two 4″ floor deck vents near the rear made it "like AC" (matches v75, v147).
+- **#128022 "Pressure when closing doors"** (Sprinter, 2024): a sealed cab bulkhead flexes when doors slam; the factory body vents must stay unblocked.
+  - **For this build:** the cab curtain isn't airtight, so no issue, but don't seal over the Transit's body pressure vents behind the rear bumper area when insulating.
+- **#123697 "2nd fan or boat hatch skylight"** (2023–24): a boat hatch leaked because its rubber lip was too short; use a van-roof-rated skylight.
+- **#77193 "L-track over wall panelling"** (passenger Sprinter, 2019): E-track over the factory plastic panels worked fine; angled track spreads load.
+  - **For this build:** the Transit passenger van's factory panels can take light L-track if it's fastened into ribs behind (v156).
+- **#149675 "Roomygami fold-out bedroom"** (2026): a rear-door replacement slide-out; replies note soft walls trade security and stealth for space.
+- **#146384 "Espar vent mode"** (2026): don't mix outside air into a combustion heater's inlet; keep ventilation separate (roof exhaust fan plus windows).
