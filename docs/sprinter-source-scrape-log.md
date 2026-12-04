@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 109, 2026-12-03)
-**Read so far: 1,944 new threads** across make-up scrapes 1–7 and rounds 9–109 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 110, 2026-12-04)
+**Read so far: 1,962 new threads** across make-up scrapes 1–7 and rounds 9–110 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 524. The next round goes to forum 5 from page 525 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 528. The next round goes to forum 5 from page 529 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4793,3 +4793,37 @@ Source: forum 5 sorted by views, pages 521–524. Vehicle-specific Sprinter deta
 - **#112833 "L-track under the bed platform"** (2022): hanging loads under a bed are fine; screw pre-drilled track with glue, or bolt through.
 - **#129270 "Under-mount battery box behind the axle"** (Sprinter, 2024): allow for axle travel and lateral movement; exhaust there measured under 120 °F.
   - **For this build:** your battery stays inside.
+
+## Round 110 (2026-12-03, 5:30 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 525–528. Vehicle-specific Sprinter details are marked.
+
+**Electrical**
+- **#149229 "Cheap Amazon fuses and mounting directly to wood"** (Oct 2026): a remediated system had a riveted no-name ANL fuse in a clear plastic holder that overheated and scorched the wood behind it; buy name-brand fuses from the maker's own store; mount fuse holders, breakers and inverter-chargers on a non-flammable surface (FR4, PVC, phenolic, or a sheet of 0.025″ aluminum under them); UL-listed breakers.
+  - **For this build:** new backlog item for the electrical bay's backer.
+- **#134497 "Non-isolated DC-DC negative to chassis"** (2024): on a non-isolated charger the ground wire carries only the difference between input and output current, so a factory ground point is fine.
+  - **For this build:** used in v162's note.
+- **#92175 "Screws vs T-nuts on a backer board"** (2020): #10 screws hold 10–12 lb components fine; T-nuts let you remove parts without reaching behind; expanded PVC holds screws better than ply and doesn't mind damp.
+- **#146241 "Breaker for a single panel"** (2026): you want a way to disconnect the panel; an Anderson connector breaks both poles at once and can be unplugged under load.
+  - **For this build:** v53's 2-pole solar breaker covers this.
+- **#146915 "Portable solar cable through a door"** (2026): rear door seals take a cord without damage for years; a flat white cable shows wear; don't run it through the slider.
+- **#107813 "Victron solar stops charging"** (2022): it showed volts but no amps; a low-temperature limit or settings after a firmware update; the app shows why it isn't charging.
+  - **For this build:** check the Rover's app for its stop reason before assuming a fault.
+- **#97113 "Mismatched battery cable sizes"** (2021): an RV maker's 2 AWG negative against a 1/0 positive; size the negative the same, MRBF fuse on the terminal.
+- **#109624 "Primary vs duplex wire"** (2022): SOOW cords route easily outside walls; both work.
+- **#133643 "Shore breaker"** (2024): a Blue Sea 30 A main with stranded wire and ring terminals; avoid solid Romex.
+- **#127792 "Adding to a lead-acid bank"** (2024): match type and age; load-test used batteries first.
+
+**Heat**
+- **#138939 "Heater duct material"** (2025): Espar ducts are much stronger than Chinese-heater foil ducts; high-temp silicone hose for intakes; ABS softens near 220 °F, too close to outlet temperatures.
+  - **For this build:** your duct runs inside the D-pillar (v61); use the heater maker's duct there.
+- **#115479 "Webasto at 7,000 ft"** (2022): reduced output at altitude; run on high for a couple of hours after returning low to clear soot.
+
+**Floor, walls and storage**
+- **#113153 "Is the factory subfloor too thin?"** (2022): bolt anything heavy through the metal floor with fender washers or backing plates; restrain for 10–20× weight; use the D-ring holes.
+  - **For this build:** matches v62's floor anchors and v137.
+- **#142773 "Countersunk PlusNuts"** (2025): for wood strips, T-nuts in the wood; PlusNuts belong in the metal.
+- **#100952 "Spacers behind panels"** (2021): high-density neoprene strips or doubled ACM to bring panels flush with L-track.
+- **#138219 "Insulating an awkward cavity"** (2025): stuff Thinsulate in with a stick.
+- **#121716 "Reusing Thinsulate"** (2023): it can be reused; don't compress it.
+- **#144364 "Gray tank and side steps"** (Sprinter VS30, 2025): some side steps clash with under-body tanks; a parent preferred a wide, straight-out step so a child doesn't slip.
+  - **On the Transit:** your passenger van has a factory slider step.
