@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 126, 2026-12-04)
-**Read so far: 2,250 new threads** across make-up scrapes 1–7 and rounds 9–126 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 127, 2026-12-04)
+**Read so far: 2,268 new threads** across make-up scrapes 1–7 and rounds 9–127 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 592. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 596. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5257,3 +5257,29 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
   - **For the Transit:** check what your passenger Transit's rear floor/side vents feed before covering them.
 - **#78590 "Lowering pump pressure"** (2019): the Shurflo 4008-type pressure switch is adjustable.
 - **#144982 "Shore input wiring"** (2025): 10 AWG suits 30 A; no Romex in a van (it chafes); stranded wire in conduit with ferrules.
+
+## Round 127 (2026-12-04, pages 593–596, 18 threads)
+- **#132414 "Does wool insulation settle?"** (2024): every insulation shifts unless glued (3M 90 holds up to heat); large cavities need retaining.
+- **#145579 "Dometic FA95 roof fan"** (2026): new brushless Fantastic Fan with built-in glands and light; early reviews mixed.
+- **#102487 "Flooded battery inside temporarily"** (2021): unsealed lead-acid vents hydrogen and can spill acid; keep it out of the living space.
+- **#145751 "Securing a water tank"** (2026): a bolted tray plus one or two 16-gauge × 1″ steel straps over the tank; framed cabinets that can deform absorb crash loads.
+  - **For this build:** matches v104 (jug straps).
+- **#141194 "Fiberglass in the rear doors"** (2025): fiberglass loses R-value compressed and sheds fibres with vibration; PE foam plank or Thinsulate instead.
+- **#135153 "Voltage drop with two circuits on one fuse"** (2024): size each run for its own drop; fuse for the smallest wire.
+  - **For this build:** matches v126.
+- **#112209 "Lower-profile fan"** (2022): the MaxxFan gearbox can be limited to half-open; lower fans exist.
+- **#122600 "Thermal bridges at the roof curve"** (2023): trim packages cover the exposed body sections.
+- **#96786 "Interconnecting a battery bank"** (2021): treat series pairs as one battery, then balance the parallel connections.
+- **#90435 "Hitting your head on open vent glass"** (2020): T-vent windows' open glass catches people at forehead height; tape the edges or replace.
+- **#106919 "Using factory holes under the van"** (NCV3, 2022): the pre-punched holes take M8 rivnuts.
+  - **For the Transit:** check the Transit's hole sizes before buying rivnuts.
+- **#121868 "Drain past the exhaust"** (2023): simple sheet-metal heat shields between pipe and exhaust.
+- **#102167 "Heater on a wooden subfloor"** (Webasto, 2021): check the manual for clearances; a thin aluminum sheet as a heat spreader under it.
+- **#105488 "Shunt and DC-DC negatives"** (2021): only the shunt connects to the house battery negative; everything else goes to the load side.
+  - **For this build:** matches v110.
+- **#130156 "Cab partition or open plan"** (2024): most prefer the cab open as part of the living space.
+- **#89098 "AC chargers"** (2020): Victron Blue Smart IP67 charger is efficient (~90%) with Bluetooth.
+- **#98367 "Fuse at the alternator?"** (2021): the battery is the big fault source, so fuse at the battery end.
+  - **For this build:** matches v85 (fuse at each battery end of the DC-DC cable).
+- **#146109 "DC-DC to the starter battery"** (2021 Sprinter 4×4, 2026): Sprinter-specific PDC tap; the Orion XS is non-isolated, so most current returns through the chassis; take its negative to the chassis side of any battery disconnect.
+  - **For the Transit:** CCP2 per Ford's BEMM (v73).
