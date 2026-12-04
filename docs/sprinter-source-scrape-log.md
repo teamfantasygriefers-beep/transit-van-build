@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 136, 2026-12-04)
-**Read so far: 2,430 new threads** across make-up scrapes 1–7 and rounds 9–136 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 137, 2026-12-04)
+**Read so far: 2,448 new threads** across make-up scrapes 1–7 and rounds 9–137 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 632. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 636. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5500,3 +5500,27 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#140154 "Bedliner on the steps"** (2025): no replies.
 - **#89493 "Battery charger as shore supply"** (2020): pick a lithium-capable charger for the future.
 - **#101237 "Fan at the very back of a 144"** (2021): cutting the last rib base is fine with an adapter (DIYvan).
+
+## Round 137 (2026-12-04, pages 633–636, 18 threads)
+- **#89017 "Sleeping platform over passenger seats"** (Sprinter passenger, 2020): an air mattress across the seat backs, with supports in the headrest holes.
+- **#93528 "Black tank valve leak"** (2014 Navion): replace the gate valve.
+- **#95054 "Small 24 V vent fan"** (2021): a small DC-DC lets any 12 V fan run on 24 V; marine fans for small openings.
+- **#88220 "MaxxFan over the cab"** (2019 Sprinter with a Sportsmobile pop top, 2020): a fan in the cab sunroof outline is workable; leaks over the seat-base electronics are the worry.
+  - **For this build:** the fan stays in the CCV cap.
+- **#87930 "Solar and a shore charger together"** (2020): multiple chargers are fine; a panel disconnect before the controller if needed.
+- **#134022 "Shallow shelf over the bed"** (2024): a three-board shelf for a phone and small things.
+- **#141680 "Equal discharge wiring"** (2025): diagonal connections balance parallel batteries.
+- **#133584 "Cables under the factory floor"** (2017 Sprinter, 2024): B-pillar trim removal video; secure cables along the floor edge.
+- **#97350 "Cut roof holes before or after the adapter"** (2021): either way; tape a box underneath to catch shavings; tape cut edges as you go.
+- **#144951 "Fridge frosting up"** (Webasto Cruise 130, 2025): the dollar-bill test along the door seal found a weak spot.
+  - **For this build:** the same test works on the BF65's lid seal (v165).
+- **#105570 "Which fan and how to power it"** (2021): never from the engine battery.
+- **#85886 "Window install and ribs"** (2020): windows need a bonded spacer frame around the cut-out.
+- **#90210 "T1N ceiling"** (2020): a tongue-and-groove ceiling squeaked; ⅛″ rubber between panels and supports as a noise and thermal break.
+  - **For this build:** matches v117.
+- **#108370 "Family of four with two under two in a pop-top 144"** (2022): a rented Sportsmobile's rear bench had poor belts; they plan a stock seat row for the kids and a pop-up for sleeping.
+  - **For this build:** matches the factory bench for your son's car seat (v76) and the pop-top bed (v67).
+- **#124536 "Bed structure to the floor"** (VS30, 2023): tying wall-mounted and floor-mounted structure together can fight body flex.
+- **#121518 "Stuffing offcuts"** (2023): no replies.
+- **#117291 "Seats for teens"** (T1N, 2023): no replies.
+- **#114219 "Bed panel clamps"** (2022): no replies.
