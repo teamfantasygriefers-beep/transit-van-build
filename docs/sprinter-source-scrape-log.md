@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 127, 2026-12-04)
-**Read so far: 2,268 new threads** across make-up scrapes 1–7 and rounds 9–127 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 128, 2026-12-04)
+**Read so far: 2,286 new threads** across make-up scrapes 1–7 and rounds 9–128 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 596. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 600. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5283,3 +5283,29 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
   - **For this build:** matches v85 (fuse at each battery end of the DC-DC cable).
 - **#146109 "DC-DC to the starter battery"** (2021 Sprinter 4×4, 2026): Sprinter-specific PDC tap; the Orion XS is non-isolated, so most current returns through the chassis; take its negative to the chassis side of any battery disconnect.
   - **For the Transit:** CCP2 per Ford's BEMM (v73).
+
+## Round 128 (2026-12-04, pages 597–600, 18 threads)
+- **#122544 "Expanding foam at floor edges"** (2023): Great Stuff is hard to undo; flexible marine sealant over masking, or foam backer rod.
+  - **For this build:** matches v89.
+- **#137408 "Replacing XPS insulation"** (2025): 1.5″ XPS is about R-7.5; adding more gains little; conduction through the metal body is the real loss; leave drainage paths.
+- **#119600 "Running wires over the slider"** (2023): the space above the slider connects past ribs, but drilling B/C pillars risks leaks; run inside a small cabinet instead.
+- **#93977 "Golf-cart battery life"** (2021): 3 to 12+ years depending on care.
+- **#110639 "Bed panels rattle"** (2022): bolt or wing-nut the panels (a crash hazard if loose) plus foam tape.
+  - **For this build:** matches v117.
+- **#125151 "Shower drain hose bend"** (2023): support bends so the hose doesn't kink; 1½″ drains rarely clog.
+- **#126616 "Hot exposed pillars"** (T1N passenger, 2023): exposed metal acts as a heat sink; wood or phenolic washers as thermal breaks under metal cabinets.
+  - **For this build:** matches v65.
+- **#143820 "Exterior light switch panel on the house battery"** (2025–26): moved to the house bank with a lit dash switch.
+- **#99230 "Cabinet screw loose"** (2021): check what the screw goes into before adding one.
+- **#89515 "Solar design check"** (2020): a cheap 500 A relay failed at 100 A; a 7 W pad kept a battery warm through a NH winter.
+- **#144159 "MaxxFan lids rising at highway speed"** (2025): the gearboxes were broken into pieces; new gearboxes fixed it; motorized units have more friction.
+- **#136574 "Sealed exterior access panel"** (2024): marine lockers and access hatches; keep water and power separate.
+- **#81118 "Controller reads 0 V after a wire swap"** (2019): disconnect loads, then panels, then battery; reconnect battery first.
+  - **For this build:** matches v118/v150.
+- **#95184 "Is insulating between ribs worth it?"** (2021): heat goes through the ribs, so a continuous layer over them matters most; spray foam has pros and cons.
+- **#147430 "Roof load rating"** (passenger Sprinter, 2026): the 330 lb rating fills quickly with rack, awning and AC; top-heavy vans roll and pitch badly.
+  - **For this build:** the CCV cap carries only the fan and panel (v158).
+- **#102182 "DC-DC not charging"** (Sterling, 2021): check the ignition-sense wire and common ground.
+  - **For this build:** matches v73 (Engine Run signal).
+- **#116526 "Small charger on shore power"** (2023): a 10 A charger works for light use.
+- **#129656 "Stiff seat swivel"** (2024): swivels are meant to be tight so they don't rattle.
