@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 108, 2026-12-03)
-**Read so far: 1,926 new threads** across make-up scrapes 1–7 and rounds 9–108 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 109, 2026-12-03)
+**Read so far: 1,944 new threads** across make-up scrapes 1–7 and rounds 9–109 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 520. The next round goes to forum 5 from page 521 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 524. The next round goes to forum 5 from page 525 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4754,3 +4754,42 @@ Source: forum 5 sorted by views, pages 517–520. Vehicle-specific Sprinter deta
 - **#115481 "Roof platform"** (2022): cedar or aluminum slats on a rack.
   - **For this build:** not on the CCV cap (v158).
 - **#94161 "Opening a locked cabinet"** (2021): a quarter-turn latch opened from an adjacent panel.
+
+## Round 109 (2026-12-03, 4:40 PM PT): 18 threads
+Source: forum 5 sorted by views, pages 521–524. Vehicle-specific Sprinter details are marked.
+
+**Fridge**
+- **#149264 "Fridge ices up fast"** (2026): van fridges have no defrost cycle; ice builds from humid air each time it's opened; open it less, get everything in one go, keep the seal clean (a thin film of silicone), dry items before they go in, and run the roof fan to lower humidity.
+  - **For this build:** new backlog item for the BF65.
+- **#105908 "Fridge smell after a spill"** (2022): lemon juice, a baking soda and peroxide paste left overnight, or OdoBan.
+- **#126699 "Fridge compressor grinding"** (2023): intermittent grinding from a Danfoss BD35; check the controller's LED error codes.
+
+**Electrical**
+- **#139378 "Emergency chassis battery charge from the house bank"** (2025): a small switched circuit (8 AWG, 30 A breaker) from house to van battery for flat-battery emergencies, used only with the alternator charging off; a DC-DC is the cleaner answer.
+  - **For this build:** another variant for v143; a jump pack (v93) is simpler.
+- **#121032 "LED lights weak unless the ACR is on"** (2023): the fuse panel was getting only 8 V while USB ports nearby read 14 V, pointing to a bad feed between battery and panel.
+  - **For this build:** exactly what v160's voltage-drop probing finds.
+- **#96520 "Victron solar temperature compensation"** (2021): turn temperature compensation off for lithium; the BMS handles cold.
+  - **For this build:** check the Rover's lithium profile has compensation off.
+- **#76811 "Parallel battery wiring"** (2019): take positive from one end of a parallel bank and negative from the other to balance cable losses.
+- **#143816 "Distributing power to roof lights"** (2025): a heavy positive feed with each light switched on its negative through a relay.
+- **#146417 "Re-using commercial electrics"** (Sprinter, 2026): don't tie a lithium battery directly to lead-acid; use the DC-DC as the only link.
+- **#129455 "8 AWG in a push-in distribution panel"** (2024–25): too big for the terminals; ferrules or a short pigtail.
+
+**Propane**
+- **#103100 "Custom-length propane hose"** (2021): propane or hydraulic hose shops make them to length; support rigid lines often or they fatigue.
+  - **For this build:** relevant to your pending propane choice.
+
+**Insulation, windows and water**
+- **#84584 "FLIR insulation check"** (2020): an uninsulated panel at 97 °F vs 63 °F insulated; reflective surfaces fool thermal cameras (tape them); loose mineral wool can shed fibers in a vehicle.
+- **#122546 "Puffy window covers"** (2023): XPLR covers measured 160 °F on the glass vs 100 °F on the fabric in summer.
+  - **For this build:** matches v74.
+- **#110437 "Cheap slider insect screen"** (2022): a magnetic garage-door screen cut to size works well for years; make it slightly tight so the magnets close.
+  - **For this build:** matches v81.
+- **#92434 "Thinsulate adhesive"** (2020): 3M 90 spray; check hardware stores.
+- **#65016 "Tank breather routing"** (2018): loop the vent above the tank or up into a cabinet so it doesn't pump water out in traffic.
+
+**Storage and under-floor**
+- **#112833 "L-track under the bed platform"** (2022): hanging loads under a bed are fine; screw pre-drilled track with glue, or bolt through.
+- **#129270 "Under-mount battery box behind the axle"** (Sprinter, 2024): allow for axle travel and lateral movement; exhaust there measured under 120 °F.
+  - **For this build:** your battery stays inside.
