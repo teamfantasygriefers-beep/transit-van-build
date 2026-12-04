@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 135, 2026-12-04)
-**Read so far: 2,412 new threads** across make-up scrapes 1–7 and rounds 9–135 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 136, 2026-12-04)
+**Read so far: 2,430 new threads** across make-up scrapes 1–7 and rounds 9–136 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 628. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 632. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5477,3 +5477,26 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#146670 "Slider striker pin fell out"** (2024 Sprinter): the nut plate behind it is loose inside the pillar.
 - **#92801 "More panels near the AC"** (2020): shading from roof units cuts a whole string.
 - **#134207 "Renogy inverter can't be bonded"** (2024): some inverters have no neutral-ground bond; GFCI adapters helped.
+
+## Round 136 (2026-12-04, pages 629–632, 18 threads)
+- **#88859 "Wiring in the cargo area"** (2020): leave the rear-door harness where it is and fit walls around it; cargo lights pop out with spade connectors.
+- **#149014 "Raising L-track seat bases"** (2026): don't stack spacers under a seat base unless the maker approves; height changes belt geometry and crash loads.
+  - **For this build:** the factory Transit bench stays as built (v76).
+- **#125835 "Cutting a bench down"** (2021 Sprinter, BC, 2023): shops do it; Transit seats are an alternative.
+- **#97898 "Choosing an inverter"** (2021): quality pure-sine units handle start-up surges and make cleaner power for audio and computers.
+- **#146183 "Insulating above the slider"** (2026): don't drill the B-pillar (crash structure); part of that area is open to the slider track; push Thinsulate in where possible.
+  - **For the Transit:** the same caution applies above your slider.
+- **#100329 "Seat belt buckle length"** (2021): one owner swapped add-on belts for a real factory seat.
+- **#85713 "Switch on the pillar behind the slider"** (2020): the pillar is hollow but hard to reach for wiring; route horizontally from behind the panel.
+- **#89877 "Drawer fridge hard to open"** (2020): strong magnetic seals ease over time.
+- **#146137 "Enclosing a wheel-well water tank"** (2026): a full 30 gal tank bulged ~½–¾″; firm straps in the tank's grooves and a frame against the wall.
+- **#98448 "MaxxFan clip nuts"** (2021): the plastic clip nuts strip easily; go gently.
+- **#146038 "Fridge stopped getting cold"** (Isotherm, 2026): check eco mode, a clean condenser and fan, and that the thermostat probe isn't touching the evaporator; one probe failed.
+- **#87540 "Big inverter tripping shore breaker"** (2020): lower the charger current setting for the shore circuit.
+- **#99036 "Heater intake filter"** (2021): a printed intake muffler cuts the whine.
+  - **For this build:** matches v94.
+- **#107965 "Heater muffler orientation"** (2022): factory mufflers drain; a 1/16″ hole at low spots.
+- **#106591 "Espar after 6,000 hours"** (2022): annual pre-winter service (gaskets, glow-pin screen, fuel filter) and an occasional high run kept it going.
+- **#140154 "Bedliner on the steps"** (2025): no replies.
+- **#89493 "Battery charger as shore supply"** (2020): pick a lithium-capable charger for the future.
+- **#101237 "Fan at the very back of a 144"** (2021): cutting the last rib base is fine with an adapter (DIYvan).
