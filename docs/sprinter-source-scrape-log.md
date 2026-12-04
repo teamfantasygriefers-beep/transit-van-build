@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 128, 2026-12-04)
-**Read so far: 2,286 new threads** across make-up scrapes 1–7 and rounds 9–128 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 129, 2026-12-04)
+**Read so far: 2,304 new threads** across make-up scrapes 1–7 and rounds 9–129 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 600. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 604. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5309,3 +5309,27 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
   - **For this build:** matches v73 (Engine Run signal).
 - **#116526 "Small charger on shore power"** (2023): a 10 A charger works for light use.
 - **#129656 "Stiff seat swivel"** (2024): swivels are meant to be tight so they don't rattle.
+
+## Round 129 (2026-12-04, pages 601–604, 18 threads)
+- **#96884 "More than rated watts from panels"** (2021): panels can exceed rating in cold, bright sun; output depends on temperature and load.
+- **#147512 "MultiPlus trickle charger"** (2026): a constant few-watt trickle to the starter battery; some add a switch.
+- **#89097 "Battery temp reading differs"** (2020): use the monitor's own sensor on the battery positive.
+- **#120608 "Fixed cab blinds"** (2023): Reimo blinds stay up permanently; reflective layers help in sun, Thinsulate in cold.
+- **#98231 "Where the shunt goes"** (2021): only the shunt on the battery negative; everything else on its system side.
+  - **For this build:** matches v110.
+- **#95271 "Broken headliner bolts"** (2021): drill out and re-thread or rivnut; an upholstery shop did it.
+- **#139356 "Condensation inside the rear door frame"** (2025): fill the tubular D-pillar/door-top members with Thinsulate pulled through on a string, and check that the drains and vent flaps at the bottom of the D-pillars are clear.
+  - **For the Transit:** the heater duct runs up your passenger D-pillar (v61); the driver-side pillar and the header over the rear doors can be filled; check the Transit's body vents behind the rear bumper area before blocking anything.
+- **#86056 "Factory floor tie-down holes"** (2020): the tie-down bolts go into the frame and make strong cabinet anchors.
+  - **For this build:** matches v62.
+- **#140579 "Cabinet engineering and safety"** (2025): the cabinets usually hold; it's the loose heavy items (cast iron, tools) that become projectiles.
+- **#148891 "Battery hold-down bolts"** (2026): 20 g in any direction; a tray or block at floor level so the battery can't slide and bend the rods; C-channel under the floor for through-bolts.
+  - **For this build:** adds to v137 (battery restraint).
+- **#91842 "Fuse for a 12 V socket"** (2020): 10–15 A on wire rated for it.
+- **#98412 "Floor insert spinning"** (2021): the welded nut under the floor broke loose; rivnuts in new holes instead.
+- **#89715 "Roof rack on roof sheet metal"** (2020): crossbeams aren't load supports; use the roof-rail locations.
+- **#111966 "Spacers under seat trays after insulating"** (2021 Crew): aluminum bars matching the minicell thickness under the trays.
+- **#135848 "Espar install effort"** (2024): the hardest part is under the van; filter the return-air intake (vans are dusty).
+- **#139031 "Hydronic floor heat layout"** (2025): a thermostatic valve on the floor loop keeps the floor from getting too hot.
+- **#125277 "80/20 at the rear tail-light columns"** (2023): keep frames square and cantilever the ply top to the odd shape.
+- **#113664 "Inverter feeding the shore outlets"** (2022): an inverter/charger with transfer switch, or a plug-swap pigtail.
