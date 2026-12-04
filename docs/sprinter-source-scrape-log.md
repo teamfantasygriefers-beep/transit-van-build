@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 111, 2026-12-04)
-**Read so far: 1,980 new threads** across make-up scrapes 1–7 and rounds 9–111 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 112, 2026-12-04)
+**Read so far: 1,998 new threads** across make-up scrapes 1–7 and rounds 9–112 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 532. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 536. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -4865,3 +4865,28 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#141028 "Side window leaking"** (2025): a bonded window leaked because the Sikaflex bead was too small; a shop re-set it for $200.
 - **#68291 "Roof care"** (2018): wax the roof; some coat it with Line-X.
 - **#69496 "Covering seat-base cutouts"** (Sprinter, 2018): PVC foam board or a storage box behind the pedestal.
+
+## Round 112 (2026-12-04, pages 533–536, 18 threads)
+- **#67103 "Pop-top roof insulation"** (2019): polyiso board is the best value for a fibreglass cap, with a fabric or thin-ply liner so it survives knocks.
+  - **For this build:** the CCV cap is foam-core already; any added insulation must stay inside the cap load limits (v158).
+- **#94761 "MaxxFan sealant upkeep"** (2020): Dicor around the flange cracks after a few years; clean off loose bits and recoat with Dicor or Flexseal, never silicone over old Dicor.
+  - **For this build:** the CCV cap fan gets the same yearly look.
+- **#148575 "Drawer boxes: epoxy or Titebond III"** (2025): Titebond III plus pocket screws or dados is plenty for drawer boxes; epoxy only where joints are gappy.
+- **#116796 "Gas vent distance from a door"** (2022): keep heater exhaust and propane locker vents well clear of the slider and any opening window (the installers quoted 12″ or more).
+  - **For this build:** matches the heater exhaust guidance (driver side, away from the slider).
+- **#93478 "Securing roof solar wires"** (2020): clip the wires every few inches with UV-rated clips; flapping wires chafe through in a season.
+- **#114527 "MaxxFan chirping"** (2022): a chirp at some speeds is usually the motor bearing or a loose blade screw; tighten first, then MaxxAir support replaces the motor.
+- **#104864 "DC-DC size, 2021 gas Sprinter"** (Sprinter-specific, 2021): the poster stuck to 80 A or less from the Sprinter's alternator.
+  - **For the Transit:** the dual-alternator/dual-battery Transit takes power from CCP1/CCP2 within Ford's ratings instead (v143).
+- **#125821 "Off-centre roof cutouts"** (2023): DIYvan and similar adapters let a fan sit between ribs; measure ribs before cutting.
+  - **For this build:** the fan is in the CCV cap, so this doesn't apply to the van roof.
+- **#106232 "1-2-BOTH battery switch"** (2021): fine for isolating banks but don't leave it on BOTH with mismatched chemistries.
+- **#133087 "Fridge fuse"** (2024): fuse the fridge lead near the bus at its wire rating, typically 10–15 A.
+- **#105867 "Curtain fabric"** (2021): blackout-lined polyester or Thinsulate-backed fabric; magnets or track at the top.
+- **#85456 "Inverter outlet"** (2020): a GFCI outlet wired from the inverter output, with the inverter's ground bonded to chassis.
+- **#90630 "PowerAssist"** (Victron, 2020): shore-power assist only matters for small shore circuits.
+- **#108415 "Stacked solar panels"** (2022): partial shading of one panel drags a series string down; parallel copes better with shade.
+- **#110531 "Combo cooktop"** (2022): a two-burner propane hob plus induction covers most cooking.
+- **#104249 "Tank sensor"** (2022): external capacitive strips read reliably through poly tanks.
+- **#102156 "Plumbing diagram"** (2021): a simple tank → strainer → pump → faucet layout, with a winterising tee.
+- **#133748 "Induction or butane"** (2024): induction is clean but heavy on the battery; a portable butane stove is the cheap backup.
