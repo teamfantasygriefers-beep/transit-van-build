@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 134, 2026-12-04)
-**Read so far: 2,394 new threads** across make-up scrapes 1–7 and rounds 9–134 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 135, 2026-12-04)
+**Read so far: 2,412 new threads** across make-up scrapes 1–7 and rounds 9–135 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 624. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 628. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5452,3 +5452,28 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#130854 "Drying wet ski gear"** (2024): moving air dries gear faster than a small 12 V heater, which would use about 240 Ah a day at 150 W; a fan into a closet vented by the roof fan.
 - **#108244 "Bench over the plywood floor"** (2022): bolt through steel plates under the van; the ply may crush in a crash.
 - **#132592 "Solar cable entry in a Roadtrek"** (2024): route behind the panel cabinets.
+
+## Round 135 (2026-12-04, pages 625–628, 18 threads)
+- **#110047 "FlexTech LP fitting recall"** (2022): cracked, porous propane fittings in 2021–22 RVs from eight makers.
+  - **For this build:** check any propane hose or fitting you buy against current recalls, and soap-test it (v152).
+- **#136594 "Two DC-DC chargers in parallel"** (VS30, 2024): Sprinter-specific 80 A tap.
+  - **For the Transit:** CCP2 sets the limit (v73).
+- **#122524 "Under-mount propane tank height"** (T1N, 2023): check NFPA (or local rules) on tank height relative to the axle; get an inspection.
+  - **For this build:** relevant to the waiting propane decision.
+- **#93572 "Roof fan maintenance"** (2020): add Dicor over weak areas after cleaning; 303 UV protectant on the dome; butyl caulk leaked into the controls after three years.
+  - **For this build:** matches v168.
+- **#143699 "Slider window covering"** (2025): pull-down RV curtains; XPLR made-to-fit covers.
+- **#102152 "PSA: electrical loads"** (2021): joke post.
+- **#147714 "Fresh tank plumbing check"** (2026): a large-diameter fill, a clean-out hatch, drainage for shower splash; plumbing moves a lot over bumps.
+- **#122278 "DC panel shows 8 V on some circuits"** (2023): backfeed through devices with two supplies, or a bad ground.
+- **#149732 "Trouble codes after a solar install"** (T1N, 2026): Sprinters throw many codes from low system voltage; disconnect add-ons and check battery voltage resting, cranking and running.
+- **#125361 "Electrical layout review"** (2023): mount bus bars inside a riser box; label everything.
+- **#102171 "Battery interconnect lugs"** (2021): lugs sized to the post with tinned copper; Blue Sea PowerPosts for extra connections.
+- **#125928 "Floor flexes underfoot"** (2023): 12 mm ply on battens at 400 mm flexes; thicker ply or closer battens.
+- **#127930 "Slider step trim"** (VS30 Crew, 2024): cargo versions use a different trim piece.
+- **#134489 "Flooring up the slider step riser"** (2024): contact adhesive; test-fit carefully.
+- **#120685 "Where not to drill under the floor"** (UK Sprinter, 2023): check the body builder guide; avoid spring hangers.
+  - **For the Transit:** Ford's BEMM no-drill zones (v139).
+- **#146670 "Slider striker pin fell out"** (2024 Sprinter): the nut plate behind it is loose inside the pillar.
+- **#92801 "More panels near the AC"** (2020): shading from roof units cuts a whole string.
+- **#134207 "Renogy inverter can't be bonded"** (2024): some inverters have no neutral-ground bond; GFCI adapters helped.
