@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 139, 2026-12-05)
-**Read so far: 2,484 new threads** across make-up scrapes 1–7 and rounds 9–139 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 140, 2026-12-05)
+**Read so far: 2,502 new threads** across make-up scrapes 1–7 and rounds 9–140 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 644. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 648. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5567,3 +5567,27 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#138926 "Lock lever handle for slides"** (2025): no replies.
 - **#92896 "Hard-wiring a 120 V gauge to 12 V"** (2020): use a regulated DC-DC so charging voltage doesn't damage it.
 - **#90147 "Generator charging the engine battery"** (2006 LTV, 2018): shore and generator usually charge only the house battery.
+
+## Round 140 (2026-12-05, pages 645–648, 18 threads)
+- **#144100 "Adding a non-isolated DC-DC to a floating house system"** (2025): tying the house negative to the body is fine, but on Sprinters it bypasses the battery disconnect by the pedal; label it for anyone servicing the van.
+  - **For the Transit:** the house negative is already tied to the chassis once (v162); put a label at the van battery saying the house system is connected and how to isolate it.
+- **#148502 "Boxio sink"** (2026): a compact portable sink; no durability reports yet.
+- **#146138 "MaxxFan rebuild leftover part"** (2026): a deep clean after six years; the spare bushing belongs to the manual-lift knob.
+- **#90601 "Bigger propane tank"** (Airstream T1N, 2020): a replacement larger under-mount tank thread.
+- **#142577 "Ratcheting sofa-bed supports"** (2025): ratcheting gas struts or electric actuators.
+- **#94376 "Underseat heater service access"** (2021): slide the seat forward and work from behind; plan service access.
+  - **For this build:** the Hcalory sits outside, so service is easy.
+- **#144696 "Heating pads on tanks"** (2025): good for short cold snaps only.
+- **#132920 "Pop-top porthole noise"** (2024): an insulated, fabric-wrapped cover with Velcro over the pop-top opening cuts noise and heat loss.
+  - **For this build:** a padded cover for the CCV opening when the top is down could help in cold weather.
+- **#86334 "Exterior light penetrations"** (2020): non-sag Dicor under the gasket plus a bead around the perimeter.
+- **#86633 "No 12 V on battery"** (2006 Great West, 2020): a tripped breaker between disconnect and inverter.
+- **#99682 "Factory rear heater for ventilation"** (2017 Sprinter passenger, 2021): no fresh-air intake; don't use it for venting.
+  - **For the Transit:** your passenger Transit's rear heater/AC is for climate only, not ventilation.
+- **#145262 "Diesel heater remote won't pair"** (2026): common with budget remotes.
+- **#146806 "Vent and Molle mount for VS30"** (2026): Sprinter-specific accessory.
+- **#90507 "Swivel for a front double seat"** (2015 Sprinter): Sprinter-specific; UK makers.
+- **#141059 "24 V server rack batteries"** (2025): define heating, comms and terminal needs first.
+- **#145216 "Calorifier or electric tank"** (2026): marine water heaters with a heat-exchanger coil are cheaper.
+- **#129242 "Buying an Espar kit"** (2024): Heatso is a known seller.
+- **#121667 "Heater dead after a shore surge"** (2023): an unprotected shore surge took out the inverter, batteries and heater; use a surge protector.
