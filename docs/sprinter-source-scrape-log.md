@@ -5583,7 +5583,7 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#86334 "Exterior light penetrations"** (2020): non-sag Dicor under the gasket plus a bead around the perimeter.
 - **#86633 "No 12 V on battery"** (2006 Great West, 2020): a tripped breaker between disconnect and inverter.
 - **#99682 "Factory rear heater for ventilation"** (2017 Sprinter passenger, 2021): no fresh-air intake; don't use it for venting.
-  - **For the Transit:** your passenger Transit's rear heater/AC is for climate only, not ventilation.
+  - **For the Transit:** if your passenger Transit has factory rear heat or AC, it recirculates cabin air and isn't a substitute for the fan.
 - **#145262 "Diesel heater remote won't pair"** (2026): common with budget remotes.
 - **#146806 "Vent and Molle mount for VS30"** (2026): Sprinter-specific accessory.
 - **#90507 "Swivel for a front double seat"** (2015 Sprinter): Sprinter-specific; UK makers.
