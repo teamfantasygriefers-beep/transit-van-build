@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 140, 2026-12-05)
-**Read so far: 2,502 new threads** across make-up scrapes 1–7 and rounds 9–140 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 141, 2026-12-05)
+**Read so far: 2,520 new threads** across make-up scrapes 1–7 and rounds 9–141 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 648. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 652. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5591,3 +5591,26 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#145216 "Calorifier or electric tank"** (2026): marine water heaters with a heat-exchanger coil are cheaper.
 - **#129242 "Buying an Espar kit"** (2024): Heatso is a known seller.
 - **#121667 "Heater dead after a shore surge"** (2023): an unprotected shore surge took out the inverter, batteries and heater; use a surge protector.
+
+## Round 141 (2026-12-05, pages 649–652, 18 threads)
+- **#146514 "Seat memory via Home Assistant"** (VS30, 2026): Sprinter-specific PSM documentation.
+- **#148935 "Nautilus shower door mounting"** (2026): owner happy with it; mounting details pending.
+- **#147923 "Garmin PowerSwitch on the roof"** (2026): IPX7, but mount terminals facing down and protect them; an enclosure is better.
+- **#136244 "Webasto room temperature sensor"** (2024): a remote sensor is optional for the dial controller.
+- **#95080 "Finding a fan installer"** (2021): independent RV shops can do it.
+- **#147597 "Planning a bulkhead wall"** (2009 Sprinter, 2026): add wood mounting blocks before insulating; keep high-current parts close together; plan for more battery than 100 Ah.
+- **#149747 "Upgrading to lithium"** (2026): measure the space first; self-heating if used in cold; the old DC-DC may need a lithium profile.
+  - **For this build:** matches v55/v141.
+- **#147899 "12 V water heater element wiring"** (2026): the 12 V element's thermostat only switches a signal; it needs an external heavy-duty relay.
+- **#149698 "Heater fault code 31 after sitting"** (Airtronic, 750 h, 2026): a blower that sat unused may have sticky brushes; spin it by hand both ways (power off) or with a vacuum on the outlet before buying a new motor; run it monthly.
+  - **For this build:** backs the monthly off-season run (v189).
+- **#133553 "Older fridge losing its cool fixed"** (2024): a DIY fix to a Norcold (details truncated).
+- **#124602 "Fuses video"** (2023): no replies.
+- **#141031 "Mounting without drilling"** (2025): no replies.
+- **#131388 "12 V HEPA filter for dust"** (2024): no replies.
+- **#140976 "BugWall with a power slider"** (2025): the screen stopped an electric slider closing.
+  - **For the Transit:** if your slider is powered, test any screen's fit before a trip.
+- **#135755 "Butyl gap under a fan"** (T1N, 2024): too much butyl leaves a gap lap sealant can't bridge.
+- **#145328 "Platform pop-up tents"** (2026): no replies.
+- **#125612 "Roof rack screw specs"** (2023): no replies.
+- **#127664 "Rerouting a water line for a heater"** (Roadtrek, 2023): no replies.
