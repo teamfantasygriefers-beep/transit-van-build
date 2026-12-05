@@ -2,8 +2,8 @@
 
 Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for this build: a 2022 Transit 148 low-roof passenger van with 15-series 80/20 cabinets and a full-length vertical-lift CCV pop top. Each round adds new threads, skipping IDs already cited in the project docs. Earlier reads are in `claude/8020-transit-build-research.md` and `claude/electrical-plumbing-heat-research.md`.
 
-## Across all rounds (refreshed round 141, 2026-12-05)
-**Read so far: 2,520 new threads** across make-up scrapes 1–7 and rounds 9–141 (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
+## Across all rounds (refreshed round 142, 2026-12-05)
+**Read so far: 2,529 new threads** across make-up scrapes 1–7 and rounds 9–142. **The Conversions forum's listing ends at page 653, so the board has now been read to the end;** only two uncited threads there (a Roadtrek window and a cargo box) were skipped as not relevant. (on top of the earlier deep reads in the research docs). Rounds 2–8 couldn't scrape because Chrome was offline overnight.
 
 **What keeps coming up, and what it means for this build:**
 - **Propane:** keep the 20 lb cylinder out of the living space, outside while cooking, and when driving either outside or in a locker sealed from the cabin with a bottom vent to outside (marklg, NFPA 1192). Use LP and CO detectors. A 5 lb cylinder in a gasketed locker is a common inside-cooking compromise. Under-chassis tanks with a fill box are the permanent fix.
@@ -86,7 +86,7 @@ Scheduled rounds continue reading Sprinter-Source.com (sprinter-source.com) for 
 - **Round 40:** big inverter loads on a low battery while a heater starts can trip a BMS (#127425). Set the solar controller to the battery maker's values; a generic 15.5 V limit trips cell protection (#121577). A lithium jump pack beats jumping from the house bank (#91262). Rubber under a heater's pump and a better intake filter quiet it (#127320).
 - **Round 41:** exhaust at the ceiling on low all night cuts headliner condensation (#129053). Electric floor heat warms feet, not the van (#107295). A pump that won't shut off usually means a leak or a pressure-switch setting (#123814). A microswitch alarm can warn if a vent or top is up when you start driving (#138262).
 - **Round 42:** inverter outlets go on GFCI with supported splices; 120 V can kill where 12 V pops a fuse (#69077). Bond only the green wire to the body on shore power (#101639). A fuse block's feed must be sized for the total load (#37115). Bed lifts and retractable beds cost far more design effort and sweep space than they look (#142077, #126664).
-- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 652. The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
+- **Unread leads:** Write-Ups (forum 119) are finished. Forum 5 by views is read through page 653 (the last page). The next round goes to forum 5 from page 533 (list 4 pages at a time; 8 timed out), then tag pages.
 
 ## Round 2 (2026-11-29, 3:26 AM PT): no threads read
 - **Why:** the user's computer was offline, so Claude in Chrome couldn't be reached. Without the logged-in browser, Sprinter-Source sends thread pages and thread archives back to the forum index (guests can't read threads), and forum list pages show only a "latest" sidebar.
@@ -5614,3 +5614,18 @@ Source: forum 5 sorted by views, pages 529–532. Vehicle-specific Sprinter deta
 - **#145328 "Platform pop-up tents"** (2026): no replies.
 - **#125612 "Roof rack screw specs"** (2023): no replies.
 - **#127664 "Rerouting a water line for a heater"** (Roadtrek, 2023): no replies.
+
+## Round 142 (2026-12-05, page 653, the last page, 9 threads)
+The listing ran out at page 653 (11 uncited threads, 2 skipped as irrelevant), so this round read 9 threads and the Sprinter-Source Conversions board is now read end to end.
+- **#149792 "DC-DC on a 2025 AWD Sprinter, explained"** (2026): Sprinter-specific; Mercedes' BEG forbids extra connections to the chassis battery, especially the negative; EK1 is limited to 25 A; the fused positive goes to the under-seat fuse block.
+  - **For the Transit:** the equivalent rule is to use CCP2 as Ford's BEMM describes (v73), not the battery terminals.
+- **#147944 "Replacing a roof AC that also controlled the furnace"** (2026): a relay can keep the thermostat's furnace call when the old unit is removed.
+- **#147733 "Panel templates"** (2026): the van's own factory plastic panels make good templates.
+  - **For this build:** your passenger Transit's factory panels can serve as templates if you ever make wood ones.
+- **#146411 "Inverter low-battery cutouts and a dead fan"** (NCV3, 2026): two failures at once point to a shared supply or ground; check the DC-DC and common grounds first.
+- **#148282 "Plumbing installer wanted"** (2026): no replies.
+- **#147547 "Class C lithium conversion"** (2026): a showcase post.
+- **#86245 "Gas strut for a chest fridge lid"** (2020): no replies.
+  - **For this build:** a stay or strap keeps the BF65 lid up while loading.
+- **#146964 "Battery cutoff in a Regency"** (2026): find room for a Class T and switch near the battery.
+- **#147382 "Thule awning brackets"** (2026): Sprinter-specific rail brackets.
