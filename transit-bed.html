@@ -210,6 +210,13 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
           <label><input type="checkbox" id="t-kit" checked> Roam case kitchen</label>
           <label><input type="checkbox" id="t-kitOpen"> Roam kitchen open</label>
           <label><input type="checkbox" id="t-elec" checked> Electrical bay + solar</label>
+          <label><input type="checkbox" id="t-elecOnly"> <b>Show only electrical</b></label>
+          <div id="elecSub" style="display:none;margin-left:18px">
+            <label><input type="checkbox" id="t-eBay" checked> Battery bay (battery, inverter, fuse, switch, shunt, 2/0 cables)</label>
+            <label><input type="checkbox" id="t-eCharge" checked> Charging (solar panel, controller, DC-DC, fuse block)</label>
+            <label><input type="checkbox" id="t-eLoads" checked> 12 V loads (lights, USB, fans, display, pop-top switch)</label>
+            <label><input type="checkbox" id="t-eGhost" checked> Faint outline of everything else</label>
+          </div>
           <label><input type="checkbox" id="t-hw" checked> 80/20 hardware</label>
           <label><input type="checkbox" id="t-heat" checked> Diesel heater (parked outside)</label>
           <label><input type="checkbox" id="t-van" checked> Van shell</label>
@@ -261,7 +268,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 let BB=1.5;/* butcher block thickness, set from the Your dimensions panel */
 const GAP=0.0625, SLOT_W=0.625, SLOT_CTR=1.0, SLIDE_H=1.75, PLY=0.75;
 const P={carSeat:'rf',gap:36,cabH:27,clear:24,depth:16.5,len:48,travel:15.5,liftT:14.25,slatT:13,flipT:15.5,tallW:20,tallH:51,tallEnd:1,rearEnd:1,stackW:24,floorL:143.7,cargoG:12,rwE:12,wwL:35,wwH:11.5,wwD:7.7,wwR:21,doorW:51.2,benchW:40,benchD:28,rearUnit:'drawers',vanRef:'meas',jugType:'gal11',popStyle:'vertical',popSpan:'full',paint:'white',wheel:'cover',bbT:1.5,popL:84,popW:54,popFront:6,popLift:24,fModel:'bf65',fridgeAt:'rear',fanAt:'front',nBay:22.25,nW:17.9,nH:21.1,nD:21.3,bayW:34,fL:31,fW:18.5,fH:18.8,fsH:2.5,slideH:3,slideW:0.75,matt:3,fold:0.75,caseType:'r95',caseL:47.2,caseW:18.9,caseH:11.4};
-const opts={ghost:false,dopen:false,matt:true,van:true,dims:true,leg:false,xray:false,store:true,tall:true,stack:true,bench:true,stl:true,jug:true,ext:true,pop:true,kit:true,kitOpen:false,elec:true,hw:true,heat:true,popBed:true,night:false,covers:false,fvent:true,alarms:true,screen:false};
+const opts={ghost:false,dopen:false,matt:true,van:true,dims:true,leg:false,xray:false,store:true,tall:true,stack:true,bench:true,stl:true,jug:true,ext:true,pop:true,kit:true,kitOpen:false,elec:true,hw:true,heat:true,popBed:true,night:false,covers:false,fvent:true,alarms:true,screen:false,elecOnly:false,eBay:true,eCharge:true,eLoads:true,eGhost:true};
 let p=0, sol='slide-flip', mech=null;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=id=>document.getElementById(id);
@@ -438,7 +445,7 @@ function cabinets(c,cfg){
           parts.drawers.push({g:dg,dx:-sg*Math.min(4,dd*0.4)});DI.bins.push({w:zb-za-0.5,d:dd-0.5,h:bh-1})}
       }
     }
-    if(elecCol(0))elecBay(c,cab,{sg,xi,xo,xa,xw,xin,za:bnd[0]+0.75,zb:bnd[1]-0.75,colW,bot,drawerTop,well:overWell(bnd[0]+0.75,bnd[1]-0.75),sy});
+    if(elecCol(0)){const _n=cab.children.length;elecBay(c,cab,{sg,xi,xo,xa,xw,xin,za:bnd[0]+0.75,zb:bnd[1]-0.75,colW,bot,drawerTop,well:overWell(bnd[0]+0.75,bnd[1]-0.75),sy});tagNew(cab,_n,'bay')}
   });
 }
 /* electrical bay in the slide-out cabinet's rear column, behind the fridge and over the wheel well */
@@ -876,24 +883,24 @@ function popTop(van,lay,ink,box,T){
   const pvL=Math.min(ELEC.pv.l,CL-nose-12),pvZ=-CL*0.12-2,pvX=-2;
   /* roof fan (MaxxFan Deluxe class, 22½″ long): at the front, ahead of the panel; at the rear, as far back as the flat of the cap allows */
   const FL=22.5,FW=16.5,FH=5,fanZ=P.fanAt==='front'?Math.min(zF-nose-FL/2-4,32):zR+tail+FL/2+1;
-  if(opts.elec){const S=ELEC.pv,pz=pvZ,pl=pvL,pw=Math.min(S.w,CW-6),py=cH+1.1+1.4;
+  if(opts.elec){const _n=cap.children.length,S=ELEC.pv,pz=pvZ,pl=pvL,pw=Math.min(S.w,CW-6),py=cH+1.1+1.4;
     const pf=T(0xc4c9cd,1,{metalness:.6,roughness:.35}),pc=T(0x1b2a44,1,{roughness:.25,metalness:.3});
     box(cap,pw,S.t,pl,pf,pvX,py,pz,false);box(cap,pw-1.2,0.12,pl-1.2,pc,pvX,py+S.t/2+0.02,pz,false);
     for(let i=1;i<6;i++)box(cap,pw-1.2,0.14,0.08,T(0x9aa7b8,1),pvX,py+S.t/2+0.04,pz-pl/2+0.6+i*(pl-1.2)/6,false);
     /* v97: feet at the panel's own long-side mounting holes, about a quarter of the length in from each end (#67474) */
     [-1,1].forEach(a=>[-1,1].forEach(b=>box(cap,1.2,1.6,2.4,pf,pvX+a*(pw/2-0.6),py-1.2,pz+b*pl/4,false)));
-    box(cap,3,1.4,2.4,T(0x24272a,1),pvX+pw/2+2.2,cH+0.8,pz-pl/2+6,false)}
+    box(cap,3,1.4,2.4,T(0x24272a,1),pvX+pw/2+2.2,cH+0.8,pz-pl/2+6,false);tagNew(cap,_n,'charge')}
   /* roof fan in the cap (the user's CCV top has the wiring pre-run): MaxxFan Deluxe class, 22½ × 16½ × 5″ outside on a 16½″ flange
      over a 14 × 14″ opening; a ceiling grille under it, at the chosen end. */
   parts.fan=null;
-  if(P.fanAt!=='none'){const fz=fanZ,fy=cH+0.5;
+  if(P.fanAt!=='none'){const fz=fanZ,fy=cH+0.5,_nf=cap.children.length;
     const wc=T(0xeef0ee,1,{roughness:.35}),dk=T(0x1d2023,1,{roughness:.6});
     box(cap,FW+0.6,0.4,FW+0.6,dk,0,fy,fz,false);
     box(cap,FW,FH-0.6,FL,wc,0,fy+0.2+(FH-0.6)/2,fz,false);
     box(cap,FW-2,1.4,0.3,dk,0,fy+1.5,fz+FL/2+0.1,false);
     box(cap,FW+1,0.5,FW+1,T(0xe2e4e2,1),0,0.05,fz,false);
     for(let i=0;i<5;i++)box(cap,13,0.2,0.5,dk,0,-0.25,fz-6+i*3,false);
-    const pv=opts.elec?{a:pvZ-pvL/2,b:pvZ+pvL/2}:null;
+    tagNew(cap,_nf,'loads');const pv=opts.elec?{a:pvZ-pvL/2,b:pvZ+pvL/2}:null;
     parts.fan={at:P.fanAt,z0:fz-FL/2,z1:fz+FL/2,gap:pv?Math.max(pv.a-(fz+FL/2),(fz-FL/2)-pv.b):null,room:pv?pv.a-(zR+tail):null}}
   /* a low rub strip along each side of the cap, as on the CCV top */
   [-1,1].forEach(sg=>box(cap,0.5,0.5,CL-nose-6,T(0x24272a,1),sg*(CW/2+0.1),1.6,-(nose-6)/2,false));
@@ -921,7 +928,7 @@ function popTop(van,lay,ink,box,T){
   {const sx=W/2+1.6,sz=zf-4,g=new THREE.Group();van.add(g);const bm=T(0x2b2f33,1,{roughness:.6}),lv=T(0xb8bcc0,1,{metalness:.6,roughness:.35});
     box(g,1.6,1.1,2.4,bm,sx,rt-1.0,sz,false);box(g,0.25,0.18,2.2,lv,sx,rt-0.36,sz+0.3,false);
     const rl=new THREE.Mesh(new THREE.CylinderGeometry(0.22,0.22,0.3,10),bm);rl.rotation.z=Math.PI/2;rl.position.set(sx,rt-0.22,sz+1.35);g.add(rl);
-    parts.popSwitch={g,x:sx,z:sz}}
+    tagE(g,'loads');parts.popSwitch={g,x:sx,z:sz}}
   /* upper bed over the rear of the opening (the user's wife and son sleep up here): placeholder panels at roof level with a 3″ mattress,
      and a suggested full-width mesh barrier on the open front edge. Shown once the top is up. */
   parts.popBed=null;
@@ -1289,11 +1296,11 @@ function rearFridgeBay(c,ink){
   for(let i=0;i<5;i++)[2.5,under-3].forEach(y=>box(g,0.1,0.3,5,m.steel,xi+0.02,y+i*0.5-1,zIn-3.5,false));
   /* 80 mm 12 V exhaust fan inside the high vent slots, pulling the compressor's warm air out into the aisle
      (switched with the compressor or by a thermostat; Transit forum "Thoughts on fridges", #86023) */
-  {const fy=under-3,fz=zIn-3.5,fxp=xi-0.75-0.55,fm=new THREE.MeshStandardMaterial({color:0x1d2023,roughness:.6});
+  {const _n=g.children.length,fy=under-3,fz=zIn-3.5,fxp=xi-0.75-0.55,fm=new THREE.MeshStandardMaterial({color:0x1d2023,roughness:.6});
     box(g,1.0,3.15,3.15,fm,fxp,fy,fz,false);
     const hub=new THREE.Mesh(new THREE.CylinderGeometry(0.6,0.6,1.1,18),new THREE.MeshStandardMaterial({color:0x3a3f44,roughness:.5}));hub.rotation.z=Math.PI/2;hub.position.set(fxp,fy,fz);g.add(hub);
     for(let k=0;k<5;k++){const bl=new THREE.Mesh(new THREE.BoxGeometry(0.15,1.25,0.45),fm);const a=k*2*Math.PI/5;bl.position.set(fxp-0.1,fy+Math.cos(a)*0.95,fz+Math.sin(a)*0.95);bl.rotation.x=-a;g.add(bl)}
-    parts.bayFan={x:fxp,y:fy,z:fz}}
+    tagNew(g,_n,'loads');parts.bayFan={x:fxp,y:fy,z:fz}}
   const tm=blockMat(bayD);c.counterMats.push(tm);box(g,bayD,BB,nb,tm,(xo+xi)/2,H-BB/2,zc);
   /* face rail over the fridge opening on the rear face */
   const head=under-nH-0.25,ox0=xo+inb+0.75,ox1=xi-0.75;
@@ -1326,7 +1333,7 @@ function rearFridgeBay(c,ink){
   box(door,nW-2,1.2,0.05,body,-nW/2,1.2,sg*(dT/2+0.02),false);
   {const sp=label('Fridge bay',2.4,ink);sp.position.set((xo+xi)/2,H+4,zc);g.add(sp)}
   parts.fridge={door,sg,kind:'nrx'};
-  if(opts.elec){/* charge controller, solar breaker and 12 V fuse block in the cubby beside the fridge (or on the bay's aisle side if there's no cubby) */
+  if(opts.elec){const _n=g.children.length;/* charge controller, solar breaker and 12 V fuse block in the cubby beside the fridge (or on the bay's aisle side if there's no cubby) */
     const S=ELEC.scc,scM=new THREE.MeshStandardMaterial({color:0x2b6fb3,roughness:.45}),blk=new THREE.MeshStandardMaterial({color:0x1f2326,roughness:.6});
     const scr=new THREE.MeshStandardMaterial({color:0x9fe3ff,emissive:0x1d5a73,roughness:.3});
     if(inb>3){const cx=xo+0.75+inb/2-0.375,y0=P.wwH+1.5+1.5,zb=zIn-0.75;
@@ -1344,7 +1351,7 @@ function rearFridgeBay(c,ink){
         const t=new THREE.Mesh(new THREE.TorusGeometry(0.7,0.25,8,18),gm);t.rotation.x=Math.PI/2;t.position.set(xo+0.75+DCDC.d/2,P.wwH+1.5+0.02,zc-2.5-DCDC.w/2-1.6);g.add(t);gs.push(t);
         parts.grommets=gs.length}
       const sp=label('Charge controller',2,ink);sp.position.set(cx,H+1.5,zOut+2);g.add(sp);parts.scc='cubby'}
-    else{const cx=xi+0.05,y0=8,zz=zOut+S.w/2+1.5;box(g,S.d,S.h,S.w,scM,cx+S.d/2,y0+S.h/2,zz);box(g,0.1,1.6,S.w-2,scr,cx+S.d+0.06,y0+S.h-2.2,zz,false);parts.scc='aisle'}}
+    else{const cx=xi+0.05,y0=8,zz=zOut+S.w/2+1.5;box(g,S.d,S.h,S.w,scM,cx+S.d/2,y0+S.h/2,zz);box(g,0.1,1.6,S.w-2,scr,cx+S.d+0.06,y0+S.h-2.2,zz,false);parts.scc='aisle'}tagNew(g,_n,'charge')}
 }
 /* the user's Hcalory Toolbox 2S Plus diesel heater: set on the ground outside when parked; its 90 mm duct goes in at the bottom of the
    passenger-side D-pillar and runs up the pillar to an outlet at the top. Size is a guess (Hcalory doesn't publish it). */
@@ -1357,7 +1364,7 @@ const LIGHT={k:0xffd9a8,read:0.5};
 function lighting(c,ink){
   const {Gp,H,C,W,L,box}=c,lay=layout(c),useStl=!!(stlGeo&&opts.stl),on=!!opts.night;
   const roofY=useStl?STL.roof:H+C,wallX=(useStl?STL.w/2:W/2+3)-0.6;
-  const g=new THREE.Group();c.root.add(g);parts.lights=g;
+  const g=new THREE.Group();c.root.add(g);parts.lights=tagE(g,'loads');
   const led=new THREE.MeshStandardMaterial({color:0xfff4e2,emissive:LIGHT.k,emissiveIntensity:on?1.4:0.12,roughness:.4});
   const bodyM=new THREE.MeshStandardMaterial({color:0x2a2d30,roughness:.6,metalness:.3});
   const runs=[];const pt=(x,y,z,i,d,par)=>{if(!on)return;const l=new THREE.PointLight(LIGHT.k,i,d,1.6);l.position.set(x,y,z);(par||g).add(l)};
@@ -1395,7 +1402,7 @@ function lighting(c,ink){
 /* v134: battery monitor display on the fixed section's aisle face at standing eye level, by the slider: the Renogy reports by Bluetooth
    only, so this is a shunt monitor's wired screen or a small tablet running the app (#107108) */
 function monitorPanel(c,ink){
-  const {Gp,H,box}=c,lay=layout(c),g=new THREE.Group();c.root.add(g);
+  const {Gp,H,box}=c,lay=layout(c),g=tagE(new THREE.Group(),'loads');c.root.add(g);
   const blk=new THREE.MeshStandardMaterial({color:0x1b1d20,roughness:.5}),scr=new THREE.MeshStandardMaterial({color:0x10324a,emissive:0x1d6fa5,emissiveIntensity:.6,roughness:.3});
   const x=-Gp/2,z=lay.slideFront-6,y=Math.min(H-4,24);
   box(g,0.35,3.4,4.6,blk,x+0.18,y,z,false);box(g,0.05,2.6,3.8,scr,x+0.38,y,z,false);
@@ -2243,12 +2250,35 @@ function build(){
   applyVis();apply();applyFridge();applyPop();if(typeof applyDoor==='function')applyDoor();
 }
 
+/* electrical-only view: objects are tagged userData.elec = 'bay' | 'charge' | 'loads' where they're built */
+function tagE(o,k){if(o)o.userData.elec=k;return o}
+function tagNew(par,n0,k){for(let i=n0;i<par.children.length;i++)tagE(par.children[i],k)}
+let ghostM=null,ghostL=null;
+function elecIso(){
+  if(!opts.elecOnly||!root)return;
+  const on={bay:opts.eBay,charge:opts.eCharge,loads:opts.eLoads};
+  if(!ghostM){ghostM=new THREE.MeshBasicMaterial({color:0x8a9096,transparent:true,opacity:.05,depthWrite:false});
+    ghostL=new THREE.LineBasicMaterial({color:0x8a9096,transparent:true,opacity:.16,depthWrite:false})}
+  if(parts.van)parts.van.visible=true;
+  const walk=(o,k)=>{const kk=o.userData.elec||k;let any=false;
+    if(kk){const show=!!on[kk];o.visible=show;return show}
+    o.children.forEach(ch=>{if(walk(ch,null))any=true});
+    if(o.isMesh||o.isLineSegments||o.isLine){
+      if(any){o.visible=true;if(o.isMesh)o.material=ghostM;else o.material=ghostL;return true}
+      if(!opts.eGhost||o.isSprite){o.visible=false;return false}
+      o.visible=true;o.material=o.isMesh?ghostM:ghostL;return false}
+    if(o.isSprite||o.isLight){o.visible=false;return false}
+    if(o.isGroup||o.isObject3D){if(any)o.visible=true;else if(!opts.eGhost)o.visible=false}
+    return any};
+  root.children.forEach(ch=>walk(ch,null));
+}
 function applyVis(){
   $('extBtn').textContent=opts.van?'Hide van':'Show van';
   if(!parts.van)return;parts.van.visible=opts.van;(parts.pdims||[]).forEach(g=>g.visible=opts.dims);parts.cush.visible=opts.matt;parts.dims.visible=opts.dims;
   parts.counterMats.forEach(mm=>{mm.transparent=opts.xray;mm.opacity=opts.xray?.28:1;mm.depthWrite=!opts.xray;mm.needsUpdate=true});
   parts.slotHi.opacity=opts.xray?.45:0;
   (parts.drawers||[]).forEach(d=>d.g.position.x=opts.dopen?d.dx:0);
+  elecIso();
 }
 
 function apply(){
@@ -2702,6 +2732,9 @@ $('t-alarms').addEventListener('change',e=>{opts.alarms=e.target.checked;build()
 $('d-jugType').addEventListener('change',rebuildAll);
 $('d-popStyle').addEventListener('change',rebuildAll);$('d-fanAt').addEventListener('change',rebuildAll);$('d-carSeat').addEventListener('change',rebuildAll);$('d-popSpan').addEventListener('change',rebuildAll);$('paint').addEventListener('change',rebuildAll);$('wheel').addEventListener('change',rebuildAll);
 $('t-ghost').addEventListener('change',e=>{opts.ghost=e.target.checked;build();report()});
+$('t-elecOnly').addEventListener('change',e=>{opts.elecOnly=e.target.checked;$('elecSub').style.display=opts.elecOnly?'':'none';
+  if(opts.elecOnly&&!opts.elec){opts.elec=true;$('t-elec').checked=true}build();report()});
+[['t-eBay','eBay'],['t-eCharge','eCharge'],['t-eLoads','eLoads'],['t-eGhost','eGhost']].forEach(([id,k])=>$(id).addEventListener('change',e=>{opts[k]=e.target.checked;build();report()}));
 /* Hide van hides the whole van: the painted exterior, your T150 shell, its interior trim and the pop top; the build stays */
 $('extBtn').addEventListener('click',()=>{$('t-van').click()});
 $('d-tallEnd').addEventListener('change',rebuildAll);
