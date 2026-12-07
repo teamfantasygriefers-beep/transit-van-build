@@ -156,9 +156,9 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
         <h2 id="sumTitle">Build summary</h2>
         <h3>A camper for three in a 148″ low-roof Transit: two 80/20 runs, a 69″ crosswise bed, a pop-top bed and a 314 Ah house system</h3>
         <p class="lead">This pulls together the model above, the project research and about 2,500 Sprinter-Source threads, filtered for what applies to a Transit. Open any system below for its numbers, rules and open questions.</p>
-        <p class="stamp">As of Dec 6, 2026 · model v197</p>
+        <p class="stamp">As of Dec 6, 2026 · model v198</p>
         <nav class="sumnav" aria-label="Summary sections">
-          <a href="#sum-glance">At a glance</a><a href="#sum-beds">Beds</a><a href="#sum-frame">Cabinets + 80/20</a><a href="#sum-elec">Electrical</a><a href="#sum-charge">Charging</a><a href="#sum-loads">12 V loads</a><a href="#sum-heat">Heat + air</a><a href="#sum-kitchen">Kitchen + water</a><a href="#sum-pop">Pop top</a><a href="#sum-safety">Safety</a><a href="#sum-forums">Forum lessons</a><a href="#sum-open">Open items</a>
+          <a href="#sum-glance">At a glance</a><a href="#sum-beds">Beds</a><a href="#sum-frame">Cabinets + 80/20</a><a href="#sum-elec">Electrical</a><a href="#sum-charge">Charging</a><a href="#sum-loads">12 V loads</a><a href="#sum-heat">Heat + air</a><a href="#sum-kitchen">Kitchen + water</a><a href="#sum-pop">Pop top</a><a href="#sum-safety">Safety</a><a href="#sum-forums">Forum lessons</a><a href="#sum-drawers">Build the drawers</a><a href="#sum-open">Open items</a>
         </nav>
 
         <div class="figs">
@@ -453,6 +453,102 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
             </ul>
           </div>
         </details>
+
+    <details id="sum-drawers">
+      <summary>Build the drawers<span>step-by-step: boxes, slides, fronts, latches</span></summary>
+      <div class="body">
+        <p>Every drawer is a ½″ Baltic birch box on 14″ full-extension side-mount slides that bolt straight to the 1515 rails, with a ¾″ ply overlay front and a Southco slam latch that catches in the frame. Measure each opening in the finished frame and size the box from it: the frame is the reference, not the drawing.</p>
+        <figure class="drawfig">
+          <svg viewBox="0 0 760 340" role="img" aria-label="Each drawer box is 1 inch narrower than its opening, half an inch per slide" font-size="13" style="font-family:var(--body)">
+            <defs><marker id="dr-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
+            <text x="24" y="26" font-size="15" font-weight="600" fill="var(--ink)">Each box is 1″ narrower than its opening: ½″ per slide</text>
+            <text x="24" y="44" font-size="11.5" fill="var(--muted)">Front view of one drawer with its front removed, to scale for a 22″ opening</text>
+            <g fill="var(--bg)" stroke="var(--muted)" stroke-width="1.25">
+              <rect x="220" y="83" width="450" height="27" rx="2"/>
+              <rect x="220" y="290" width="450" height="27" rx="2"/>
+              <rect x="220" y="186.5" width="27" height="27" rx="2"/>
+              <rect x="643" y="186.5" width="27" height="27" rx="2"/>
+            </g>
+            <g fill="var(--muted)" fill-opacity="0.35" stroke="var(--muted)" stroke-width="1">
+              <rect x="247" y="186.9" width="9" height="26.3"/>
+              <rect x="634" y="186.9" width="9" height="26.3"/>
+            </g>
+            <g fill="var(--accent)" fill-opacity="0.14" stroke="var(--accent)" stroke-width="2">
+              <rect x="256" y="128" width="9" height="144"/>
+              <rect x="625" y="128" width="9" height="144"/>
+              <rect x="260.5" y="258.5" width="369" height="4.5" stroke-width="1.25"/>
+            </g>
+            <rect x="265" y="128" width="360" height="130" fill="var(--accent)" fill-opacity="0.05" stroke="none"/>
+            <text x="445" y="196" text-anchor="middle" font-weight="600" fill="var(--ink)">Box width = opening − 1″</text>
+            <text x="445" y="214" text-anchor="middle" font-size="11.5" fill="var(--muted)">box depth = slide length (14″)</text>
+            <text x="274" y="146" font-size="11.5" fill="var(--muted)">½″ each side for the slide</text>
+            <g stroke="var(--muted)" stroke-width="1" fill="none">
+              <path d="M247 70H643" marker-start="url(#dr-arrow)" marker-end="url(#dr-arrow)"/>
+              <path d="M247 64V76M643 64V76"/>
+              <path d="M186 150H256"/>
+              <path d="M186 188H247"/>
+              <path d="M186 228L220 206"/>
+              <path d="M186 268L262 261"/>
+              <path d="M684 110V128" marker-start="url(#dr-arrow)" marker-end="url(#dr-arrow)"/>
+              <path d="M684 272V290" marker-start="url(#dr-arrow)" marker-end="url(#dr-arrow)"/>
+            </g>
+            <text x="445" y="62" text-anchor="middle" font-size="11.5" fill="var(--muted)">Opening: rail face to rail face (measure, don't trust the drawing)</text>
+            <text x="24" y="154" font-size="12" fill="var(--ink)">½″ ply box side</text>
+            <text x="24" y="192" font-size="12" fill="var(--ink)">Side-mount slide, 1.46″</text>
+            <text x="24" y="232" font-size="12" fill="var(--ink)">1515 rail, front to back</text>
+            <text x="24" y="272" font-size="12" fill="var(--ink)">¼″ bottom in a dado</text>
+            <text x="694" y="123" font-size="11.5" fill="var(--muted)">≈ 1″ clear</text>
+            <text x="694" y="285" font-size="11.5" fill="var(--muted)">≈ 1″ clear</text>
+            <text x="445" y="104" text-anchor="middle" font-size="11.5" fill="var(--muted)">rail or counter above</text>
+            <text x="445" y="308" text-anchor="middle" font-size="11.5" fill="var(--muted)">rail below</text>
+          </svg>
+          <figcaption>The 1.46″ slide sits on the 1½″ rail face with no spacer, so the box side lands exactly ½″ in from each rail. Leave about 1″ above and below the box so it clears the rails and lifts out.</figcaption>
+        </figure>
+
+        <h4>What the model calls for</h4>
+        <div class="tablewrap"><table><thead><tr><th>Where</th><th>Drawers</th><th>Box size (W × D × H)</th><th>Hardware</th></tr></thead><tbody>
+          <tr><td>Slide-out section, front 24″ column</td><td>3</td><td>20¾ × 14 × 8¼″ (top), 20¾ × 14 × 9¾″ (two lower)</td><td>14″ slides; top drawer starts 6¼″ under the counter, below the counter's slide hardware</td></tr>
+          <tr><td>Fixed 24″ section at the slider</td><td>3 fronts, 23½ × 7¹⁄₁₆″</td><td>Opening − 1″ wide; the lowest one 10″ shorter for the pump bay</td><td>14½″ or shorter slides; jug tray below on 150 lb locking slides</td></tr>
+          <tr><td>Driver-side drawer stack</td><td>Per stack</td><td>24 × 16½ × 27″ stack; size each box from its opening</td><td>14″ slides on stack rails</td></tr>
+          <tr><td>Over the wheel wells</td><td>3 lift-out bins</td><td>21¼ × 5½ × 7¼–8¾″</td><td>No slides: only 5½″ deep. Bins on a fixed shelf (or tip-out fronts)</td></tr>
+        </tbody></table></div>
+
+        <h4>Materials and tools</h4>
+        <ul>
+          <li>½″ Baltic birch for sides, front and back; ¼″ ply bottoms (½″ under heavy loads); ¾″ ply for fronts.</li>
+          <li>14″ full-extension side-mount slides, Accuride 3732 class (1.46″ tall, ½″ side space, 100 lb a pair). Locking slides, or rely on the latch; no soft-close, which fights the latch.</li>
+          <li>#8-32 drop-in T-nuts with pan or button heads, 4 per slide (32 in the cut list); #8 or 6 mm Euro screws for the box side.</li>
+          <li>Southco M1-64 flush-pull slam latches (black plastic, for ¾″ fronts, 2″ hole): 9 in the cut list, including the tall cabinet doors.</li>
+          <li>Wood glue, 1″ brads or #6 × 1″ screws, clear silicone bumpers, double-sided tape, a 2″ Forstner bit, a square, and a router or table saw for the dado.</li>
+        </ul>
+
+        <h4>Steps</h4>
+        <ol>
+          <li><b>Measure each opening</b> in the finished frame: clear width between the two slide rails (rail face to rail face), clear height between the rails above and below, and depth from the front face rail to the back. Write it on masking tape on the rail.</li>
+          <li><b>Size the box.</b> Width = opening − 1″. Depth = 14″ (the slide length). Height = clear opening height − about 2″, so there's roughly 1″ above and below.</li>
+          <li><b>Cut the parts.</b> Two sides at depth × height. Front and back at (box width − 1″) × height, so they fit between the sides. Bottom at (box width − ½″) × (depth − ½″) for a ¼″ dado on all four sides.</li>
+          <li><b>Cut the dado</b>: ¼″ wide, ¼″ deep, ½″ up from the bottom edge on all four parts. That keeps the bottom clear of the slide and lets the box sit on any shelf.</li>
+          <li><b>Assemble</b> with glue and brads or screws, bottom floating in the dado with a few dabs of glue. Check square by measuring both diagonals; they must match within 1⁄32″ or the slides will bind.</li>
+          <li><b>Mount the cabinet half of each slide on the rails.</b> Drop T-nuts into the rail's inner slot, set the slide at the same height on both sides (measure up from the floor rail, or cut a spacer block), and screw through the slotted holes first. Keep the front of the slide about 1⁄16″ behind the face rail's front.</li>
+          <li><b>Mount the drawer half on the box sides</b>, parallel to the bottom edge and flush with the box front. A ¾″ spacer under the slide while you screw keeps both sides identical.</li>
+          <li><b>Hang and test.</b> The drawer should glide full travel and close square. If it binds, loosen the slotted-hole screws, square it, then add the round-hole screws. Check the screw heads clear the slide's ball cage.</li>
+          <li><b>Make the front.</b> ¾″ ply overlaying the face rails by about ⅜″ on each side, with ⅛″ gaps between neighbouring fronts. Stick it on with double-sided tape, open the drawer, and screw through the box front from inside with four #8 × 1″ screws.</li>
+          <li><b>Fit the latch.</b> Bore the 2″ hole where the latch's catch will hook behind the 15-series slot of the face rail above or beside it, so there's no separate strike. Set the catch so it pulls the front against the bumpers with a little preload.</li>
+          <li><b>Stop the rattles.</b> Clear silicone bumpers on the back of each front near the corners (warm them first so they stick). If a latch rattles, pad its catch with a bit of rubber.</li>
+          <li><b>Finish.</b> Round or edge-band the fronts, seal all ply (inside too, against damp), and add rubber liner so contents don't slide and clatter.</li>
+        </ol>
+
+        <h4>Things to watch</h4>
+        <ul>
+          <li>Every drawer needs a positive latch or locking slides: a loaded drawer that opens in a hard stop becomes a projectile.</li>
+          <li>Both sides of every drawer need a rail. The model adds a wall-side post at every column line for this; fit the first T-nut, then slide the rest under the slide's holes.</li>
+          <li>Drawers over the wheel wells lose about 9¼″ of depth; those become lift-out bins rather than slides.</li>
+          <li>In the slide-out bed section, the counter's 3″ slides fill the top 4½″, so the top drawer starts 6¼″ below the counter behind a lowered face rail at 22½″.</li>
+          <li>The drawers in the battery bay column come out entirely: that column is behind an unbolting vented panel.</li>
+          <li>Keep heavy things in the lower drawers: the slides are rated 100 lb a pair.</li>
+        </ul>
+      </div>
+    </details>
 
         <details id="sum-open" open>
           <summary>Open items<span>what's still needed</span></summary>
