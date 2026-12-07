@@ -152,12 +152,15 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
           .summary .body td:first-child{font-weight:500}
           .summary .open{list-style:none;padding-left:0}
           .summary .open li::before{content:"☐ ";color:var(--accent)}
-          .summary .stamp{font-family:var(--mono);font-size:12px;color:var(--muted)}
+          .summary .bomnote{font-size:12.5px;color:var(--muted);margin:0}
+      .summary .bom a{color:var(--accent);font-weight:600;white-space:nowrap}
+      .summary .bom td:nth-child(3){color:var(--muted)}
+      .summary .stamp{font-family:var(--mono);font-size:12px;color:var(--muted)}
         </style>
         <h2 id="sumTitle">Build summary</h2>
         <h3>A camper for three in a 148″ low-roof Transit: two 80/20 runs, a 69″ crosswise bed, a pop-top bed and a 314 Ah house system</h3>
-        <p class="lead">This pulls together the model above, the project research and about 2,500 Sprinter-Source threads, filtered for what applies to a Transit. Open any system below for its numbers, rules and open questions.</p>
-        <p class="stamp">As of Dec 6, 2026 · model v201</p>
+        <p class="lead">This pulls together the model above, the project research and about 2,500 Sprinter-Source threads, filtered for what applies to a Transit. Open any system below for its numbers, rules, open questions and a bill of materials with Amazon links.</p>
+        <p class="stamp">As of Dec 6, 2026 · model v202</p>
         <nav class="sumnav" aria-label="Summary sections">
           <a href="#sum-glance">At a glance</a><a href="#sum-beds">Beds</a><a href="#sum-frame">Cabinets + 80/20</a><a href="#sum-elec">Electrical</a><a href="#sum-charge">Charging</a><a href="#sum-loads">12 V loads</a><a href="#sum-heat">Heat + air</a><a href="#sum-kitchen">Kitchen + water</a><a href="#sum-pop">Pop top</a><a href="#sum-safety">Safety</a><a href="#sum-forums">Forum lessons</a><a href="#sum-bedbuild">Build the bed</a><a href="#sum-drawers">Build the drawers</a><a href="#sum-faces">Wood faces</a><a href="#sum-open">Open items</a>
         </nav>
@@ -3458,6 +3461,179 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(rebuild);
 const h=location.hash.slice(1);if(SOLS[h])sol=h;
 readInputs();renderSol();build();report();resize();setView('v-34',true);requestAnimationFrame(loop);
 document.querySelectorAll('.sumnav a').forEach(a=>a.addEventListener('click',()=>{const d=document.querySelector(a.getAttribute('href'));if(d&&d.tagName==='DETAILS')d.open=true}));
+/* Bill of materials per build-summary section: Amazon search links (not product pages), 80/20 extrusion and its fasteners excluded */
+{const BOM={
+'sum-beds':[
+['3″ foam mattress pads (cut to fit)','4','3 inch high density foam mattress topper','Downstairs bed, 69″ crosswise in 4 pieces'],
+['Pop-top mattress, 3″','1','3 inch foam mattress topper full','53 × 76″ placeholder: confirm the real size'],
+['Anti-condensation mattress underlay','2','anti condensation mattress underlay mesh','Under both mattresses'],
+['Bed-edge safety mesh barrier','1','bunk bed safety net mesh guard rail','20″ high, no openings over 3½″'],
+['Folding two-step stool, wide base','1','folding 2 step stool wide base non slip','Passing your son up to the top bed'],
+['Leveling blocks','1 set','RV leveling blocks','Park head-high'],
+],
+'sum-frame':[
+['1½″ butcher block countertop','as needed','1.5 inch butcher block countertop','Counters, flap, fixed top, fridge bay top (≈130 lb total)'],
+['Butcher block finish / sealer','1','butcher block oil finish','Seal both faces and all edges'],
+['M12 × 1.5 class 10.9 bolts','8+','M12 x 1.5 class 10.9 hex bolt','Floor anchors into factory seat mounts; length to suit'],
+['Steel U-brackets for floor anchors','8','heavy duty steel U bracket','Over the 1515 floor rail at each anchor'],
+['G10 / FR4 sheet, ¼″ (thermal-break pads)','1','G10 FR4 sheet 1/4 inch','14 pads under anchors and post feet'],
+['EPDM rubber strip, ⅛″','1 roll','EPDM rubber strip adhesive 1/8 inch','Behind wall rails and unbolted rests'],
+['Medium-strength threadlocker','1','Loctite 243 blue threadlocker',''],
+['Rubber corner guards','6','rubber corner guards furniture clear','Aisle-side corners'],
+],
+'sum-elec':[
+['Renogy Reserve Mini Smart 314 Ah battery','1','Renogy 314Ah smart lithium battery self-heating',''],
+['2000 W pure sine inverter, 12 V','1','2000W pure sine wave inverter 12V',''],
+['Class T fuse 250 A with holder','1','Blue Sea Class T fuse block 250A','Within 7″ of the battery positive'],
+['Battery disconnect switch','1','Blue Sea m-series battery switch',''],
+['Battery shunt / monitor','1','Victron SmartShunt 500A','Or Renogy\'s shunt with a wired display'],
+['Power post / bus bar','2','Blue Sea PowerBar 600A bus bar','Positive and negative'],
+['2/0 AWG pure copper cable, red + black','≈10 ft each','2/0 AWG pure copper welding cable','Never copper-clad aluminum'],
+['2/0 copper lugs, M8 / 5/16″','14','2/0 AWG copper lugs 5/16','7 high-current joints'],
+['Hydraulic lug crimper','1','hydraulic lug crimper 2/0',''],
+['Adhesive-lined heat shrink','1 kit','adhesive lined heat shrink tubing',''],
+['80 mm 12 V fan + thermostat switch','1 + 1','80mm 12V fan','35–40 °C switch-on: search "12V thermostat switch module"'],
+['Phenolic / FR4 backer board','1','phenolic sheet 1/4 inch','Behind fuses, switch, shunt, inverter'],
+['Steel angle + 5/16″ threaded rod, nylocks','1 set','5/16 threaded rod stainless with nylock nuts','Battery cradle and hold-down bar'],
+['Insulated wrench, 13 mm','1','insulated wrench 13mm',''],
+['Pre-charge resistor','1','battery precharge resistor','If the BMS trips on connection'],
+],
+'sum-charge':[
+['Victron Orion XS 12/12-50 DC-DC charger','1','Victron Orion XS 12/12 50A',''],
+['4 AWG pure copper wire, red + black','15 ft each','4 AWG pure copper marine wire','CCP2 to the cubby'],
+['4 AWG copper lugs','8','4 AWG copper lugs 5/16',''],
+['MRBF / MIDI fuse + holder','2','MRBF terminal fuse block','Both ends of the DC-DC feed'],
+['Split loom, ¾″','25 ft','split loom wire tubing 3/4 inch',''],
+['Rubber grommet kit','1','rubber grommet kit assortment',''],
+['200 W 12 V solar panel','1','Renogy 200W 12V solar panel',''],
+['Renogy Rover 30 A MPPT controller','1','Renogy Rover 30A MPPT',''],
+['2-pole DC breaker for solar','1','2 pole DC breaker solar',''],
+['40 A fuse + holder (controller to bus)','1','MIDI fuse holder 40A',''],
+['8 AWG wire, controller to bus','10 ft','8 AWG pure copper wire',''],
+['Solar cable + MC4 extension','1','10 AWG solar extension cable MC4',''],
+['Roof cable entry gland','1','solar cable entry gland','Points sideways, never up'],
+['Rubber mounting pads','4','rubber isolator pads',''],
+['Tef-Gel anti-seize','1','Tef-Gel anti seize','Stainless into aluminum'],
+['DC clamp multimeter','1','DC clamp meter multimeter','Panel test and commissioning'],
+],
+'sum-loads':[
+['12-circuit fuse block with negative bus','1','Blue Sea 12 circuit fuse block negative bus',''],
+['MIDI fuse 80 A + holder','1','MIDI fuse holder 80A','Fuse block feed'],
+['ATC/ATO blade fuse assortment','1','ATC blade fuse assortment',''],
+['Tinned marine wire, 10/12/14 AWG','as needed','tinned marine wire 12 AWG duplex',''],
+['USB-C PD 60 W outlets, 12–24 V','2','12V USB C PD 60W outlet panel mount',''],
+['LED strip, warm white 2700–3000 K, 12 V','≈31 ft','12V LED strip 2700K low density',''],
+['Aluminum LED channel','as needed','aluminum LED channel diffuser',''],
+['12 V LED dimmers','2','12V LED dimmer switch',''],
+['12 V LED reading lights','3','12V LED reading light RV',''],
+['Amber courtesy light, 12 V','1','12V amber LED courtesy light','By the slider step'],
+['Anderson Powerpole kit','1','Anderson Powerpole 30A kit','Fridge connection'],
+['Heat-shrink ring terminal kit','1','heat shrink ring terminal kit',''],
+['Heat-shrink wire labels','1','heat shrink wire labels printable',''],
+['Battery display (optional)','1','Victron BMV-712','Wired display at standing eye height'],
+],
+'sum-heat':[
+['Hcalory Toolbox 2S Plus diesel heater','1','Hcalory diesel heater toolbox 8kW',''],
+['90 mm heater duct hose','as needed','90mm diesel heater duct hose','Up the passenger D-pillar'],
+['90 mm duct outlet vent','1','90mm diesel heater air outlet vent',''],
+['Diesel anti-gel additive','1','diesel anti gel additive',''],
+['Anti-vibration rubber mat','1','anti vibration rubber mat',''],
+['MaxxFan Deluxe roof fan','1','MaxxFan Deluxe 7500K',''],
+['Butyl tape','1 roll','butyl tape RV roof',''],
+['4″ louvered floor vents with screens','2','4 inch round louvered vent with screen',''],
+['3M Thinsulate SM600L','1 roll','3M Thinsulate SM600L',''],
+['Fish tape, 25 ft','1','fish tape 25 ft','Pulling Thinsulate into pillars'],
+['Infrared thermometer','1','infrared thermometer',''],
+['1″ closed-cell foam sheet (fan plug)','1','1 inch closed cell foam sheet',''],
+['Insulated window covers for Transit','1 set','Ford Transit window insulation covers',''],
+],
+'sum-kitchen':[
+['Roam Rugged Case 95L','1','Roam Rugged Case 95L',''],
+['20 lb propane cylinder','1','20 lb propane tank','Rides outside or in a vented locker'],
+['Propane hose, 12 ft','1','propane hose 12 ft adapter',''],
+['5/16-18 eye nuts','2','5/16-18 eye nut stainless','Case strap anchors'],
+['1″ cam-buckle straps, 500 lb+','4','1 inch cam buckle strap 500 lb','Case and water jug'],
+['ICECO BF65 fridge','1','ICECO BF65',''],
+['1½″ cam-buckle strap','1','1.5 inch cam buckle strap','Over the fridge body'],
+['½″ rigid foam board','1','1/2 inch rigid foam insulation board','Fridge bay top'],
+['11 gal water jug','1','11 gallon water jug',''],
+['Locking tray slides, 150 lb, 12″','1 pair','heavy duty locking drawer slides 12 inch 150 lb','Jug tray'],
+['Shurflo 4008 pump','1','Shurflo 4008-101-A65',''],
+['Inline strainer','1','Shurflo inline strainer',''],
+['Jug cap with dip tube and barb','1','water jug cap dip tube 3/8 barb',''],
+['3/8″ quick disconnect','1','3/8 quick disconnect water hose fitting',''],
+['½″ PEX-A tubing + fittings','1','1/2 PEX-A tubing',''],
+['Braided potable hose, 12–18″','1','braided potable water hose 1/2 inch',''],
+['Accumulator','1','Shurflo 182-200 accumulator',''],
+['Exterior quick-connect spray port','1','RV exterior shower quick connect port',''],
+['½″ ball valve','1','1/2 inch ball valve brass',''],
+['12 V lighted rocker switch','1','12V lighted rocker switch waterproof','Pump switch'],
+['Coiled hose and trigger wand','1','coiled hose spray wand',''],
+],
+'sum-pop':[
+['Toggle-switch safety cover','1','toggle switch safety cover','Lift switch, out of your son\'s reach'],
+['Sealed lever microswitch','1','waterproof lever microswitch','Top-down sensor'],
+['12 V piezo buzzer','1','12V piezo buzzer',''],
+['12 V relay with socket','1','12V 5 pin relay with socket',''],
+['Add-a-circuit fuse tap','1','add a circuit fuse tap','Ignition feed for the warning'],
+['Rubber seal conditioner','1','rubber seal conditioner',''],
+['Canvas waterproofing spray','1','canvas waterproofing spray',''],
+],
+'sum-safety':[
+['CO alarms, UL 2034, battery','2','battery carbon monoxide detector UL 2034','Downstairs and upstairs'],
+['Propane / LP gas alarm, UL 1484, 12 V','1','12V RV propane LP gas detector',''],
+['Fire extinguisher 1-A:10-B:C+ with bracket','1','1-A:10-B:C fire extinguisher vehicle bracket',''],
+['Lithium jump starter, ≈1,000 A','1','lithium jump starter 1000A',''],
+['D-ring tie-down + 1″ strap with hook','1','D ring tie down','Slider hold-open strap'],
+],
+'sum-bedbuild':[
+['1½″ butcher block','3 pieces','1.5 inch butcher block countertop','Counter 16½ × 48″, flap 15⅜ × 47¾″, driver counter 16½ × 48″'],
+['¾″ birch plywood','1 sheet','3/4 birch plywood','Fold panel 20½ × 44¾″ + battens'],
+['Heavy-duty locking slides, 500 lb','1 pair','heavy duty locking drawer slides 500 lb','3″ × ¾″, long enough for your travel'],
+['Stainless piano hinges, 48″','2','stainless steel piano hinge 48 inch','Cut to 47″ and 44¾″'],
+['#8 × ⅝″ stainless screws','1 box','#8 x 5/8 stainless wood screws','Every hinge hole'],
+['Draw latches','2','stainless draw latch toggle','Panel to lip rail'],
+['Spring index plungers, ⅜″, lock-out','2','spring plunger 3/8 pull knob lock out','Counter lock'],
+['Hanging bins, ≈11″ wide','6','hanging storage bins','On the panel\'s back'],
+['Adjustable center legs (optional)','2','adjustable table leg','For 1″ block or while climbing in'],
+],
+'sum-drawers':[
+['½″ Baltic birch plywood','as needed','1/2 baltic birch plywood','Box sides, fronts, backs'],
+['¼″ Baltic birch plywood','as needed','1/4 baltic birch plywood','Bottoms'],
+['¾″ birch plywood','as needed','3/4 birch plywood','Drawer fronts'],
+['14″ full-extension side-mount slides (Accuride class)','4 pairs','Accuride 14 inch full extension drawer slides','100 lb a pair, no soft-close'],
+['#8-32 button-head screws, stainless','1 box','8-32 button head screws stainless',''],
+['Southco M1-64 slam latches','9','Southco M1-64 latch','2″ hole, ¾″ fronts'],
+['Clear silicone bumpers','1 pack','clear silicone bumper pads',''],
+['Wood glue','1','Titebond III wood glue',''],
+['18-gauge brad nails, 1″','1 box','18 gauge brad nails 1 inch',''],
+['2″ Forstner bit','1','2 inch Forstner bit',''],
+['Double-sided woodworking tape','1','double sided woodworking tape',''],
+['Birch edge banding','1 roll','birch edge banding iron on',''],
+['Non-slip drawer liner','1 roll','rubber drawer liner non slip',''],
+],
+'sum-faces':[
+['¼″ Baltic birch plywood','as needed','1/4 baltic birch plywood','In-slot and inset panels'],
+['½″ / ¾″ birch plywood','as needed','1/2 birch plywood','Overlay panels'],
+['tesa / thin felt edge tape','1 roll','tesa 51608 tape','Stops in-slot rattles'],
+['Button Fix panel fasteners','1 pack','Button Fix panel fastener','Use with 4 mm spacers on 15 series'],
+['1″ neodymium cup magnets + steel plates','1 set','1 inch neodymium countersunk cup magnet','Alternative removable mount'],
+['Stainless finish washers','1 pack','stainless finish washer #10',''],
+['Closed-cell foam tape, ⅛″','1 roll','1/8 closed cell foam tape',''],
+['Aluminum angle, ½″','as needed','1/2 inch aluminum angle','Inset panel supports'],
+['Blum face-frame hinges + plates','as needed','Blum 71B453T','With 175L6030.21 face-frame plates'],
+['Wood sealer','1','water based polyurethane',''],
+],
+};
+const q=s=>'https://www.amazon.com/s?k='+encodeURIComponent(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+for(const [id,rows] of Object.entries(BOM)){
+  const body=document.querySelector('#'+id+' .body');if(!body)continue;
+  const h=document.createElement('div');
+  h.innerHTML='<h4>Bill of materials</h4><p class="bomnote">Links open an Amazon search for each item; 80/20 extrusion, connectors and T-nuts are on the Cut list card.</p><div class="tablewrap"><table class="bom"><thead><tr><th>Item</th><th>Qty</th><th>Notes</th><th>Amazon</th></tr></thead><tbody>'+rows.map(([n,qt,s,no])=>'<tr><td>'+esc(n)+'</td><td class="n">'+esc(qt)+'</td><td>'+esc(no)+'</td><td><a href="'+q(s)+'" target="_blank" rel="noopener">Search</a></td></tr>').join('')+'</tbody></table></div>';
+  h.style.cssText='display:flex;flex-direction:column;gap:8px';
+  body.appendChild(h);
+}}
 /* the attached Transit shell (T150.stl), converted to inches with the 3D "FRONT" text removed */
 (function(){const V=[96.25,7.25,2.45,87.25,0,10.25,87.25,7.25,10.25,87.25,0,10.25,96.25,7.25,2.45,96.25,0,2.45,87.25,7.25,10.25,71,0,10.25,71,7.25,10.25,71,0,10.25,87.25,7.25,10.25,87.25,0,10.25,96.25,7.25,2.45,96.25,0,0,96.25,0,2.45,96.25,0,0,96.25,7.25,2.45,96.25,7.25,0,96.25,7.25,2.45,62,7.25,0,96.25,7.25,0,62,7.25,0,96.25,7.25,2.45,62,7.25,2.45,62,7.25,2.45,96.25,7.25,2.45,87.25,7.25,10.25,62,7.25,2.45,87.25,7.25,10.25,71,7.25,10.25,62,7.25,0,62,0,2.45,62,0,0,62,0,2.45,62,7.25,0,62,7.25,2.45,71,7.25,10.25,62,0,2.45,62,7.25,2.45,62,0,2.45,71,7.25,10.25,71,0,10.25,57.36,2.5,7.5,53.86,2.5,0,57.36,2.5,0,53.86,2.5,0,57.36,2.5,7.5,53.86,2.5,7.5,57.36,0.53,18,57.36,0,0,57.36,0,18,57.36,0,0,57.36,0.53,18,57.36,0.49,11.5,57.36,0.49,11.5,57.36,2.5,0,57.36,0,0,57.36,2.5,0,57.36,0.49,11.5,57.36,2.5,7.5,57.36,0.53,18,53.86,0,18,53.86,0.53,18,53.86,0,18,57.36,0.53,18,57.36,0,18,53.86,0,0,53.86,0.49,11.5,53.86,0,18,53.86,0.49,11.5,53.86,0,0,53.86,2.5,0,53.86,0.49,11.5,53.86,2.5,0,53.86,2.5,7.5,53.86,0.53,18,53.86,0,18,53.86,0.49,11.5,57.36,0.49,11.5,53.86,2.5,7.5,57.36,2.5,7.5,53.86,2.5,7.5,57.36,0.49,11.5,53.86,0.49,11.5,57.36,0.53,18,53.86,0.49,11.5,57.36,0.49,11.5,53.86,0.49,11.5,57.36,0.53,18,53.86,0.53,18,57.71,69.2,27.5,62,69.2,0,57.71,69.2,0,62,69.2,0,57.71,69.2,27.5,62,69.2,2.45,62,69.2,2.45,57.71,69.2,27.5,71,69.2,10.25,71,69.2,10.25,57.71,69.2,27.5,87.25,69.2,10.25,96.25,69.2,2.45,115.9,69.2,0,96.25,69.2,0,115.9,69.2,0,96.25,69.2,2.45,115.9,69.2,27.5,115.9,69.2,27.5,96.25,69.2,2.45,87.25,69.2,10.25,115.9,69.2,27.5,87.25,69.2,10.25,57.71,69.2,27.5,115.9,0,28,96.25,0,0,115.9,0,0,96.25,0,0,115.9,0,28,96.25,0,2.45,96.25,0,2.45,115.9,0,28,87.25,0,10.25,87.25,0,10.25,115.9,0,28,71,0,10.25,62,0,2.45,57.73,0,0,62,0,0,57.73,0,0,62,0,2.45,57.73,0,28,57.73,0,28,62,0,2.45,71,0,10.25,57.73,0,28,71,0,10.25,115.9,0,28,57.73,0,28,57.36,0,0,57.73,0,0,57.36,0,0,57.73,0,28,57.36,0,18,57.36,0,18,57.73,0,28,53.86,0,18,53.86,0,18,0,0,0,53.86,0,0,0,0,0,53.86,0,18,0,0,28,0,0,28,53.86,0,18,57.73,0,28,0,69.2,-3.74,0,60.2,0,0,60.2,-3.74,0,60.2,0,0,69.2,-3.74,0,66,55,0,66,55,0,69.2,-3.74,0,69.2,27.5,0,60.2,0,0,0,28,0,0,0,0,0,28,0,60.2,0,0,3.2,55,0,3.2,55,0,60.2,0,0,66,55,57.71,66,55,115.9,69.2,27.5,57.71,69.2,27.5,115.9,69.2,27.5,57.71,66,55,115.9,66,55,42,69.2,-3.74,0,60.2,-3.74,0,69.2,-3.74,0,60.2,-3.74,42,69.2,-3.74,37.5,60.2,-3.74,37.5,60.2,-3.74,42,69.2,-3.74,38.09,60.24,-3.74,38.09,60.24,-3.74,42,69.2,-3.74,38.66,60.35,-3.74,38.66,60.35,-3.74,42,69.2,-3.74,39.22,60.54,-3.74,39.22,60.54,-3.74,42,69.2,-3.74,39.75,60.8,-3.74,39.75,60.8,-3.74,42,69.2,-3.74,40.24,61.13,-3.74,40.24,61.13,-3.74,42,69.2,-3.74,40.68,61.52,-3.74,40.68,61.52,-3.74,42,69.2,-3.74,41.07,61.96,-3.74,41.07,61.96,-3.74,42,69.2,-3.74,41.4,62.45,-3.74,41.4,62.45,-3.74,42,69.2,-3.74,41.66,62.98,-3.74,41.66,62.98,-3.74,42,69.2,-3.74,41.85,63.54,-3.74,41.85,63.54,-3.74,42,69.2,-3.74,41.96,64.11,-3.74,41.96,64.11,-3.74,42,69.2,-3.74,42,64.7,-3.74,115.9,69.2,0,96.25,61.96,-0,96.25,69.2,0,96.25,61.96,-0,115.9,69.2,0,96.25,7.25,0,96.25,7.25,0,115.9,69.2,0,96.25,0,0,96.25,0,0,115.9,69.2,0,115.9,0,0,96.25,61.96,-0,62,7.25,0,62,61.96,-0,62,7.25,0,96.25,61.96,-0,96.25,7.25,0,57.71,69.2,0,57.36,66.68,0,57.36,69.2,0,57.36,66.68,0,57.71,69.2,0,57.36,2.5,0,57.36,2.5,0,57.71,69.2,0,57.36,0,0,57.36,0,0,57.71,69.2,0,57.73,0,0,57.73,0,0,57.71,69.2,0,62,69.2,0,57.73,0,0,62,69.2,0,62,0,0,62,0,0,62,69.2,0,62,61.96,-0,62,0,0,62,61.96,-0,62,7.25,0,54,69.2,0,42,64.7,0,42,69.2,0,42,64.7,0,54,69.2,0,53.86,2.5,0,53.86,2.5,0,54,69.2,0,54,66.68,0,53.86,2.5,0,54,66.68,0,57.36,2.5,0,57.36,2.5,0,54,66.68,0,57.36,66.68,0,37.5,60.2,0,0,0,0,0,60.2,0,0,0,0,37.5,60.2,0,53.86,0,0,53.86,0,0,37.5,60.2,0,38.09,60.24,0,53.86,0,0,38.09,60.24,0,38.66,60.35,0,53.86,0,0,38.66,60.35,0,39.22,60.54,0,53.86,0,0,39.22,60.54,0,39.75,60.8,0,53.86,0,0,39.75,60.8,0,40.24,61.13,0,53.86,0,0,40.24,61.13,0,40.68,61.52,0,53.86,0,0,40.68,61.52,0,41.07,61.96,0,53.86,0,0,41.07,61.96,0,41.4,62.45,0,53.86,0,0,41.4,62.45,0,41.66,62.98,0,53.86,0,0,41.66,62.98,0,41.85,63.54,0,53.86,0,0,41.85,63.54,0,41.96,64.11,0,53.86,0,0,41.96,64.11,0,42,64.7,0,53.86,0,0,42,64.7,0,53.86,2.5,0,57.36,69.2,18,54,68.69,18,54,69.2,18,54,68.69,18,57.36,69.2,18,57.36,68.69,18,57.36,69.2,18,57.36,68.69,11.5,57.36,68.69,18,57.36,68.69,11.5,57.36,69.2,7.5,57.36,66.68,7.5,57.36,69.2,7.5,57.36,68.69,11.5,57.36,69.2,18,54,69.2,7.5,54,68.69,11.5,54,66.68,7.5,54,68.69,11.5,54,69.2,7.5,54,68.69,18,54,68.69,18,54,69.2,7.5,54,69.2,18,62,61.96,2.45,96.25,61.96,-0,62,61.96,-0,96.25,61.96,-0,62,61.96,2.45,96.25,61.96,2.45,96.25,61.96,2.45,62,61.96,2.45,71,61.96,10.25,96.25,61.96,2.45,71,61.96,10.25,87.25,61.96,10.25,87.25,69.2,10.25,71,61.96,10.25,71,69.2,10.25,71,61.96,10.25,87.25,69.2,10.25,87.25,61.96,10.25,96.25,69.2,2.45,87.25,61.96,10.25,87.25,69.2,10.25,87.25,61.96,10.25,96.25,69.2,2.45,96.25,61.96,2.45,96.25,69.2,2.45,96.25,61.96,-0,96.25,61.96,2.45,96.25,61.96,-0,96.25,69.2,2.45,96.25,69.2,0,62,69.2,0,62,61.96,2.45,62,61.96,-0,62,61.96,2.45,62,69.2,0,62,69.2,2.45,71,69.2,10.25,62,61.96,2.45,62,69.2,2.45,62,61.96,2.45,71,69.2,10.25,71,61.96,10.25,54,66.68,7.5,57.36,66.68,0,54,66.68,0,57.36,66.68,0,54,66.68,7.5,57.36,66.68,7.5,54,69.2,0,54,66.68,7.5,54,66.68,0,54,66.68,7.5,54,69.2,0,54,69.2,7.5,57.36,66.68,7.5,57.36,69.2,0,57.36,66.68,0,57.36,69.2,0,57.36,66.68,7.5,57.36,69.2,7.5,54,68.69,11.5,57.36,66.68,7.5,54,66.68,7.5,57.36,66.68,7.5,54,68.69,11.5,57.36,68.69,11.5,54,68.69,18,57.36,68.69,11.5,54,68.69,11.5,57.36,68.69,11.5,54,68.69,18,57.36,68.69,18,0,69.2,27.5,42,69.2,-3.74,0,69.2,-3.74,42,69.2,-3.74,0,69.2,27.5,42,69.2,0,42,69.2,0,0,69.2,27.5,54,69.2,0,54,69.2,0,0,69.2,27.5,54,69.2,7.5,54,69.2,7.5,0,69.2,27.5,54,69.2,18,54,69.2,18,0,69.2,27.5,57.36,69.2,18,57.36,69.2,7.5,57.71,69.2,0,57.36,69.2,0,57.71,69.2,0,57.36,69.2,7.5,57.71,69.2,27.5,57.71,69.2,27.5,57.36,69.2,7.5,57.36,69.2,18,57.71,69.2,27.5,57.36,69.2,18,0,69.2,27.5,0,66,55,57.71,69.2,27.5,0,69.2,27.5,57.71,69.2,27.5,0,66,55,57.71,66,55];
   const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(V,3));g.computeVertexNormals();
