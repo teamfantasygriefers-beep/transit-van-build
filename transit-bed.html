@@ -67,6 +67,7 @@ h3{font-family:var(--display);font-weight:700;font-size:24px;margin:0;line-heigh
 .toggles input{accent-color:var(--accent)}
 dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;margin:0;font-size:13.5px}
 dt{color:var(--muted)} dd{margin:0;font-family:var(--mono);font-size:12.5px;text-align:right;font-variant-numeric:tabular-nums}
+.checks summary{cursor:pointer;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;list-style:none}.checks summary::-webkit-details-marker{display:none}.checks summary h2{margin:0}.checks summary h2::before{content:'▸ ';color:var(--muted)}.checks[open] summary h2::before{content:'▾ '}.checks summary span{font-size:12.5px;color:var(--muted)}.checks[open] summary{margin-bottom:10px}
 .warns{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none;font-size:13px}
 .warns li{padding:7px 9px;border-radius:4px;border:1px solid var(--line);border-left-width:3px}
 .warns li.bad{border-left-color:var(--bad)} .warns li.ok{border-left-color:var(--ok)} .warns li.note{border-left-color:var(--accent)}
@@ -156,7 +157,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
         <h2 id="sumTitle">Build summary</h2>
         <h3>A camper for three in a 148″ low-roof Transit: two 80/20 runs, a 69″ crosswise bed, a pop-top bed and a 314 Ah house system</h3>
         <p class="lead">This pulls together the model above, the project research and about 2,500 Sprinter-Source threads, filtered for what applies to a Transit. Open any system below for its numbers, rules and open questions.</p>
-        <p class="stamp">As of Dec 6, 2026 · model v200</p>
+        <p class="stamp">As of Dec 6, 2026 · model v201</p>
         <nav class="sumnav" aria-label="Summary sections">
           <a href="#sum-glance">At a glance</a><a href="#sum-beds">Beds</a><a href="#sum-frame">Cabinets + 80/20</a><a href="#sum-elec">Electrical</a><a href="#sum-charge">Charging</a><a href="#sum-loads">12 V loads</a><a href="#sum-heat">Heat + air</a><a href="#sum-kitchen">Kitchen + water</a><a href="#sum-pop">Pop top</a><a href="#sum-safety">Safety</a><a href="#sum-forums">Forum lessons</a><a href="#sum-bedbuild">Build the bed</a><a href="#sum-drawers">Build the drawers</a><a href="#sum-faces">Wood faces</a><a href="#sum-open">Open items</a>
         </nav>
@@ -872,8 +873,10 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
       </section>
 
       <section class="card">
-        <h2>Checks</h2>
-        <ul class="warns" id="warns"></ul>
+        <details id="checksBox" class="checks">
+          <summary><h2>Checks</h2><span id="checksCount"></span></summary>
+          <ul class="warns" id="warns"></ul>
+        </details>
       </section>
 
       <section class="card" id="partsCard">
@@ -3302,6 +3305,7 @@ function report(){
   const pl=S.partsList?S.partsList(c):null;$('partsCard').hidden=!pl;
   if(pl)$('partsList').innerHTML=pl.map(([a,b])=>`<dt>${bbt(a)}</dt><dd>${bbt(b)}</dd>`).join('');
   $('warns').innerHTML=r.w.map(([k,t])=>`<li class="${k}">${bbt(t)}</li>`).join('');
+  {const n=k=>r.w.filter(w=>w[0]===k).length,nb=n('bad');$('checksCount').textContent=(nb?nb+' to fix · ':'')+n('note')+' notes · '+n('ok')+' OK';}
   const common=[['Sleeping length (wall to wall)',fmt(c.W)],['Center deck height',fmt(S.deckY(c))],
     ['Step below counters',r.step>0?fmt(r.step):'Flush'],['Headroom over mattress',fmt(c.C-c.M)]];
   $('readout').innerHTML=common.concat(r.rows).map(([a,b])=>`<dt>${bbt(a)}</dt><dd>${bbt(b)}</dd>`).join('');
