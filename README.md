@@ -7,6 +7,16 @@ This repo holds:
 - the research behind it
 - reference photos of the van
 
+## Website
+
+`index.html` is the model as a standalone web page for GitHub Pages, built from `transit-bed.html` with the vendored three.js, the same way the Van-Loops repo is published. With Pages turned on (Settings → Pages → Deploy from a branch → `main`, `/ (root)`), it's served at https://teamfantasygriefers-beep.github.io/transit-van-build/.
+
+After editing `transit-bed.html`, rebuild it and commit both files:
+
+```
+python3 tools/build_site.py
+```
+
 ## Run the model locally
 
 You need Python 3 and nothing else; three.js r128 is vendored in `vendor/`, so it works offline.
