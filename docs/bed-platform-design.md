@@ -1,6 +1,6 @@
 # Bed platform: FINAL design (Slide + flip)
 
-Status: final, chosen 2026-11-19; updated 2026-11-29 (fridge moved to a rear bay). Interactive model: https://claude.ai/artifact/KmzVZS8br3muYinfBWHiJQ (opens on the "Slide + flip" tab)
+Status: final, chosen 2026-11-19; updated 2026-12-25 (framed ¾″ plank counter, model v203; still being considered by the user against butcher block). Interactive model: https://claude.ai/artifact/KmzVZS8br3muYinfBWHiJQ (opens on the "Slide + flip" tab)
 
 ## Van and layout
 - 2022 Ford Transit passenger van, low roof, 148" WB, with a Colorado Camper Van pop top
@@ -46,6 +46,21 @@ Status: final, chosen 2026-11-19; updated 2026-11-29 (fridge moved to a rear bay
   - **Outlet:** ½″ PEX-A runs from the outlet down behind the screwed-on end panel to the quick-connect port.
   - **Accumulator:** an optional small accumulator stops chatter at low flow.
 
+## Framed ¾″ plank counter (model v203, 2026-12-25)
+The user's idea, now the model's default. "Counter build" under Your dimensions switches back to butcher block. Where this differs from the butcher block sections below, this section wins.
+- **Counter:** a ¾″ plank on a 1515 rectangle (43 × 16″) with a lengthwise middle bar. About 0.05″ of sag with 200 lb kneeling mid-length, about the same as 1½″ block
+- **Flat bars:** ¼″ × 3″ steel, 14¾″ long, one per end, joining the frame to the slide's moving half. Two hole rows 1½″ apart; the top row must be countersunk flat-heads because the slide's top edge is level with it
+- **Rails:** aisle rail dropped ¾″ (top at 24¾″) and moved flush with the cabinet face on ¾″ spacers; ¾″ ply strips on the wall rail and cabinet ends (to 26¼″)
+- **Travel:** 14″, the longest slide a 16½″ cabinet holds. The old 15½″ made the lip rail overlap the aisle rail by ¼″ when stowed
+- **Flap:** plain ¾″ Baltic birch, 13⅞ × 47¾″, no frame, for feet only (the user's call)
+- **Fold panel:** ¾″ plank on a 1515 frame, 22 × 44¾″, about 25 lb, 49″ tall when upright (2″ under the roof)
+- **Fixed tops:** ¾″ plank on ¾″ ply packers with 1515 cross pieces; the fridge bay gets plank on full ply
+- **Weight on the slides:** about 40 lb, down from about 60 lb
+- **Boards:** the 16½″ counters need 20″ boards (16″ is too narrow); the fold panel needs a 24″ board. Check the true thickness
+- **Battery:** the shelf drops 1¼″ to sit between the saddle rails, because the frame hangs ¾″ lower and the 2/0 cables would nearly touch it
+- **Checked:** a swept interference check of every moving part against every fixed part found no clashes
+- **Also corrected:** the water jug needs two 1,000 lb+ working-load ratchet straps (not 500 lb cam straps), and the two 60 W USB-C outlets need a 15 A fuse (not 10 A)
+
 ## Slide-out side (passenger): 48" sliding counter with a flip-back flap
 - Only the 48" bed section slides; the 24" section ahead of it is fixed, with its own butcher block top flush with the counter
 - The 48" butcher block counter (1½") slides 15½" toward the aisle on 2 heavy-duty locking full-extension slides, 16" long and 3" tall × about ¾" thick, one on each end of the bed section
@@ -85,7 +100,7 @@ A 2-minute walkthrough. The narration was transcribed with Hugging Face's Whispe
     - The space under the strip doubles as a wiring chase.
 - **Electrical today:** a fuse block on the passenger wall above the wheel well, fed from the van's starting battery. It has a 30 A fuse for the electric pop-top lift, 20 A for the roof fan and 10 A for the LED lights, which run on wireless relays (fuse sizes from the user, 2026-11-29).
   - A portable battery now sits in the rear corner; it will be replaced by the Renogy 314 Ah, which will live above the wheel well.
-- **Still undecided:** the butcher block thickness (see the 1″ vs 1½″ section).
+- **Still undecided:** framed ¾″ planks or butcher block (see the framed counter section).
 
 Transcript:
 > hello Claude it's me so this is the right side I've already got built out and it's attached to the frame over here like this and I've already got some of the battery stuff set up right now it's hooked up to my main car battery through this terminal and then the grounds through this terminal to this fuse block right now I got a 30 amp fuse to the roof to pop it up and down and then these are all wireless relays for the lights and stuff that I've already hooked up as well ignore the battery this is going to be replaced with the 315 amp hour Rennergy, which is going to live here above the wheel well. And for the fridge, to the rear door, I've got 22.5 inches, which is going to be perfect. And then, width-wise, I think it's like 17 or something. So the jut-out, I think is only going to be like an extra like inch or two maybe three and then over here I've got the fold down so the fold down is going to be this way and then the slide out is going to be on this side so the rails are going to be in here and I still need to decide how thick I want the butcher block to be, but I just want to see if you have any insights, this is like a visual representation for you, and then we got the wheel well, in between the wheel well, there's quite a bit of space here, honestly, because it's in the seat rails that I have it mounted to. So the OEM seat mounting spots like this, I've got a little U joint bit that's mounting L brackets. So to the wall, in reality, I've got 20 inches. But the slide is only going to be 15, give or take.
