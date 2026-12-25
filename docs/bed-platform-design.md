@@ -1,6 +1,6 @@
 # Bed platform: FINAL design (Slide + flip)
 
-Status: final, chosen 2026-11-19; updated 2026-12-25 (framed ¾″ plank counter, model v203; still being considered by the user against butcher block). Interactive model: https://claude.ai/artifact/KmzVZS8br3muYinfBWHiJQ (opens on the "Slide + flip" tab)
+Status: final, chosen 2026-11-19; updated 2026-12-25 (framed ¾″ plank counter v203, 3-sided 80/20 v204; still being considered by the user against butcher block). Interactive model: https://claude.ai/artifact/KmzVZS8br3muYinfBWHiJQ (opens on the "Slide + flip" tab)
 
 ## Van and layout
 - 2022 Ford Transit passenger van, low roof, 148" WB, with a Colorado Camper Van pop top
@@ -61,6 +61,14 @@ The user's idea, now the model's default. "Counter build" under Your dimensions 
 - **Checked:** a swept interference check of every moving part against every fixed part found no clashes
 - **Also corrected:** the water jug needs two 1,000 lb+ working-load ratchet straps (not 500 lb cam straps), and the two 60 W USB-C outlets need a 15 A fuse (not 10 A)
 
+## 3-sided 80/20 (model v204, 2026-12-25)
+The user asked for the cabinets in 3-sided 80/20. Read as profile 1503 / 1503-LS: 1.5 × 1.5″, three slots, one smooth side. "80/20 profile" under Your dimensions switches back to 1515.
+- **Specs (80/20):** 1503-LS is 0.0827 lb/in, Ix 0.1859, Iy 0.1840 in⁴. Same fasteners and outside size as 1515
+- **Rule:** the smooth side goes on the face nothing bolts to. Aisle posts, face rails, ledger and counter front bar: toward the aisle. Wall posts and rails: toward the wall. Floor rails, counter middle, back and end bars: down. Aisle rail and drawer-slide rails: up
+- **Exceptions:** three hidden drawer-slide rails over the wheel wells use all four faces, so they stay 1515. The 1530 slide rails are unchanged
+- **Already built:** the passenger frame is 4-slot 1515. Swap only the visible aisle bars, or add slot covers
+- **Latch correction:** a Southco M1-64 grips 1.00″ from the front's outer face, but the slot edge behind a ¾″ overlay front is about 1.34″ back, so each drawer needs a small metal catch bolted into the slot. Test one first. Latches now sit about 1½″ from the rail above, or the post beside for lower drawers
+
 ## Slide-out side (passenger): 48" sliding counter with a flip-back flap
 - Only the 48" bed section slides; the 24" section ahead of it is fixed, with its own butcher block top flush with the counter
 - The 48" butcher block counter (1½") slides 15½" toward the aisle on 2 heavy-duty locking full-extension slides, 16" long and 3" tall × about ¾" thick, one on each end of the bed section
@@ -69,7 +77,7 @@ The user's idea, now the model's default. "Counter build" under Your dimensions 
 - When slid out, the flap flips back 180° into the opening and rests on the wall rail and a set-back 1515 aisle rail placed under the hinge line (shortened to clear the cleats)
 - A 1515 lip rail under the counter's aisle edge sticks out 1" and carries the fold panel and the draw-latch keepers
 - The counter and flap weigh about 60 lb together on the slides until the panel latches; optional center legs
-- **Latches (model v66):** Southco M1-64 flush-pull slam latches (black plastic, 2″ hole, for ¾″ fronts) on every drawer front and the tall cabinet's doors, catching directly in the 15-series slot. Use plain full-extension slides, not soft-close, and pad the catch with rubber if one rattles.
+- **Latches (model v66):** Southco M1-64 flush-pull slam latches (black plastic, 2″ hole, for ¾″ fronts) on every drawer front and the tall cabinet's doors, hooking a small metal catch bolted into the slot (corrected in v204). Use plain full-extension slides, not soft-close, and pad the catch with rubber if one rattles.
 - **Counter lock for driving (model v66):** the locking slides' detents alone won't hold 60–70 lb in a crash. A ⅜″ spring index plunger on a steel bracket on the cabinet face near each end puts its pin up into a hole in the lip rail's underside when the counter is stowed; pull both knobs down to slide it out. Drill the holes with the counter fully home.
 
 ## Butcher block thickness: 1″ vs 1½″ (checked 2026-11-29, model v49)
