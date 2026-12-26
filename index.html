@@ -169,7 +169,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
         <h2 id="sumTitle">Build summary</h2>
         <h3>A camper for three in a 148″ low-roof Transit: two 80/20 runs, a 69″ crosswise bed, a pop-top bed and a 314 Ah house system</h3>
         <p class="lead">This pulls together the model above, the project research and about 2,500 Sprinter-Source threads, filtered for what applies to a Transit. Open any system below for its numbers, rules, open questions and a bill of materials with Amazon links.</p>
-        <p class="stamp">As of Dec 25, 2026 · model v204</p>
+        <p class="stamp">As of Dec 25, 2026 · model v205</p>
         <nav class="sumnav" aria-label="Summary sections">
           <a href="#sum-glance">At a glance</a><a href="#sum-beds">Beds</a><a href="#sum-frame">Cabinets + 80/20</a><a href="#sum-elec">Electrical</a><a href="#sum-charge">Charging</a><a href="#sum-loads">12 V loads</a><a href="#sum-heat">Heat + air</a><a href="#sum-kitchen">Kitchen + water</a><a href="#sum-pop">Pop top</a><a href="#sum-safety">Safety</a><a href="#sum-forums">Forum lessons</a><a href="#sum-tri">3-sided 80/20</a><a href="#sum-bedbuild">Build the bed</a><a href="#sum-drawers">Build the drawers</a><a href="#sum-faces">Wood faces</a><a href="#sum-open">Open items</a>
         </nav>
@@ -876,6 +876,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
           <label><input type="checkbox" id="t-stack" checked> Slide-side fixed section</label>
           <label><input type="checkbox" id="t-bench" checked> Rear bench</label>
           <label><input type="checkbox" id="t-jug" checked> Water jug</label>
+          <label id="l-real" hidden><input type="checkbox" id="t-real" checked> Realistic fridge and case</label>
           <label><input type="checkbox" id="t-kit" checked> Roam case kitchen</label>
           <label><input type="checkbox" id="t-kitOpen"> Roam kitchen open</label>
           <label><input type="checkbox" id="t-elec" checked> Electrical bay + solar</label>
@@ -945,7 +946,7 @@ const framed=()=>P.cTop==='frame'&&sol==='slide-flip',flapT=()=>framed()?0.75:BB
 /* 80/20 1503-LS: 1.5 × 1.5 lite smooth, three adjacent slots; 0.0827 lb/in, Ix 0.1859, Iy 0.1840 in⁴ (8020.net/1503-ls.html) */
 const GAP=0.0625, SLOT_W=0.625, SLOT_CTR=1.0, SLIDE_H=1.75, PLY=0.75;
 const P={carSeat:'rf',gap:36,cabH:27,clear:24,depth:16.5,len:48,travel:15.5,liftT:14.25,slatT:13,flipT:14,cTop:'frame',prof:'tri',tallW:20,tallH:51,tallEnd:1,rearEnd:1,stackW:24,floorL:143.7,cargoG:12,rwE:12,wwL:35,wwH:11.5,wwD:7.7,wwR:21,doorW:51.2,benchW:40,benchD:28,rearUnit:'drawers',vanRef:'meas',jugType:'gal11',popStyle:'vertical',popSpan:'full',paint:'white',wheel:'cover',bbT:1.5,popL:84,popW:54,popFront:6,popLift:24,fModel:'bf65',fridgeAt:'rear',fanAt:'front',nBay:22.25,nW:17.9,nH:21.1,nD:21.3,bayW:34,fL:31,fW:18.5,fH:18.8,fsH:2.5,slideH:3,slideW:0.75,matt:3,fold:0.75,caseType:'r95',caseL:47.2,caseW:18.9,caseH:11.4};
-const opts={ghost:false,dopen:false,matt:true,van:true,dims:true,leg:false,xray:false,store:true,tall:true,stack:true,bench:true,stl:true,jug:true,ext:true,pop:true,kit:true,kitOpen:false,elec:true,hw:true,heat:true,popBed:true,night:false,covers:false,fvent:true,alarms:true,screen:false,elecOnly:false,eBay:true,eCharge:true,eLoads:true,eGhost:true,smooth:false,fronts:true};
+const opts={ghost:false,dopen:false,matt:true,van:true,dims:true,leg:false,xray:false,store:true,tall:true,stack:true,bench:true,stl:true,jug:true,ext:true,pop:true,kit:true,kitOpen:false,elec:true,hw:true,heat:true,popBed:true,night:false,covers:false,fvent:true,alarms:true,screen:false,elecOnly:false,eBay:true,eCharge:true,eLoads:true,eGhost:true,smooth:false,fronts:true,real:true};
 let p=0, sol='slide-flip', mech=null;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=id=>document.getElementById(id);
@@ -1012,6 +1013,15 @@ const d1=new THREE.DirectionalLight(0xffffff,0.75);d1.position.set(50,110,80);sc
 const d2=new THREE.DirectionalLight(0xffffff,0.35);d2.position.set(-70,-20,-60);scene.add(d2);
 
 let root=null,parts={drawers:[]},DI=null;
+/* look-alike props generated with Meshy (props.js, loaded after the first draw): unit boxes, scaled here to the real outside sizes so clearances
+   still come from the plain parts. rotY turns the prop's front; the plain version shows instead whenever the lid or door is open */
+function prop(kind,w,h,d,rotY){
+  const q=window.PROPS&&window.PROPS[kind];if(!q||!opts.real)return null;
+  const D=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0)).buffer,g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.BufferAttribute(new Uint16Array(D(q.p)),3,true));g.setAttribute('uv',new THREE.BufferAttribute(new Uint16Array(D(q.u)),2,true));
+  g.setAttribute('normal',new THREE.BufferAttribute(new Int8Array(D(q.n)),3,true));g.setIndex(new THREE.BufferAttribute(new Uint16Array(D(q.i)),1));
+  const mt=new THREE.MeshStandardMaterial({map:new THREE.TextureLoader().load(q.t),roughness:.6,metalness:.05}),o=new THREE.Mesh(g,mt),G=new THREE.Group();
+  o.scale.set(w,h,d);o.position.set(-w/2,-h/2,-d/2);G.add(o);G.rotation.y=rotY;return G}
 function disposeTree(o){o.traverse(c=>{if(c.geometry)c.geometry.dispose();if(c.material){(Array.isArray(c.material)?c.material:[c.material]).forEach(m=>{if(m.map)m.map.dispose();m.dispose()})}})}
 
 function label(text,h,color){
@@ -1896,6 +1906,7 @@ function kitCase(c,ink){
   const nL=cl>40?3:2;
   [-1,1].forEach(sx=>{for(let i=0;i<nL;i++){const z=(i-(nL-1)/2)*(cl/nL);box(g,0.5,2.4,2.4,bk,sx*(cw/2+0.25),chh/2-lidH,z,false)}});
   [-1,1].forEach(sz=>{box(g,6,0.9,0.9,bk,0,chh/2-lidH-1.6,sz*(cl/2+0.75),false);[-2.6,2.6].forEach(x=>box(g,0.7,0.9,1,bk,x,chh/2-lidH-1.6,sz*(cl/2+0.35),false))});
+  const plain=g.children.slice(),real=prop('case',cl,chh,cw,Math.PI/2);if(real)g.add(real);
   const sp=label('Roam 95L kitchen',2.2,ink);sp.position.set(0,chh/2+3,0);g.add(sp);parts.pdims.push(sp);
   const base=H+(flip?flapT():0);
   const dx=cw<=flapW&&flip?xW+0.06+flapW/2:xIn+Math.max(0,cw-D)-cw/2;
@@ -1918,6 +1929,7 @@ function kitCase(c,ink){
   og.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(hp),90,0.3,6,false),bk));
   const kit={g,lp,og,tDown,tUp,lidH,cw,day:new THREE.Vector3(dx,base+chh/2,0),night:new THREE.Vector3(xW+sx0+cw/2,chh/2,nz),fits:{onFlap:cw<=flapW,deep:cw<=D,long:cl<=L,zFront:nz+cl/2,zDoor:lay.doorZ0}};
   kit.setLid=()=>{const u=parts.pop?ease(clamp(pt)):0,shut=clamp(p/0.02),open=opts.kitOpen?1:0;
+    const op=open*(1-shut);if(real){real.visible=op<0.01;plain.forEach(o=>o.visible=op>=0.01)}
     lp.rotation.z=open*lerp(tDown,tUp,u)*(1-shut);og.visible=!!(open&&p<=0.001)};
   parts.kit=kit;g.position.copy(kit.day);kit.setLid();
 }
@@ -2014,13 +2026,16 @@ function rearFridgeBay(c,ink){
       if(gR>=0.75){box(g,t,under-1,L,fm,ox1-t/2,(under-0.25)/2,zm,false);lined.push('aisle side')}
       if(gT>=0.75){box(g,ox1-ox0,t,L,fm,(ox0+ox1)/2,under-t/2,zm,false);lined.push('top')}}
     parts.bayFoam={lined,gL,gR,gT,L}}
+  const pf=[g.children.length];
   const body=new THREE.MeshStandardMaterial({color:0x3c4248,metalness:.45,roughness:.4});
   box(g,nW,nH,nD-dT,body,fxc,nH/2,zcB);
+  pf.push(g.children.length);
   /* v131: a rated cam strap over the fridge body to anchors on the bay floor at each side (#110188): the handles aren't a crash restraint */
   {const sm=new THREE.MeshStandardMaterial({color:0xd9822b,roughness:.7}),zs=zF+dT+(nD-dT)*0.55,w=1.5;
     box(g,nW+0.16,0.08,w,sm,fxc,nH+0.04,zs,false);
     [fx0-0.04,fx1+0.04].forEach(x=>{box(g,0.08,nH,w,sm,x,nH/2,zs,false);box(g,0.5,0.35,1.2,m.steel,x,0.18,zs,false)});
     box(g,0.3,0.6,1.7,m.steel,fx1+0.1,nH*0.55,zs,false);parts.fridgeStrap=1}
+  pf.push(g.children.length);
   const liner=new THREE.MeshStandardMaterial({color:0xf2f3f1,roughness:.6});
   const zFace=zF+dT+0.02;
   box(g,nW-1.6,nH-1.6,0.05,liner,fxc,nH/2,zFace,false);
@@ -2031,8 +2046,9 @@ function rearFridgeBay(c,ink){
   box(door,nW,nH,dT,dm,-nW/2,nH/2,0);
   box(door,nW-3,0.6,0.7,m.steel,-nW/2,nH-1.6,sg*(dT/2+0.3),false);
   box(door,nW-2,1.2,0.05,body,-nW/2,1.2,sg*(dT/2+0.02),false);
+  const fp=[...g.children.slice(pf[0],pf[1]),...g.children.slice(pf[2])],fr=prop('fridge',nW,nH,nD,Math.PI);if(fr){fr.position.set(fxc,nH/2,(zF+zB)/2);g.add(fr)}
   {const sp=label('Fridge bay',2.4,ink);sp.position.set((xo+xi)/2,H+4,zc);g.add(sp)}
-  parts.fridge={door,sg,kind:'nrx'};
+  parts.fridge={door,sg,kind:'nrx',real:fr,plain:fp};
   if(opts.elec){const _n=g.children.length;/* charge controller, solar breaker and 12 V fuse block in the cubby beside the fridge (or on the bay's aisle side if there's no cubby) */
     const S=ELEC.scc,scM=new THREE.MeshStandardMaterial({color:0x2b6fb3,roughness:.45}),blk=new THREE.MeshStandardMaterial({color:0x1f2326,roughness:.6});
     const scr=new THREE.MeshStandardMaterial({color:0x9fe3ff,emissive:0x1d5a73,roughness:.3});
@@ -3520,6 +3536,7 @@ $('t-screen').addEventListener('change',e=>{opts.screen=e.target.checked;build()
 $('t-alarms').addEventListener('change',e=>{opts.alarms=e.target.checked;build();report()});
 $('d-jugType').addEventListener('change',rebuildAll);
 $('d-popStyle').addEventListener('change',rebuildAll);$('d-fanAt').addEventListener('change',rebuildAll);$('d-carSeat').addEventListener('change',rebuildAll);$('d-popSpan').addEventListener('change',rebuildAll);$('paint').addEventListener('change',rebuildAll);$('wheel').addEventListener('change',rebuildAll);
+$('t-real').addEventListener('change',e=>{opts.real=e.target.checked;build()});
 [['t-smooth','smooth'],['t-fronts','fronts']].forEach(([id,k])=>$(id).addEventListener('change',e=>{opts[k]=e.target.checked;applyVis()}));
 $('t-ghost').addEventListener('change',e=>{opts.ghost=e.target.checked;build();report()});
 $('t-elecOnly').addEventListener('change',e=>{opts.elecOnly=e.target.checked;$('elecSub').style.display=opts.elecOnly?'':'none';
@@ -3555,7 +3572,7 @@ function applyPop(){if(parts.kit&&parts.kit.setLid)parts.kit.setLid();if(parts.p
   $('sT').value=Math.round(pt*1000);$('oT').textContent=pt<=0?'Down':pt<0.999?'Raising':'Up';$('popBtn').textContent=pt>0.5?'Lower top':'Raise top'}
 $('sT').addEventListener('input',e=>{tweenT=null;pt=e.target.value/1000;applyPop()});
 $('popBtn').addEventListener('click',()=>{const to=pt>0.5?0:1;tweenT={from:pt,to,t0:performance.now(),ms:reduced?1:2200*Math.abs(to-pt)+1}});
-function applyFridge(){const f=parts.fridge;$('fridgeRow').hidden=!f;$('fridgeBtn').hidden=!f;if(!f)return;
+function applyFridge(){const f=parts.fridge;$('fridgeRow').hidden=!f;$('fridgeBtn').hidden=!f;if(!f)return;if(f.real){const o=pf>0.01;f.real.visible=!o;f.plain.forEach(x=>x.visible=o)}
   if(f.kind==='nrx'){f.door.rotation.y=f.sg*ease(pf)*1.92;$('sF').value=Math.round(pf*1000);
     $('oF').textContent=pf<=0?'Closed':pf<0.999?'Opening':'Open';$('fridgeBtn').textContent=pf>0.5?'Close fridge':'Open fridge';return}
   const s=ease(clamp(pf/0.6)),l=ease(clamp((pf-0.6)/0.4));if(f.axis==='z')f.mv.position.z=f.sg*s*f.travel;else f.mv.position.x=s*f.travel;f.lids.forEach(pv=>pv.rotation.z=l*Math.PI*0.55);
@@ -3608,6 +3625,7 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(rebuild);
 
 const h=location.hash.slice(1);if(SOLS[h])sol=h;
 readInputs();renderSol();build();report();resize();setView('v-34',true);requestAnimationFrame(loop);
+{const q=document.createElement('script');q.src='props.js';q.onload=()=>{if(window.PROPS){$('l-real').hidden=false;build()}};document.head.appendChild(q)}
 document.querySelectorAll('.sumnav a').forEach(a=>a.addEventListener('click',()=>{const d=document.querySelector(a.getAttribute('href'));if(d&&d.tagName==='DETAILS')d.open=true}));
 /* Bill of materials per build-summary section: Amazon search links (not product pages), 80/20 extrusion and its fasteners excluded */
 {const BOM={
